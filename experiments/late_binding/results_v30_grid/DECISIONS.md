@@ -23,3 +23,14 @@ The rule: where the prompt leaves a choice, the option that does not favour our 
   the per-run file in every column, as text (the full precision that the file holds), as rounds 28 and 29 did.
 * **The loads beyond the ladder** are computed by the expression of the ladder and, like a load of the ladder, raised by one grid step
   if not above the load before them (it does not happen: `load_points_v30.md`).
+
+## The timing runs and the hand-over (2 December, 12:00)
+
+* **The timing sets** are in `PREREGISTRATION.md` ("Time rule"): per size, runs of Part B (240), Part C (72), Part D (92) and E1 (96), one
+  set after the other with 12 processes. The loads of a set are chosen so that their mean is close to the mean of the loads of the
+  part (Part B: 0.2, 1.2, 2.4 x Lsat for the five new loads 0.2 to 2.4; E1: 0.5, 1.2, 2.4 for its nine loads, a little above their
+  mean, so E is estimated a little long). F1, F2 and F3 are estimated with the set of Part B, E2 and E3 with the set of E1.
+* **The clock** starts when the timing runs start (`~/lbraw/v30/t_start.txt`, 12:00:20 on 2 December). Nothing else of this round ran
+  next to them; the gates were finished before.
+* **The hand-over to the chain of the parts does not wait for the session**: `after_t_v30.sh` (detached) starts `chain_v30.sh run`
+  when the timing chain has ended with code 0. `runtime_estimate.md` and `drops.json` are committed when I am back.
