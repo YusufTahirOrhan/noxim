@@ -9,7 +9,7 @@ main() {
     until [ -s "$E" ]; do sleep 20; done
     echo "=== $(date '+%F %T') the timing chain ended with code $(cat "$E")"
     [ "$(cat "$E")" = "0" ] || exit 1
-    if tmux has-session -t lb_v30 2>/dev/null || [ -f "$HOME/lbraw/logs/v30.log" ]; then echo "=== the chain of the parts exists already"; exit 0; fi
+    if tmux has-session -t =lb_v30 2>/dev/null || [ -f "$HOME/lbraw/logs/v30.log" ]; then echo "=== the chain of the parts exists already"; exit 0; fi
     bash detach.sh v30 bash chain_v30.sh run
     echo "=== $(date '+%F %T') chain run started"
 }

@@ -34,3 +34,16 @@ The rule: where the prompt leaves a choice, the option that does not favour our 
   next to them; the gates were finished before.
 * **The hand-over to the chain of the parts does not wait for the session**: `after_t_v30.sh` (detached) starts `chain_v30.sh run`
   when the timing chain has ended with code 0. `runtime_estimate.md` and `drops.json` are committed when I am back.
+
+## After the timing runs (2 December, 13:55)
+
+* **The estimate and the first drop.** The timing runs ended at 13:53:55 (1 h 54 min, 1,500 runs, none missing). Estimate of all
+  ten parts: 81.8 h for 63,888 runs, above the 80 h; by the rule E3 (the last item of the order of work) is dropped, and what is run
+  is estimated at 71.8 h (`runtime_estimate.md`, `drops.json`). E3 is taken back by the rule of the restore if the measured speed
+  allows it (`time_rule.md`, written at the end of every part).
+* **What else ran on the PC during the timing runs:** nothing of this round; the session wrote the report script and a check script
+  (an editor, no run). The Windows side was not looked at beyond that.
+* **The watcher did not start the chain; it was started by hand 53 s after the end of the timing runs (13:54:48).** `after_t_v30.sh`
+  tested `tmux has-session -t lb_v30`, and tmux matches a session name by its beginning: the session of the watcher itself, `lb_v30w`,
+  answered the test, and the watcher wrote "the chain of the parts exists already". Nothing was run twice and nothing was lost; the
+  53 s are inside the 80 h. The test now asks for the exact name (`-t =lb_v30`).
