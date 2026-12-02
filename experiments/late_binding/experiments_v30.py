@@ -118,15 +118,22 @@ def run_seg(js, out, nproc, timeout, seg=384):
 # =====================================================================================================================
 # Rows
 # =====================================================================================================================
+_ARGS = {}
+
+
 def row_args(size, row):
-    """Noxim arguments of a row, without the pipe depth and -traffic_rng (job() adds both)."""
-    if row in I7_DR:                           # the two new rows of this round
-        return X25.row_args(size, row[:-3]) + R.DEPTH['i7']
-    if row in ('EB_best', 'LB_noVLrep'):       # round 28, Parts D and E
-        return EV28.row_args(size, row)
-    if R.depth_row(row):                       # X_i7 of round 29
-        return R.row_args(size, row)
-    return X25.row_args(size, row)             # rounds 25 and 26
+    """Noxim arguments of a row, without the pipe depth and -traffic_rng (job() adds both). Built once per (size, row)."""
+    if (size, row) not in _ARGS:
+        if row in I7_DR:                       # the two new rows of this round
+            a = X25.row_args(size, row[:-3]) + R.DEPTH['i7']
+        elif row in ('EB_best', 'LB_noVLrep'):  # round 28, Parts D and E
+            a = EV28.row_args(size, row)
+        elif R.depth_row(row):                 # X_i7 of round 29
+            a = R.row_args(size, row)
+        else:
+            a = X25.row_args(size, row)        # rounds 25 and 26
+        _ARGS[(size, row)] = list(a)
+    return list(_ARGS[(size, row)])
 
 
 # =====================================================================================================================
