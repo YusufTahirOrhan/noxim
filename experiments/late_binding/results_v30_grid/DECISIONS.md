@@ -1,0 +1,25 @@
+# Decisions v30 (what the prompt left open)
+
+The rule: where the prompt leaves a choice, the option that does not favour our methods; each choice is written here when it is made.
+
+## Before the gates (2 December)
+
+* **The reference of the regression (A0).** The prompt asks for the regression "with the current build". The reference is the build of
+  the last commit of round 29 (1bc919f), exported with `git archive` and built in a separate tree by `build_ref.sh`; the second
+  reference is the e7569b1 build, against which round 29 was checked. `bin/noxim` is the binary that ran round 29 (built on
+  24 November); the reference build has the same md5 (cceaf110...), so the sources of the last commit build the binary that is used.
+  No source file of the simulator is touched in this round, and nothing is built again.
+* **One driver, `experiments_v30.py`, and no change of an earlier file.** Rows are built by the code of the round that defined them
+  (`experiments_v25.row_args` for the rows of rounds 25 and 26, `experiments_v28_eval.row_args` for `EB_best` and `LB_noVLrep`,
+  `experiments_v29_rows.row_args` for `X_i7`). The two new rows `DeFT_Dis_i7` and `DeFT_Ran_i7` are `experiments_v25.row_args` of
+  `DeFT_Dis` and `DeFT_Ran` with `-buffer_ipos 7` appended, exactly as `experiments_v29_rows.py` builds `DeFT_P_i7`.
+* **Per-run files that two parts write.** The prompt sends F1 to `fault_grid_runs.csv` (with Part B) and E1, E2 and E3 to
+  `ipos7_fault_runs.csv`. Each part has a raw folder of its own; the stage that writes its CSV adds its rows to the file (refused if
+  a row of the part is in the file already) and deletes its raw folder. No file of an earlier round is written.
+* **E1 in two halves.** "The rates 1/16 and 4/16 first" and "within E1, the rates 2/16 and 8/16 go before the rates 1/16 and 4/16":
+  E1 is run as two parts, `e1a` (1/16, 4/16) and `e1b` (2/16, 8/16), in that order, and `e1b` is one item of the drop order. The order
+  of work is B, C, D, e1a, e1b, E2, F1, F2, F3, E3; the drop order is its end backwards (E3, F3, F2, F1, E2, e1b).
+* **The reuse check compares text.** A run that is made again is written with the CSV code of its round and compared with the row of
+  the per-run file in every column, as text (the full precision that the file holds), as rounds 28 and 29 did.
+* **The loads beyond the ladder** are computed by the expression of the ladder and, like a load of the ladder, raised by one grid step
+  if not above the load before them (it does not happen: `load_points_v30.md`).
