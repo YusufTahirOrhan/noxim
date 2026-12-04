@@ -110,5 +110,63 @@
    "hours": 9.93156714439392,
    "runs": 6912
   }
- }
+ },
+ "time_rule": [
+  {
+   "at": 1796284673.4552317,
+   "label": "the end of b",
+   "decisions": [
+    {
+     "item": "e3",
+     "estimate_hours": 10.298499011371437,
+     "spent_hours": 22.959199880162874,
+     "remaining_hours": 51.522711457301135,
+     "scale": 1.0369460188551047,
+     "fits": false
+    }
+   ]
+  },
+  {
+   "at": 1796302802.717466,
+   "label": "the end of c",
+   "decisions": [
+    {
+     "item": "e3",
+     "estimate_hours": 10.250324722490365,
+     "spent_hours": 27.995106056398814,
+     "remaining_hours": 46.138394011692505,
+     "scale": 1.032095395768066,
+     "fits": false
+    }
+   ]
+  },
+  {
+   "at": 1796319738.975358,
+   "label": "the end of d",
+   "decisions": [
+    {
+     "item": "e3",
+     "estimate_hours": 10.17138377976872,
+     "spent_hours": 32.69962213748031,
+     "remaining_hours": 40.862952760817116,
+     "scale": 1.02414690772243,
+     "fits": false
+    }
+   ]
+  },
+  {
+   "at": 1796355093.9235828,
+   "label": "the end of e1a",
+   "decisions": [
+    {
+     "item": "e3",
+     "estimate_hours": 10.13832227181064,
+     "spent_hours": 42.52044108880891,
+     "remaining_hours": 30.803022818489005,
+     "scale": 1.020817976096897,
+     "fits": false
+    }
+   ]
+  }
+ ]
 }
