@@ -1,0 +1,253 @@
+size,scenarios,reference,highest_load_x_lsat,effect_pct,ci_low,ci_high,p,difference_to_2_4_points
+2x2,the six scenarios of round 25 together,DeFT_P,2.4,7.33,7.0,7.65,1.5210211050108083e-12,0.0
+3x3,the six scenarios of round 25 together,DeFT_P,2.4,14.08,13.5,14.67,6.944704584935643e-13,0.0
+4x4,the six scenarios of round 25 together,DeFT_P,2.4,12.01,11.56,12.45,2.5869588623957077e-13,0.0
+2x2,the six scenarios of round 25 together,DeFT_P,3.0,7.12,6.79,7.45,2.0741585608195407e-12,-0.21
+3x3,the six scenarios of round 25 together,DeFT_P,3.0,14.08,13.73,14.43,6.559325250937767e-15,0.0
+4x4,the six scenarios of round 25 together,DeFT_P,3.0,11.67,11.34,11.99,1.959152689932165e-14,-0.34
+2x2,the six scenarios of round 25 together,DeFT_P,4.0,7.06,6.85,7.28,5.5739835631390747e-14,-0.27
+3x3,the six scenarios of round 25 together,DeFT_P,4.0,13.6,13.03,14.17,7.490339359694161e-13,-0.48
+4x4,the six scenarios of round 25 together,DeFT_P,4.0,11.28,10.77,11.79,1.6986329226477995e-12,-0.73
+2x2,the six scenarios of round 25 together,the best of the five references,2.4,0.0,-0.31,0.31,0.985324959619577,0.0
+3x3,the six scenarios of round 25 together,the best of the five references,2.4,6.68,6.34,7.01,5.018031532960089e-12,0.0
+4x4,the six scenarios of round 25 together,the best of the five references,2.4,5.99,5.68,6.3,7.323559179495075e-12,0.0
+2x2,the six scenarios of round 25 together,the best of the five references,3.0,-0.57,-0.88,-0.25,0.0030401976324127087,-0.57
+3x3,the six scenarios of round 25 together,the best of the five references,3.0,6.37,6.02,6.72,1.1724088103361501e-11,-0.31
+4x4,the six scenarios of round 25 together,the best of the five references,3.0,6.01,5.45,6.56,1.1465358471842058e-09,0.02
+2x2,the six scenarios of round 25 together,the best of the five references,4.0,-0.88,-1.23,-0.51,0.00039129305784453084,-0.88
+3x3,the six scenarios of round 25 together,the best of the five references,4.0,6.05,5.56,6.54,3.5117154245653387e-10,-0.63
+4x4,the six scenarios of round 25 together,the best of the five references,4.0,5.97,5.49,6.45,3.423384621986084e-10,-0.02
+2x2,"tornado, neighbour, randperm together",DeFT_P,2.4,6.62,6.24,7.01,1.880911112359457e-11,0.0
+3x3,"tornado, neighbour, randperm together",DeFT_P,2.4,11.87,11.52,12.21,3.0876395490071124e-14,0.0
+4x4,"tornado, neighbour, randperm together",DeFT_P,2.4,11.1,10.53,11.67,4.725682489258635e-12,0.0
+2x2,"tornado, neighbour, randperm together",DeFT_P,3.0,5.3,4.98,5.62,2.7381037419225478e-11,-1.32
+3x3,"tornado, neighbour, randperm together",DeFT_P,3.0,11.55,11.17,11.93,8.767725135382629e-14,-0.32
+4x4,"tornado, neighbour, randperm together",DeFT_P,3.0,10.73,10.28,11.18,7.901032092344906e-13,-0.37
+2x2,"tornado, neighbour, randperm together",DeFT_P,4.0,5.28,5.02,5.55,5.313393533185168e-12,-1.34
+3x3,"tornado, neighbour, randperm together",DeFT_P,4.0,11.18,10.83,11.52,5.400792629444427e-14,-0.69
+4x4,"tornado, neighbour, randperm together",DeFT_P,4.0,10.22,9.78,10.67,1.2611954794149696e-12,-0.88
+2x2,"tornado, neighbour, randperm together",the best of the five references,2.4,-1.7,-2.04,-1.36,1.3534368933099558e-06,0.0
+3x3,"tornado, neighbour, randperm together",the best of the five references,2.4,6.76,6.49,7.04,7.317287389579114e-13,0.0
+4x4,"tornado, neighbour, randperm together",the best of the five references,2.4,7.52,7.12,7.92,7.972978794605752e-12,0.0
+2x2,"tornado, neighbour, randperm together",the best of the five references,3.0,-5.05,-5.39,-4.71,1.1549682401024106e-10,-3.35
+3x3,"tornado, neighbour, randperm together",the best of the five references,3.0,5.74,5.26,6.21,4.3925428004202734e-10,-1.02
+4x4,"tornado, neighbour, randperm together",the best of the five references,3.0,6.98,6.59,7.38,1.3584985281969788e-11,-0.54
+2x2,"tornado, neighbour, randperm together",the best of the five references,4.0,-7.5,-7.71,-7.29,4.249347216335214e-14,-5.8
+3x3,"tornado, neighbour, randperm together",the best of the five references,4.0,4.45,4.06,4.84,7.718069923469487e-10,-2.31
+4x4,"tornado, neighbour, randperm together",the best of the five references,4.0,4.92,4.56,5.28,1.4956330456369742e-10,-2.6
+2x2,uniform+f and hotspot+f together,DeFT_P,2.4,21.07,20.21,21.94,4.642198544929576e-13,0.0
+3x3,uniform+f and hotspot+f together,DeFT_P,2.4,24.21,22.8,25.64,9.977899779608377e-12,0.0
+4x4,uniform+f and hotspot+f together,DeFT_P,2.4,23.62,22.22,25.02,1.140419346216713e-11,0.0
+2x2,uniform+f and hotspot+f together,DeFT_P,3.0,21.27,20.73,21.81,5.816616138668698e-15,0.2
+3x3,uniform+f and hotspot+f together,DeFT_P,3.0,23.24,22.27,24.22,5.095442996501863e-13,-0.97
+4x4,uniform+f and hotspot+f together,DeFT_P,3.0,22.34,21.22,23.47,2.7598868613466732e-12,-1.28
+2x2,uniform+f and hotspot+f together,DeFT_P,4.0,20.96,20.49,21.43,2.110800678329293e-15,-0.11
+3x3,uniform+f and hotspot+f together,DeFT_P,4.0,23.27,22.24,24.3,8.446403994793076e-13,-0.94
+4x4,uniform+f and hotspot+f together,DeFT_P,4.0,22.2,21.08,23.32,2.854753323804657e-12,-1.42
+2x2,uniform+f and hotspot+f together,the best of the four DeFT variants,2.4,6.09,5.55,6.62,7.226248363487795e-10,0.0
+3x3,uniform+f and hotspot+f together,the best of the four DeFT variants,2.4,6.75,6.19,7.31,4.3074511518035685e-10,0.0
+4x4,uniform+f and hotspot+f together,the best of the four DeFT variants,2.4,8.5,7.64,9.38,2.66927601891279e-09,0.0
+2x2,uniform+f and hotspot+f together,the best of the four DeFT variants,3.0,6.2,5.63,6.78,1.1903722504944354e-09,0.11
+3x3,uniform+f and hotspot+f together,the best of the four DeFT variants,3.0,6.52,5.92,7.13,1.1750173781087482e-09,-0.23
+4x4,uniform+f and hotspot+f together,the best of the four DeFT variants,3.0,8.46,7.55,9.39,4.348341449016416e-09,-0.04
+2x2,uniform+f and hotspot+f together,the best of the four DeFT variants,4.0,6.19,5.65,6.74,7.186669969042502e-10,0.1
+3x3,uniform+f and hotspot+f together,the best of the four DeFT variants,4.0,6.49,5.88,7.1,1.3088830105620679e-09,-0.26
+4x4,uniform+f and hotspot+f together,the best of the four DeFT variants,4.0,8.93,8.02,9.85,2.556613795610961e-09,0.43
+2x2,uniform,DeFT_P,2.4,5.96,5.44,6.5,8.326418728763567e-10,0.0
+3x3,uniform,DeFT_P,2.4,15.44,14.49,16.4,2.2209264644889404e-11,0.0
+4x4,uniform,DeFT_P,2.4,18.38,17.9,18.86,9.421438558315123e-15,0.0
+2x2,uniform,DeFT_P,3.0,5.87,5.41,6.34,2.9779313353449064e-10,-0.09
+3x3,uniform,DeFT_P,3.0,15.38,14.49,16.28,1.3018711460020739e-11,-0.06
+4x4,uniform,DeFT_P,3.0,18.19,17.71,18.68,1.0300282264118692e-14,-0.19
+2x2,uniform,DeFT_P,4.0,5.63,5.43,5.83,2.1499548082620346e-13,-0.33
+3x3,uniform,DeFT_P,4.0,15.28,14.42,16.14,9.751647483530478e-12,-0.16
+4x4,uniform,DeFT_P,4.0,17.77,17.27,18.28,1.877316087442578e-14,-0.61
+2x2,uniform,the best of the five references,2.4,-1.39,-2.12,-0.67,0.001892351580647585,0.0
+3x3,uniform,the best of the five references,2.4,10.03,9.42,10.65,2.6720104945442713e-11,0.0
+4x4,uniform,the best of the five references,2.4,13.21,12.28,14.15,7.911859194805126e-11,0.0
+2x2,uniform,the best of the five references,3.0,-1.61,-2.31,-0.9,0.0006149567796500208,-0.22
+3x3,uniform,the best of the five references,3.0,9.79,9.09,10.48,9.62587947195889e-11,-0.24
+4x4,uniform,the best of the five references,3.0,12.81,11.91,13.71,7.76369193997252e-11,-0.4
+2x2,uniform,the best of the five references,4.0,-1.8,-2.38,-1.22,6.870197534626859e-05,-0.41
+3x3,uniform,the best of the five references,4.0,9.68,8.83,10.55,7.099663226261744e-10,-0.35
+4x4,uniform,the best of the five references,4.0,12.31,11.69,12.93,4.1836509518825916e-12,-0.9
+2x2,localized,DeFT_P,2.4,1.49,0.84,2.14,0.0005650221989395756,0.0
+3x3,localized,DeFT_P,2.4,8.57,7.75,9.4,1.5278075275726262e-09,0.0
+4x4,localized,DeFT_P,2.4,12.17,11.58,12.76,2.8627518948792617e-12,0.0
+2x2,localized,DeFT_P,3.0,1.29,0.57,2.02,0.002843384561558352,-0.2
+3x3,localized,DeFT_P,3.0,8.57,7.75,9.4,1.5278075275726262e-09,0.0
+4x4,localized,DeFT_P,3.0,11.99,11.27,12.71,2.037537271525999e-11,-0.18
+2x2,localized,DeFT_P,4.0,1.29,0.57,2.02,0.002843384561558352,-0.2
+3x3,localized,DeFT_P,4.0,8.21,7.22,9.22,1.1934213343826588e-08,-0.36
+4x4,localized,DeFT_P,4.0,12.08,11.36,12.81,1.983225573595074e-11,-0.09
+2x2,localized,the best of the five references,2.4,-7.63,-8.28,-6.98,1.0259639742548834e-09,0.0
+3x3,localized,the best of the five references,2.4,0.69,-0.11,1.5,0.0846264141526165,0.0
+4x4,localized,the best of the five references,2.4,5.53,4.7,6.36,8.923765622352874e-08,0.0
+2x2,localized,the best of the five references,3.0,-7.81,-8.55,-7.05,3.0946259510661775e-09,-0.18
+3x3,localized,the best of the five references,3.0,0.62,-0.22,1.46,0.12935802276815148,-0.07
+4x4,localized,the best of the five references,3.0,5.54,4.7,6.4,1.0155709144746037e-07,0.01
+2x2,localized,the best of the five references,4.0,-7.85,-8.62,-7.08,3.621411378737951e-09,-0.22
+3x3,localized,the best of the five references,4.0,0.59,-0.27,1.46,0.15509307647669582,-0.1
+4x4,localized,the best of the five references,4.0,5.33,4.68,5.98,1.4157514953650873e-08,-0.2
+2x2,hotspot,DeFT_P,2.4,21.28,20.3,22.27,1.333068312468245e-12,0.0
+3x3,hotspot,DeFT_P,2.4,21.54,19.73,23.37,2.882352343467434e-10,0.0
+4x4,hotspot,DeFT_P,2.4,24.42,21.12,27.81,1.9025169443475393e-08,0.0
+2x2,hotspot,DeFT_P,3.0,21.54,20.23,22.86,1.633113044827637e-11,0.26
+3x3,hotspot,DeFT_P,3.0,21.14,19.58,22.71,9.297596662126422e-11,-0.4
+4x4,hotspot,DeFT_P,3.0,20.88,18.12,23.71,1.7352722240540457e-08,-3.54
+2x2,hotspot,DeFT_P,4.0,21.32,20.19,22.46,4.707569634039416e-12,0.04
+3x3,hotspot,DeFT_P,4.0,20.57,18.75,22.42,4.866705289662661e-10,-0.97
+4x4,hotspot,DeFT_P,4.0,18.49,16.49,20.53,3.194298397189171e-09,-5.93
+2x2,hotspot,the best of the five references,2.4,2.9,1.84,3.97,0.00014866696485171295,0.0
+3x3,hotspot,the best of the five references,2.4,2.5,1.38,3.63,0.0006695146874841483,0.0
+4x4,hotspot,the best of the five references,2.4,2.44,0.76,4.14,0.009280002327738068,0.0
+2x2,hotspot,the best of the five references,3.0,3.06,2.0,4.14,0.00010389199713595152,0.16
+3x3,hotspot,the best of the five references,3.0,2.91,1.67,4.16,0.0004490520426449108,0.41
+4x4,hotspot,the best of the five references,3.0,2.58,0.77,4.42,0.010114124233397305,0.14
+2x2,hotspot,the best of the five references,4.0,2.79,1.61,3.98,0.00044055041985647294,-0.11
+3x3,hotspot,the best of the five references,4.0,2.53,1.04,4.04,0.003886041355351671,0.03
+4x4,hotspot,the best of the five references,4.0,2.77,0.97,4.61,0.006823398071921122,0.33
+2x2,chipperm,DeFT_P,2.4,9.97,9.51,10.44,2.0563895183413576e-12,0.0
+3x3,chipperm,DeFT_P,2.4,34.77,33.39,36.18,2.3596241169970393e-13,0.0
+4x4,chipperm,DeFT_P,2.4,8.65,8.22,9.09,4.656625698905801e-12,0.0
+2x2,chipperm,DeFT_P,3.0,10.0,9.54,10.46,1.9285691014998877e-12,0.03
+3x3,chipperm,DeFT_P,3.0,32.42,30.99,33.86,6.060211310609845e-13,-2.35
+4x4,chipperm,DeFT_P,3.0,8.6,8.21,8.99,1.850967610739232e-12,-0.05
+2x2,chipperm,DeFT_P,4.0,9.85,9.45,10.25,6.341067601927026e-13,-0.12
+3x3,chipperm,DeFT_P,4.0,30.09,28.62,31.57,1.631504360969357e-12,-4.68
+4x4,chipperm,DeFT_P,4.0,8.55,8.11,8.99,5.611347395976815e-12,-0.1
+2x2,chipperm,the best of the five references,2.4,7.75,7.2,8.3,1.076592273057694e-10,0.0
+3x3,chipperm,the best of the five references,2.4,25.37,24.63,26.11,1.8634077226289266e-14,0.0
+4x4,chipperm,the best of the five references,2.4,8.65,8.22,9.09,4.656625698905801e-12,0.0
+2x2,chipperm,the best of the five references,3.0,7.77,7.2,8.35,1.472534033286886e-10,0.02
+3x3,chipperm,the best of the five references,3.0,23.54,23.02,24.06,1.6546548217133496e-15,-1.83
+4x4,chipperm,the best of the five references,3.0,8.6,8.21,8.99,1.850967610739232e-12,-0.05
+2x2,chipperm,the best of the five references,4.0,7.8,7.24,8.37,1.271481133353428e-10,0.05
+3x3,chipperm,the best of the five references,4.0,21.85,21.26,22.46,1.2084267696141005e-14,-3.52
+4x4,chipperm,the best of the five references,4.0,8.55,8.11,8.99,5.611347395976815e-12,-0.1
+2x2,chiptrans,DeFT_P,2.4,3.34,2.92,3.76,1.869479337143727e-08,0.0
+3x3,chiptrans,DeFT_P,2.4,5.97,5.75,6.2,3.558057183760542e-13,0.0
+4x4,chiptrans,DeFT_P,2.4,7.15,6.89,7.4,2.1277345866147283e-13,0.0
+2x2,chiptrans,DeFT_P,3.0,2.53,2.09,2.98,3.9844057672981495e-07,-0.81
+3x3,chiptrans,DeFT_P,3.0,6.48,6.2,6.77,1.5724338495224997e-12,0.51
+4x4,chiptrans,DeFT_P,3.0,7.51,7.24,7.78,2.4620835878890197e-13,0.36
+2x2,chiptrans,DeFT_P,4.0,2.77,2.41,3.13,2.8271992757576353e-08,-0.57
+3x3,chiptrans,DeFT_P,4.0,5.53,5.25,5.82,5.65025134877445e-12,-0.44
+4x4,chiptrans,DeFT_P,4.0,7.37,7.22,7.52,1.3998397632755634e-15,0.22
+2x2,chiptrans,the best of the five references,2.4,2.66,2.39,2.93,3.003323083729711e-09,0.0
+3x3,chiptrans,the best of the five references,2.4,5.37,4.96,5.78,2.1891818889084324e-10,0.0
+4x4,chiptrans,the best of the five references,2.4,6.36,6.15,6.57,1.0842444838021523e-13,0.0
+2x2,chiptrans,the best of the five references,3.0,-0.28,-0.74,0.19,0.2142152352571676,-2.94
+3x3,chiptrans,the best of the five references,3.0,5.44,5.13,5.75,1.7433093079704193e-11,0.07
+4x4,chiptrans,the best of the five references,3.0,6.72,6.42,7.02,1.7424119100044974e-12,0.36
+2x2,chiptrans,the best of the five references,4.0,-1.65,-2.08,-1.22,1.3009383942177015e-05,-4.31
+3x3,chiptrans,the best of the five references,4.0,4.81,4.37,5.25,1.1265997919372046e-09,-0.56
+4x4,chiptrans,the best of the five references,4.0,6.35,6.02,6.67,6.027039485955131e-12,-0.01
+2x2,movinghot,DeFT_P,2.4,3.12,2.07,4.19,8.301466551711748e-05,0.0
+3x3,movinghot,DeFT_P,2.4,1.33,-0.23,2.92,0.0867381008371447,0.0
+4x4,movinghot,DeFT_P,2.4,2.66,1.83,3.49,4.379684751309119e-05,0.0
+2x2,movinghot,DeFT_P,3.0,2.78,1.67,3.89,0.00028096550712139554,-0.34
+3x3,movinghot,DeFT_P,3.0,3.04,1.63,4.48,0.0008497925966493277,1.71
+4x4,movinghot,DeFT_P,3.0,3.79,1.97,5.65,0.0010498277324124902,1.13
+2x2,movinghot,DeFT_P,4.0,2.78,1.67,3.89,0.00028096550712139554,-0.34
+3x3,movinghot,DeFT_P,4.0,4.06,2.48,5.66,0.00023392608434531458,2.73
+4x4,movinghot,DeFT_P,4.0,4.17,2.44,5.92,0.00036005833106374794,1.51
+2x2,movinghot,the best of the five references,2.4,-3.52,-4.64,-2.39,6.66339348796474e-05,0.0
+3x3,movinghot,the best of the five references,2.4,-1.76,-2.77,-0.73,0.0038780047779631522,0.0
+4x4,movinghot,the best of the five references,2.4,0.25,-1.22,1.74,0.7108020299073775,0.0
+2x2,movinghot,the best of the five references,3.0,-3.8,-5.04,-2.55,8.018697861807825e-05,-0.28
+3x3,movinghot,the best of the five references,3.0,-2.17,-3.13,-1.2,0.0007003631304724352,-0.41
+4x4,movinghot,the best of the five references,3.0,0.24,-1.68,2.21,0.7819711521146121,-0.01
+2x2,movinghot,the best of the five references,4.0,-3.8,-5.04,-2.55,8.018697861807825e-05,-0.28
+3x3,movinghot,the best of the five references,4.0,-1.55,-3.1,0.03,0.05409878685149707,0.21
+4x4,movinghot,the best of the five references,4.0,0.88,-1.06,2.87,0.33397472884189955,0.63
+2x2,tornado,DeFT_P,2.4,13.85,13.23,14.48,1.3848457936954395e-12,0.0
+3x3,tornado,DeFT_P,2.4,9.86,9.62,10.1,5.7369406797628956e-15,0.0
+4x4,tornado,DeFT_P,2.4,3.19,3.01,3.37,1.4602313051626847e-11,0.0
+2x2,tornado,DeFT_P,3.0,11.05,10.05,12.06,8.475791756580169e-10,-2.8
+3x3,tornado,DeFT_P,3.0,9.89,9.67,10.11,3.0758284460200496e-15,0.03
+4x4,tornado,DeFT_P,3.0,3.08,2.93,3.23,4.4239937149443604e-12,-0.11
+2x2,tornado,DeFT_P,4.0,10.6,9.72,11.48,3.737429428248218e-10,-3.25
+3x3,tornado,DeFT_P,4.0,9.87,9.67,10.06,9.665599896005215e-16,0.01
+4x4,tornado,DeFT_P,4.0,3.09,2.93,3.25,6.346581984523949e-12,-0.1
+2x2,tornado,the best of the five references,2.4,1.3,0.88,1.72,6.101220926516754e-05,0.0
+3x3,tornado,the best of the five references,2.4,6.12,5.98,6.26,3.8793192031745406e-15,0.0
+4x4,tornado,the best of the five references,2.4,1.92,1.76,2.09,5.94046706709892e-10,0.0
+2x2,tornado,the best of the five references,3.0,-5.68,-6.09,-5.26,2.3645974760898403e-10,-6.98
+3x3,tornado,the best of the five references,3.0,6.12,5.97,6.27,8.534870124125433e-15,0.0
+4x4,tornado,the best of the five references,3.0,1.89,1.76,2.01,7.337600160812171e-11,-0.03
+2x2,tornado,the best of the five references,4.0,-11.99,-12.21,-11.78,1.2366777291014993e-15,-13.29
+3x3,tornado,the best of the five references,4.0,6.12,5.95,6.3,3.3994578829587356e-14,0.0
+4x4,tornado,the best of the five references,4.0,-1.27,-1.39,-1.14,2.853318400494339e-09,-3.19
+2x2,neighbour,DeFT_P,2.4,11.28,10.92,11.64,7.10355834618355e-14,0.0
+3x3,neighbour,DeFT_P,2.4,8.38,7.32,9.44,1.7495088584765183e-08,0.0
+4x4,neighbour,DeFT_P,2.4,15.55,14.14,16.98,7.213321958271109e-10,0.0
+2x2,neighbour,DeFT_P,3.0,11.16,10.61,11.71,3.3288862173237367e-12,-0.12
+3x3,neighbour,DeFT_P,3.0,8.6,7.65,9.56,5.386007872767001e-09,0.22
+4x4,neighbour,DeFT_P,3.0,15.5,14.37,16.63,9.748099821327657e-11,-0.05
+2x2,neighbour,DeFT_P,4.0,11.16,10.52,11.81,1.3888648076391482e-11,-0.12
+3x3,neighbour,DeFT_P,4.0,8.94,8.14,9.74,8.100892405113934e-10,0.56
+4x4,neighbour,DeFT_P,4.0,15.26,14.23,16.31,5.428944371979462e-11,-0.29
+2x2,neighbour,the best of the five references,2.4,5.07,4.34,5.81,6.481117717865592e-08,0.0
+3x3,neighbour,the best of the five references,2.4,2.92,2.1,3.75,1.9179007467041007e-05,0.0
+4x4,neighbour,the best of the five references,2.4,8.64,7.72,9.56,3.7379270944077355e-09,0.0
+2x2,neighbour,the best of the five references,3.0,5.07,4.34,5.81,6.481117717865592e-08,0.0
+3x3,neighbour,the best of the five references,3.0,3.07,2.06,4.09,6.795166943356815e-05,0.15
+4x4,neighbour,the best of the five references,3.0,8.74,7.83,9.65,3.0665539317979997e-09,0.1
+2x2,neighbour,the best of the five references,4.0,5.14,4.53,5.75,1.1096808316632106e-08,0.07
+3x3,neighbour,the best of the five references,4.0,2.85,1.75,3.97,0.00022981207245788412,-0.07
+4x4,neighbour,the best of the five references,4.0,8.77,7.89,9.65,2.2753824853395513e-09,0.13
+2x2,randperm,DeFT_P,2.4,-4.33,-5.08,-3.58,4.5586309760895583e-07,0.0
+3x3,randperm,DeFT_P,2.4,17.58,17.03,18.14,4.895573356739837e-14,0.0
+4x4,randperm,DeFT_P,2.4,15.0,14.38,15.62,6.059237388594727e-13,0.0
+2x2,randperm,DeFT_P,3.0,-5.41,-5.87,-4.95,9.32319168715405e-10,-1.08
+3x3,randperm,DeFT_P,3.0,16.32,15.78,16.85,7.626096252025134e-14,-1.26
+4x4,randperm,DeFT_P,3.0,14.03,13.55,14.51,1.1112264646706079e-13,-0.97
+2x2,randperm,DeFT_P,4.0,-5.08,-5.56,-4.6,2.424126579672415e-09,-0.75
+3x3,randperm,DeFT_P,4.0,14.82,14.2,15.44,7.006509692141761e-13,-2.76
+4x4,randperm,DeFT_P,4.0,12.7,11.96,13.45,1.4847157881606547e-11,-2.3
+2x2,randperm,the best of the five references,2.4,-10.75,-11.44,-10.06,1.022328187072324e-10,0.0
+3x3,randperm,the best of the five references,2.4,11.42,11.07,11.78,5.5166135070650403e-14,0.0
+4x4,randperm,the best of the five references,2.4,12.24,11.7,12.79,1.3225300129925152e-12,0.0
+2x2,randperm,the best of the five references,3.0,-13.63,-14.05,-13.2,1.8808117837763188e-13,-2.88
+3x3,randperm,the best of the five references,3.0,8.08,7.39,8.77,5.581683306314313e-10,-3.34
+4x4,randperm,the best of the five references,3.0,10.52,10.07,10.97,9.484769428642793e-13,-1.72
+2x2,randperm,the best of the five references,4.0,-14.46,-14.78,-14.15,7.5982273108451e-15,-3.71
+3x3,randperm,the best of the five references,4.0,4.4,4.02,4.78,7.236774234756235e-10,-7.02
+4x4,randperm,the best of the five references,4.0,7.55,6.92,8.18,4.729167570575126e-10,-4.69
+2x2,uniform+f,DeFT_P,2.4,12.22,11.11,13.33,7.700454010490455e-10,0.0
+3x3,uniform+f,DeFT_P,2.4,19.03,18.38,19.68,9.869731655912251e-14,0.0
+4x4,uniform+f,DeFT_P,2.4,21.1,20.33,21.87,1.5919531697017096e-13,0.0
+2x2,uniform+f,DeFT_P,3.0,12.09,11.42,12.75,9.187108828258901e-12,-0.13
+3x3,uniform+f,DeFT_P,3.0,18.93,18.28,19.58,9.590860393450717e-14,-0.1
+4x4,uniform+f,DeFT_P,3.0,21.11,20.36,21.85,1.197671327601087e-13,0.01
+2x2,uniform+f,DeFT_P,4.0,12.02,11.42,12.61,3.5008273179027195e-12,-0.2
+3x3,uniform+f,DeFT_P,4.0,18.99,18.19,19.8,6.757582097903724e-13,-0.04
+4x4,uniform+f,DeFT_P,4.0,21.18,20.45,21.92,1.0210421559897203e-13,0.08
+2x2,uniform+f,the best of the four DeFT variants,2.4,8.96,8.25,9.68,2.88371839843611e-10,0.0
+3x3,uniform+f,the best of the four DeFT variants,2.4,10.39,9.53,11.25,3.687200830912459e-10,0.0
+4x4,uniform+f,the best of the four DeFT variants,2.4,15.54,15.06,16.01,3.87874246918003e-14,0.0
+2x2,uniform+f,the best of the four DeFT variants,3.0,8.89,8.31,9.47,4.51877720459706e-11,-0.07
+3x3,uniform+f,the best of the four DeFT variants,3.0,10.12,9.31,10.94,2.802343288949998e-10,-0.27
+4x4,uniform+f,the best of the four DeFT variants,3.0,15.53,15.06,16.0,3.707586080624656e-14,-0.01
+2x2,uniform+f,the best of the four DeFT variants,4.0,8.76,8.31,9.21,5.441890262632605e-12,-0.2
+3x3,uniform+f,the best of the four DeFT variants,4.0,10.06,9.38,10.74,5.878130177796277e-11,-0.33
+4x4,uniform+f,the best of the four DeFT variants,4.0,15.5,15.05,15.96,2.689287422798473e-14,-0.04
+2x2,hotspot+f,DeFT_P,2.4,30.62,29.09,32.16,1.96206880690052e-12,0.0
+3x3,hotspot+f,DeFT_P,2.4,29.62,26.7,32.61,9.664601708292038e-10,0.0
+4x4,hotspot+f,DeFT_P,2.4,26.18,23.29,29.15,3.0065440852678495e-09,0.0
+2x2,hotspot+f,DeFT_P,3.0,31.2,30.2,32.21,3.6734730877863246e-14,0.58
+3x3,hotspot+f,DeFT_P,3.0,27.72,25.71,29.75,6.261377512596497e-11,-1.9
+4x4,hotspot+f,DeFT_P,3.0,23.59,20.95,26.29,3.6146726053199822e-09,-2.59
+2x2,hotspot+f,DeFT_P,4.0,30.62,29.82,31.42,5.59676388298185e-15,0.0
+3x3,hotspot+f,DeFT_P,4.0,27.7,25.75,29.69,5.06382737156293e-11,-1.92
+4x4,hotspot+f,DeFT_P,4.0,23.22,20.8,25.69,1.9584402500354896e-09,-2.96
+2x2,hotspot+f,the best of the four DeFT variants,2.4,3.28,2.68,3.89,5.899702640158225e-07,0.0
+3x3,hotspot+f,the best of the four DeFT variants,2.4,3.23,2.27,4.2,2.928375180062735e-05,0.0
+4x4,hotspot+f,the best of the four DeFT variants,2.4,1.9,0.4,3.43,0.018671123323018346,0.0
+2x2,hotspot+f,the best of the four DeFT variants,3.0,3.58,2.81,4.35,1.9932977349894523e-06,0.3
+3x3,hotspot+f,the best of the four DeFT variants,3.0,3.04,1.95,4.13,0.00012656338027720217,-0.19
+4x4,hotspot+f,the best of the four DeFT variants,3.0,1.83,0.2,3.48,0.031450727331420625,-0.07
+2x2,hotspot+f,the best of the four DeFT variants,4.0,3.69,2.88,4.5,2.3809270300139544e-06,0.41
+3x3,hotspot+f,the best of the four DeFT variants,4.0,3.03,1.94,4.14,0.00013702062466563168,-0.2
+4x4,hotspot+f,the best of the four DeFT variants,4.0,2.74,1.17,4.32,0.0031623834271536956,0.84
