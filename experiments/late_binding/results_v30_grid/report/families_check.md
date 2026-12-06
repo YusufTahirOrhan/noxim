@@ -6,6 +6,6 @@ its mean over the two seeds; the t interval and the two-sided t test over the 16
 (the report rounds to 0.01), adjusted p and verdict.
 
 * **Family 26' (Part B): 24 tests, 0 different.** Largest difference of an effect or of an interval end: 0.0050 percentage points; verdicts here: 22 supported, 0 against, 2 n.s.
-* **Family 30 (Part E):** the report has no `primary_E.csv` yet.
+* **Family 30 (Part E): 24 tests, 0 different.** Largest difference of an effect or of an interval end: 0.0050 percentage points; verdicts here: 16 supported, 0 against, 8 n.s.
 
 **All compared tests agree: yes.**
