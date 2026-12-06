@@ -1422,3 +1422,187 @@ MTR, RC and the main row on three seeds. The nine runs at S = 1 equal the rows o
 Start with `results_v29_review/FINDINGS.md` (the answer in short, the fifteen answers with what was stated in advance, Part G, the limits).
 Every table of the report is in `results_v29_review/report/summary.md`; the tables for the paper are in `results_v29_review/paper_data/`
 (`paper_data/README.md` lists them).
+
+## Round 30 (results_v30_grid/): one load grid. The fault runs and the references with 7-flit interposer buffers on the nine loads, DeFT with the main row's area under faults, and two loads beyond the ladder
+The paper defines throughput (THR) as the largest accepted throughput over the nine loads of the ladder, 0.2 to 2.4 x Lsat of DeFT_P. The
+runs under random VL faults (rounds 26 to 28) and the references with 7-flit interposer buffers (`X_i7`, round 29) had four of the nine
+loads. This round runs the five missing loads for the fault runs of round 26 (Part B) and for `X_i7` without faults (Part C); adds two
+loads beyond the ladder, 3.0 and 4.0 x Lsat, on the eleven scenarios of rounds 25 and 29 (Part D); runs the DeFT variants with 7-flit
+interposer buffers under random faults on all nine loads, which is the comparison at equal area under faults that no round had (Part E);
+and puts three rows that the paper cites under faults on the nine loads (Part F: `CI_heurLA_O_LF`, `EB_best`, `LB_noVLrep`). The round
+takes no side: the nine-load values replace the four-load values whichever way they move. Nothing is retuned, no row is changed, no
+simulator option is added and no source file of the simulator is touched (`results_v30_grid/regression.md`: `bin/noxim` is the binary
+that ran round 29). No file of an earlier round is modified: the new runs are in new per-run files with the columns of the files they
+extend, and the report reads the old and the new file together. Rows, the two tested families and what was expected are fixed in
+`results_v30_grid/PREREGISTRATION.md`, committed before any run of Parts B to F.
+
+**The answer.** The nine loads change no verdict and almost no number. Under random VL faults the main row keeps its lead over the best
+of the four DeFT variants: THR +3.0 / +5.6 / +8.7 % with 1/16 of the VLs faulty and +0.5 (n.s.) / +1.4 / +2.2 % with 8/16 (2x2 / 3x3 / 4x4;
+with four loads +3.3 / +5.5 / +8.9 and +0.6 (n.s.) / +1.4 / +2.0). Family 26': 22 of 24 supported, none against, and the two tests that
+are not significant are those of round 26. No effect moves by more than 0.3 points, and the gains under hotspot traffic, which the
+prompt of this round suspected of being about a point too high, move by -0.85 to +0.52 points (mean +0.03). Without faults, against references with the main row's
+area, THR becomes -3.5 / +3.2 / +1.3 % against the best of the four `X_i7` (four loads: -3.4 / +3.4 / +1.8) and +0.3 (n.s.) / +5.6 / +3.2 %
+against the better DeFT variant (+0.1 / +5.5 / +3.6). New in this round: under faults a DeFT variant with the main row's area is behind
+the main row up to a quarter of the VLs faulty (THR +1.3 / +2.9 / +5.2 % at 1/16 and +1.0 (n.s.) / +1.7 / +3.1 % at 4/16, 7 to 12 % less
+latency on every size) and level with it at half (THR -0.6 / -0.1 / +0.3 %, LAT +3.2 / +5.7 / +3.6 %, none significant); family 30: 16 of
+24 supported, none against, 8 not significant. Beyond the ladder the effects over the six scenarios of round 25 hold within 0.9 points
+(against DeFT_P +7.1 / +13.6 / +11.3 % with the highest load at 4.0 x Lsat, +7.3 / +14.1 / +12.0 % with nine loads), but single scenarios
+do not: where the accepted throughput of every row still rises beyond 2.4 x Lsat the main row rises least, the effect against the best
+reference over `tornado`, `neighbour` and `randperm` goes from -1.7 / +6.8 / +7.5 % to -7.5 / +4.5 / +4.9 %, and the hotspot gain against
+DeFT_P on 4x4 keeps falling (+24.4, +20.9, +18.5 %). The three clauses of the paper on `CI_heurLA_O_LF`, `EB_best` and `LB_noVLrep` hold
+with nine loads. **E3 was not run** (`DeFT_Dis_i7` and `DeFT_Ran_i7` at the rates 1/16 and 2/16, 6,912 runs): the time rule dropped it.
+
+* **Rows.** No row is changed. Two rows are new, built as round 29 builds `DeFT_P_i7`: `DeFT_Dis_i7` and `DeFT_Ran_i7` (`DeFT_Dis` and
+  `DeFT_Ran` of round 26 with `-buffer_ipos 7`). Every run: `-pipe_all 2`, `-traffic_rng 1`, the LUTs of `luts/v23`, 10,000 cycles with
+  2,000 of warm-up. No new seed: 151 and 152 on the fault masks of round 26, 121 to 130 on the scenarios of round 25, 181 to 190 on
+  `tornado`, `neighbour` and `randperm`; every new run is paired with existing runs of the same seed.
+* **Per-run files** (56,976 runs, none missing, no dead-end event):
+
+  | file | runs | extends |
+  |---|---|---|
+  | `fault_grid_runs.csv` | 23,040 (Part B 19,200; F1 3,840) | `results_v26_faults/fault_rate_runs.csv`: the five new loads of the 384 cells |
+  | `ipos7_grid_runs.csv` | 3,600 | `results_v29_review/ipos7_runs.csv`: the loads 1, 3, 5, 7 and 9 of the ladders of round 25 |
+  | `beyond_runs.csv` | 3,840 | `results_v25_confirm/eval_runs.csv` and `results_v29_review/heldout_runs.csv`: 3.0 and 4.0 x Lsat |
+  | `ipos7_fault_runs.csv` | 20,736 (E1 13,824; E2 6,912) | new rows on the masks of round 26, all nine loads |
+  | `early_fault_grid_runs.csv` | 1,920 | `results_v28_anchor/fault_runs.csv` (`EB_best`, the rates 1/16 and 4/16) |
+  | `novlrep_grid_runs.csv` | 3,840 | `results_v28_anchor/novlrep_runs.csv` (`LB_noVLrep`) |
+
+* **Drivers.** `experiments_v30.py` (every stage; rows are built by the code of the round that defined them), `chain_v30.sh timing|run`
+  (the round unattended; stops at the first failed check, applies the time rule at the end of every part), `after_t_v30.sh` (starts the
+  chain of the parts when the timing runs have ended), `report_v30.py` (`report/` and `paper_data/`), `check_v30_family.py` (both families
+  a second time without the report's code, `report/families_check.md`).
+```
+bash build_ref.sh 1bc919f && python3 experiments_v30.py regress 12          # A0; nothing is built in bin/
+python3 experiments_v30.py a1_reuse 12 && python3 experiments_v30.py a2_loads && python3 experiments_v30.py a3_drain 12
+bash detach.sh v30t bash chain_v30.sh timing    # the timing runs and the 80 h rule -> runtime_estimate.md, drops.json
+bash detach.sh v30 bash chain_v30.sh run        # b c d e1a e1b e2 f1 f2 f3 e3 (each <part>_eval, _check, _csv, then the time rule)
+python3 report_v30.py all && python3 check_v30_family.py
+```
+(The raw outputs stay under `~/lbraw/v30` until the stage that writes the CSV.)
+
+### Gates
+* **Regression** (`regression.md`): 84 / 84 byte-identical to the build of the last commit of round 29 (1bc919f), with the options absent
+  and with every option given at its default, and to the e7569b1 build.
+* **Reuse check** (`reuse_check.md`): 372 runs of rounds 25, 26, 28 and 29 made again (288 of `fault_rate_runs.csv`, 36 of `eval_runs.csv`,
+  24 of `ipos7_runs.csv`, 6 of `heldout_runs.csv`, 6 of `fault_runs.csv`, 12 of `novlrep_runs.csv`): 372 / 372 identical in every column
+  of their per-run file.
+* **Loads** (`load_points_v30.json`, `load_points_v30.md`): no ladder is measured again. In all 384 fault cells the loads 2, 4, 6 and 8 of
+  the nine-load ladder computed from the stored Lsat are the four loads that round 26 ran; every cell gets five new loads (1,920 pairs of
+  cell and load). The 33 ladders of rounds 25 and 29 get the loads 3.0 and 4.0 x Lsat.
+* **Drain tests** (`drain_v30.csv`): the four DeFT variants with 7-flit interposer buffers on mask 1 of every (size, rate), all pairs:
+  48 / 48, no dead-end event.
+* **Time rule** (`runtime_estimate.md`, `time_rule.md`, `drops.json`): the timing runs estimated the ten parts at 81.8 h against the budget
+  of 80 h, so E3, the last part of the order of work, was dropped. The rule was applied again at the end of every part and never took
+  E3 back: the chain ended 72.69 h after the start of the timing runs (1.012 times the estimate), and E3 would have taken about 10 h more.
+
+### Part B: the fault runs of round 26 on the nine loads (`report/summary_B.md`; 19,200 new runs, seeds 151, 152)
+The five rows of round 26 (`DeFT_P`, `DeFT_B`, `DeFT_Dis`, `DeFT_Ran`, the main row) now have 34,560 runs on nine loads; all 384 cells
+have nine distinct loads and no (row, cell, seed) has a load missing or twice. The four-load values are computed here from the file of
+round 26 and equal its `primary.csv` in 24 of 24 tests. **Family 26' (Holm over 24): 22 supported, none against, 2 not significant; no
+test changed its verdict against round 26.**
+
+| rate of faulty VLs | THR against the best DeFT variant, nine loads | four loads (round 26) | LAT at 1.0 x Lsat (the runs of round 26) |
+|---|---|---|---|
+| 1/16 | +3.0 / +5.6 / +8.7 | +3.3 / +5.5 / +8.9 | -18.9 / -18.4 / -19.6 |
+| 2/16 | +3.0 / +4.7 / +6.7 | +3.0 / +4.6 / +6.8 | -17.3 / -16.6 / -19.6 |
+| 4/16 | +2.5 / +3.3 / +5.2 | +2.6 / +3.2 / +4.9 | -16.9 / -16.0 / -18.0 |
+| 8/16 | +0.5 (n.s.) / +1.4 / +2.2 | +0.6 (n.s.) / +1.4 / +2.0 | -6.0 (n.s.) / -7.1 / -13.2 |
+
+* **Per traffic pattern** (B.2): against the best variant the change is between -0.82 and +0.38 points under uniform traffic (largest on
+  4x4 at 2/16, +10.9 against +11.8 %) and between -0.85 and +0.52 points under hotspot traffic (largest on 2x2 at 1/16, +2.2 against
+  +3.0 %). The hotspot gain is lower with nine loads in 5 of the 12 (size, rate) and higher in 7.
+* **Against DeFT_P alone** the nine loads lower the gain where DeFT_P's accepted throughput still rises at the top of the ladder: by 1.6
+  points on 4x4 at 1/16 over both patterns and by 3.0 points there under hotspot traffic (+23.2 against +26.2 %).
+* **Masks and cells** (B.5): the main row is behind the best variant in THR in 10 of the 192 masks and 34 of the 384 cells (four loads:
+  15 and 41); 7 of the 10 masks are on 2x2 at 8/16. In LAT in 6 masks and 16 cells, as in round 26.
+* **Why so little moves** (B.7 to B.9): the THR of a row over nine loads is 0.2 to 6.1 % above its THR over four, and the main row and
+  DeFT_B, which is the best variant in 74 % of the cells, rise by about the same amount. The largest accepted throughput is still at
+  the ninth load in 324 of the 1,920 (row, cell) pairs, so THR stays a lower bound there.
+
+### Part C: `X_i7` without faults on the nine loads (`report/summary_C.md`; 3,600 new runs, seeds 121-130)
+C2 of round 29 with THR over the nine loads on both sides. LAT and P99 are the runs of round 29.
+
+| the main row over the six scenarios, THR | nine loads | four loads (round 29) |
+|---|---|---|
+| against the best of the four `X_i7` | -3.5 [-3.7, -3.2] / +3.2 [+2.7, +3.8] / +1.3 [+0.9, +1.6] | -3.4 [-3.7, -3.1] / +3.4 [+3.0, +3.9] / +1.8 [+1.4, +2.1] |
+| against the better of `DeFT_P_i7` and `DeFT_B_i7` | +0.3 [-0.1, +0.6] / +5.6 [+5.2, +6.1] / +3.2 [+3.0, +3.5] | +0.1 [-0.1, +0.4] / +5.5 [+5.0, +5.9] / +3.6 [+3.3, +4.0] |
+
+* What round 29 found holds: at the main row's area the best reference is ahead in throughput on 2x2, the main row on 3x3 and 4x4, and
+  under `localized` and `movinghot` traffic the main row is behind the best of the four on every size (-9.5 / -5.3 / -2.8 %).
+* The largest change of a single scenario is -1.8 points (`chipperm` on 3x3, +25.9 against +27.7 %). Against `MTR_i7` and `RC_i7` alone
+  the effect on 4x4 falls by 1.6 points (+3.6 against +5.2 % over the six scenarios; C.3).
+* The THR of each of the five rows is 3.3 to 4.1 % higher over nine loads than over four (C.5).
+
+### Part D: two loads beyond the ladder (`report/summary_D.md`; 3,840 runs; descriptive, no test)
+3.0 and 4.0 x Lsat on the six scenarios of round 25, on its two scenarios with the north VL of every chiplet faulty, and on `tornado`,
+`neighbour` and `randperm`. A row delivers 22 to 80 % of the offered load at 2.4 x Lsat and 13 to 62 % at 4.0 x Lsat.
+
+| THR of the main row, with the highest load at | 2.4 x Lsat (the paper) | 3.0 x Lsat | 4.0 x Lsat |
+|---|---|---|---|
+| the six scenarios, against DeFT_P | +7.3 / +14.1 / +12.0 | +7.1 / +14.1 / +11.7 | +7.1 / +13.6 / +11.3 |
+| the six scenarios, against the best of the five references | +0.0 / +6.7 / +6.0 | -0.6 / +6.4 / +6.0 | -0.9 / +6.0 / +6.0 |
+| `tornado`, `neighbour`, `randperm`, against DeFT_P | +6.6 / +11.9 / +11.1 | +5.3 / +11.6 / +10.7 | +5.3 / +11.2 / +10.2 |
+| `tornado`, `neighbour`, `randperm`, against the best of the five references | -1.7 / +6.8 / +7.5 | -5.0 / +5.7 / +7.0 | -7.5 / +4.5 / +4.9 |
+| the north VL faulty (two scenarios), against DeFT_P | +21.1 / +24.2 / +23.6 | +21.3 / +23.2 / +22.3 | +21.0 / +23.3 / +22.2 |
+| the north VL faulty, against the best of the four DeFT variants | +6.1 / +6.8 / +8.5 | +6.2 / +6.5 / +8.5 | +6.2 / +6.5 / +8.9 |
+
+* **Where the accepted throughput still rises** (D.2, D.3): for every row under `chiptrans` on every size (by 13.0 to 40.2 % from 2.4 to
+  4.0 x Lsat), under `randperm` on every size (3.2 to 18.5 %), under `chipperm` on 3x3 (11.1 to 20.3 %) and under `tornado` on 2x2 (3.9 to
+  19.6 %). In seven of these eight cases the main row rises least of the six rows. Under uniform, `localized` and `neighbour` traffic no
+  row changes by more than 2.4 %.
+* **Single scenarios:** 17 of the 66 cells (scenario, size, reference) change by more than 1 point, 15 of them against the main row:
+  `randperm` on every size (against the best reference -10.8 / +11.4 / +12.2 % becomes -14.5 / +4.4 / +7.5 %), `tornado` on 2x2 (+1.3 to
+  -12.0 %) and on 4x4 (+1.9 to -1.3 %), `chipperm` on 3x3, `chiptrans` on 2x2 (+2.7 to -1.6 %).
+* **Hotspot traffic on 4x4** (D.4): the gain against DeFT_P is +24.4, +20.9 and +18.5 % with the highest load at 2.4, 3.0 and 4.0 x Lsat,
+  because DeFT_P's accepted throughput still climbs; against the best of the five references it is +2.4, +2.6 and +2.8 %.
+* The rule stated in advance for the abstract (a change above 2 points over the six scenarios) does not apply: the nine-load values stay.
+
+### Part E: DeFT with the main row's area under random VL faults (`report/summary_E.md`; 20,736 runs, seeds 151, 152)
+The main row with 4-flit buffers against DeFT variants with 7-flit interposer buffers (1.24 times DeFT's router area; the main row has
+1.22 to 1.25), on the masks of round 26, all nine loads. **Family 30 (Holm over 24): 16 supported, none against, 8 not significant.**
+
+| rate of faulty VLs | THR against the better of `DeFT_P_i7` and `DeFT_B_i7` | LAT at 1.0 x Lsat |
+|---|---|---|
+| 1/16 | +1.3 / +2.9 / +5.2 | -12.1 / -9.6 / -9.0 |
+| 2/16 | +1.2 (n.s.) / +2.5 / +4.1 | -10.8 / -8.7 / -8.1 |
+| 4/16 | +1.0 (n.s.) / +1.7 / +3.1 | -10.1 / -7.0 / -8.0 |
+| 8/16 | -0.6 (n.s.) / -0.1 (n.s.) / +0.3 (n.s.) | +3.2 (n.s.) / +5.7 (n.s.) / +3.6 (n.s.) |
+
+* **At equal area about half of the lead is left up to 4/16 and none at 8/16.** With 4-flit buffers on both sides the main row has THR
+  +3.0 / +5.6 / +8.7 % at 1/16 and LAT -18.9 / -18.4 / -19.6 % (Part B).
+* **At 8/16 the variant is level, not ahead, in the family.** Unadjusted, three intervals exclude zero against the main row: THR on 2x2
+  (-0.6 [-1.2, -0.1]), LAT on 3x3 (+5.7 [+0.4, +11.2]) and, with the two further variants, LAT on 4x4 (+4.6 [+0.1, +9.3]). Under uniform
+  traffic alone the main row is behind at 8/16 in THR on 2x2 and 3x3 and in LAT on 3x3 and 4x4 (THR -0.9 / -1.1 / +0.4 %, LAT +5.0 /
+  +10.4 / +8.6 %; E.4); under hotspot traffic every interval includes zero.
+* **E2, `DeFT_Dis_i7` and `DeFT_Ran_i7` at 4/16 and 8/16** (E.3): they take 0.00 to 0.27 points of the THR effect and add 0.00 to 0.98
+  points to the LAT effect; no comparison changes side.
+* **Next to round 29** (E.2): the variants with 6-flit buffers of C3 have 1.32 times DeFT's router area, more than the main row. Against
+  them the main row had THR -2.0 / +0.7 / +5.3 % at 1/16 (four loads); against the variants with 7-flit interposer buffers over the same
+  four loads it has +1.5 / +2.9 / +5.5 %. The loss on 2x2 under faults belonged to the larger area.
+
+### Part F: three rows of the paper on the nine loads (`report/summary_F.md`; 9,600 runs, seeds 151, 152)
+* **F1, `CI_heurLA_O_LF`** (3,840 runs): 1.5 to 2.6 % less throughput than the main row in 11 of the 12 (size, rate); with four loads 1.6
+  to 2.7 % in the same 11.
+* **F2, `EB_best`** (1,920 runs, the rates 1/16 and 4/16): it reaches 110 / 89 / 82 % of the main row's THR gain over DeFT_P at 1/16 and
+  102 / 86 / 81 % at 4/16 (four loads: 113 / 92 / 80 and 102 / 87 / 80).
+* **F3, `LB_noVLrep`** (3,840 runs): every 95 % interval of the THR effect against the main row is within +-1 % with nine loads, as with
+  four; the effects are between -0.2 and +0.3 %.
+
+### Limits (`FINDINGS.md`, "Limits")
+* E3 was not run: against the best of the four variants with 7-flit interposer buffers the comparison exists at the rates 4/16 and 8/16
+  only. Family 30 is against the two variants of E1 and is complete.
+* Only the two families are tested; everything else is descriptive and unadjusted.
+* Under faults: two traffic patterns, two seeds per cell, 16 masks per size and rate. No load beyond 2.4 x Lsat was run under random
+  faults.
+* Part D has two loads, at which a row delivers as little as 13 % of what is offered. Where the accepted throughput has no plateau by
+  2.4 x Lsat (8 of the 33 pairs of scenario and size) the paper's THR is not a saturation throughput and depends on the top of the
+  ladder. Why the main row rises least there was not examined.
+* Equal area is the router area of round 29 (before layout, one flow); the two new rows were not synthesised.
+* The 6-flit variants of round 29 under faults and the rows of rounds 27 and 28 other than `EB_best` and `LB_noVLrep` keep four loads.
+* Answer 11 of `FINDINGS.md` (which sentences of the abstract and the conclusion change) is written without the paper draft.
+* The session was interrupted twice while the chain ran; the per-run files were committed on 4 and on 6 December, not at the end of
+  each part (`DECISIONS.md`).
+
+Start with `results_v30_grid/FINDINGS.md` (the answer in short, the eleven answers, what was stated in advance, the limits). Every
+table of the report is in `results_v30_grid/report/summary.md`; the tables for the paper are in `results_v30_grid/paper_data/`
+(`paper_data/README.md` lists them).

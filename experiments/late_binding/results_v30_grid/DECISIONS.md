@@ -47,3 +47,54 @@ The rule: where the prompt leaves a choice, the option that does not favour our 
   tested `tmux has-session -t lb_v30`, and tmux matches a session name by its beginning: the session of the watcher itself, `lb_v30w`,
   answered the test, and the watcher wrote "the chain of the parts exists already". Nothing was run twice and nothing was lost; the
   53 s are inside the 80 h. The test now asks for the exact name (`-t =lb_v30`).
+
+## While the chain ran (2 to 5 December)
+
+* **The chain ran without a stop and without me for most of the time.** The session ended twice while it ran. Each part checked its
+  runs (none missing, none twice, no dead-end event), wrote its per-run file, deleted its raw folder and applied the time rule by
+  itself (`time_rule.md` has the moment of every part). What needed the session was the commit: the per-run files of B, C, D and of
+  the first half of E1 were committed on 4 December, those of the second half of E1, E2, F1, F2 and F3 on 6 December, not at the end
+  of each part as the prompt asks. Nothing was run twice and no file was changed between its writing and its commit.
+* **The report tables of B, C and D were written while E and F still ran** (commit b5dcda4). No run of a later part depended on
+  them, and nothing of the design was changed after they were seen.
+
+## At the end of the runs (5 and 6 December)
+
+* **E3 was not run, and it is not run after the budget.** The time rule kept E3 dropped at the end of every part; at the end of the
+  last part 72.69 h had passed and E3 was estimated at 10.05 h, 82.74 h together. The 80 h ended on 5 December at 20:00. The prompt
+  takes a dropped part back "if the measured speed allows it"; it did not, so I did not start E3 in the 7.3 h that were left (it would
+  have been cut off or have run past the budget), and I did not run it after the budget either. This is not the option that favours
+  our methods less in its effect: E3 can only add references to the comparison at the rates 1/16 and 2/16. It is the option that
+  keeps the rule that was stated in advance. `FINDINGS.md` says in its first paragraph, in answer 9 and in its limits that this
+  comparison is not measured, and gives what is known without it (E2 at 4/16; the 4-flit variants at 1/16 and 2/16). Family 30 does
+  not need E3: it is against the two variants of E1 and is complete.
+* **Nothing was retuned and no row was changed; the simulator was not touched.** `bin/noxim` is the binary of the regression (A0)
+  through all parts.
+* **The four-load values of round 26 are computed again here**, from `fault_rate_runs.csv`, and equal round 26's `primary.csv` in
+  24 of 24 tests. They are the values against the best of the four DeFT variants (at 4/16: THR +2.6 / +3.2 / +4.9 %). The findings of
+  round 29 quote +2.6 / +3.3 / +5.2 % for the same rate; that is the comparison with the best of two variants and is not used here.
+* **Tables that the prompt did not ask for** and that are in the report because they explain a number: B.6 to B.9 (the structure of
+  the mask, which variant is the best, where the largest accepted throughput is, THR over nine against four loads per row), C.3
+  (the main row against `MTR_i7` and `RC_i7` alone), C.5, D.2 to D.4, E.2 (next to the 4-flit and the 6-flit variants), E.4 to E.6.
+  They are descriptive and unadjusted. Only the two families are tested.
+* **Changes of the report script after results were seen.** `report_v30.py f` stopped twice on a per-cent sign in a formatted line;
+  both were fixed before a table of Part F had been read. Then two columns were added to F.3 (the bound with four loads, the bound in
+  LAT) so that the clause of round 28 can be read from one table. No definition and no verdict was changed.
+* **Facts of Part D that are in `FINDINGS.md` and in no table** were computed after the results were seen, from
+  `paper_data/beyond_ladder.csv`: the share of the offered load that is delivered (22 to 80 % at 2.4 x Lsat, 13 to 62 % at 4.0), the
+  load at which the mean accepted throughput of a row is the largest, the rows that are more than 3 % below their largest value at
+  4.0 x Lsat, the (scenario, size) in which every row rises by more than 2 % or stays within 2 %, and the rank of the main row by its
+  rise. They are descriptive. The thresholds (2 %, 3 %) are those of the expectations in `PREREGISTRATION.md`.
+* **The rule for the abstract** (`PREREGISTRATION.md`, Part D: a change above 2 points of an effect over the six scenarios) does not
+  apply: the largest change is 0.9 points. The nine-load values stay.
+* **`FINDINGS.md`: the tables are copies.** A scratch tool copies each table from `report/` by the heading of its section; no figure
+  of a table is typed. The figures of the text were compared with the report files by a second scratch tool (every signed decimal,
+  every "a / b / c" and "a / b / c / d"); what it did not find are differences computed by hand and values of rows that are not next
+  to each other in a table (B.6, D.2), and these were checked by hand.
+* **Answer 11 is written without the paper.** The draft is not in the repository. As in round 29 the answer goes through the claims
+  that the prompt attributes to the paper and the headline numbers of rounds 25 to 29.
+* **README and `ARTIFACT.md`** are the two files of the directory that the prompt asks to update. In the README a section for round
+  30 is added and no earlier section is changed. In `ARTIFACT.md` the sentence on the loads of the fault runs, the list of the report
+  scripts, the variables and the check scripts get round 30.
+* **The keepalive of WSL** was started before the first detached job and is stopped when the last commit of the round is pushed.
+  `~/lbraw/v30` holds only the file with the start time.

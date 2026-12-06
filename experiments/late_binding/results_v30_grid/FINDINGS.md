@@ -327,12 +327,12 @@ The main row with 4-flit buffers against the better of `DeFT_P_i7` and `DeFT_B_i
   0.123.
 * **Where the variant is ahead outside the family.** Unadjusted, three intervals at 8/16 exclude zero against the main row: THR on 2x2
   (-0.6 %), LAT on 3x3 (+5.7 %) and, with the two further variants (question 9), LAT on 4x4 (+4.6 [+0.1, +9.3] %). In P99 at 8/16 the main
-  row is behind on 3x3 and 4x4: +8.1 [-1.1, +18.1] / +18.0 [+4.8, +33.0] / +13.3 [+1.0, +27.1] % (E.2). At 0.5 x Lsat its latency is lower
+  row is behind on 3x3 and 4x4: +8.1 [-1.1, +18.1] / +18.0 [+4.8, +33.0] / +13.3 [+1.0, +27.1] % (E.4). At 0.5 x Lsat its latency is lower
   at every size and rate, by 1.5 to 3.9 % (E.4).
-* **The two traffic patterns differ at 8/16** (E.4). Under uniform traffic alone the main row is behind: THR -0.9 [-1.3, -0.4] / -1.1
-  [-1.6, -0.6] / +0.4 [-0.6, +1.4] % and LAT +5.0 [-2.7, +13.4] / +10.4 [+3.8, +17.4] / +8.6 [+0.9, +16.8] %. Under hotspot traffic every
-  interval includes zero: THR -0.4 / +0.9 / +0.2 %, LAT +1.5 / +1.1 / -1.1 %. So "level" at half of the VLs faulty is a mean of a small
-  loss under uniform traffic and a draw under hotspot traffic.
+* **The two traffic patterns differ at 8/16** (E.4). Under uniform traffic alone the main row is behind in THR on 2x2 and 3x3 and in LAT
+  on 3x3 and 4x4: THR -0.9 [-1.3, -0.4] / -1.1 [-1.6, -0.6] / +0.4 [-0.6, +1.4] % and LAT +5.0 [-2.7, +13.4] / +10.4 [+3.8, +17.4] / +8.6
+  [+0.9, +16.8] %. Under hotspot traffic every interval includes zero: THR -0.4 / +0.9 / +0.2 %, LAT +1.5 / +1.1 / -1.1 %. So "level" at
+  half of the VLs faulty is a mean of a small loss under uniform traffic and a draw under hotspot traffic.
 * **In masks and cells** (E.6): the main row is behind in THR in 37 of the 192 masks and 97 of the 384 cells, in LAT in 38 and 70. At
   8/16 it is behind in THR in 12 / 8 / 6 of the 16 masks and in LAT in 12 / 11 / 10. `DeFT_B_i7` is the better of the two in 22 to 31 of
   the 32 cells of a size and rate in THR and in 18 to 24 in LAT.
@@ -450,7 +450,7 @@ Whoever holds the draft maps the claims to its sentences.
 | claim | number before this round | after this round | verdict |
 |---|---|---|---|
 | The main row is ahead of the best DeFT variant under random VL faults (round 26, four loads) | THR +3.3 / +5.5 / +8.9 % at 1/16, +3.0 / +4.6 / +6.8 % at 2/16, +2.6 / +3.2 / +4.9 % at 4/16, +0.6 (n.s.) / +1.4 / +2.0 % at 8/16; 22 of 24 tests | nine loads: +3.0 / +5.6 / +8.7, +3.0 / +4.7 / +6.7, +2.5 / +3.3 / +5.2 and +0.5 (n.s.) / +1.4 / +2.2 %; 22 of 24; LAT and P99 unchanged (LAT -18.9 / -18.4 / -19.6 % at 1/16, -6.0 (n.s.) / -7.1 / -13.2 % at 8/16) | holds with a new number |
-| The gain under hotspot traffic and faults is 2 to 4 % and may be a point too high | +2.1 to +3.6 % at 1/16 to 4/16 | +2.2 to +3.5 % | holds; the reservation can be dropped |
+| The gain under hotspot traffic and faults is 2 to 4 % and "may be about one point too high" (the prompt, "Where we are") | +2.1 to +3.6 % at 1/16 to 4/16 | +2.2 to +3.5 % | holds; the reservation can be dropped |
 | At the main row's area, without faults (round 29, four loads) | against the best of the four `X_i7`: THR -3.4 / +3.4 / +1.8 %; against the better DeFT variant: +0.1 (n.s.) / +5.5 / +3.6 % | -3.5 / +3.2 / +1.3 % and +0.3 (n.s.) / +5.6 / +3.2 %; LAT -0.5 (n.s.) / -1.6 / -2.4 % and -11.2 / -10.0 / -9.0 % as before | holds with a new number |
 | Under faults against DeFT variants with more buffers (round 29: 6-flit buffers, more area than the main row, four loads) | 1/16: THR -2.0 / +0.7 / +5.3 %, LAT -7.9 / -8.7 / -9.0 %; 4/16: THR -2.3 / -0.3 (n.s.) / +1.6 % | variants with the main row's area, nine loads (family 30): THR +1.3 / +2.9 / +5.2 % at 1/16, +1.2 (n.s.) / +2.5 / +4.1 % at 2/16, +1.0 (n.s.) / +1.7 / +3.1 % at 4/16, -0.6 / -0.1 / +0.3 % (n.s.) at 8/16; LAT -12.1 / -9.6 / -9.0 %, -10.8 / -8.7 / -8.1 %, -10.1 / -7.0 / -8.0 %, +3.2 / +5.7 / +3.6 % (n.s.) | **new sentence**: ahead at equal area up to 4/16, level at 8/16. "Ahead at every fault rate" **does not hold at equal area** |
 | Without faults against DeFT_P and against the best reference (round 25, nine loads) | THR +7.3 / +14.1 / +12.0 % and +0.0 / +6.7 / +6.0 % | unchanged; with the highest load at 4.0 x Lsat +7.1 / +13.6 / +11.3 % and -0.9 / +6.0 / +6.0 % | holds; the change is below the 2 points of the rule, the abstract keeps the nine-load values |

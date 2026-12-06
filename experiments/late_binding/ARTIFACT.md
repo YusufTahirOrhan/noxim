@@ -4,7 +4,8 @@ Collected in round 29 (`results_v29_review/PROMPT.md`, Part H) from the scripts 
 the loads, the fault patterns, the options of every row, the tuned values, DeFT's tables, the VC policy of MTR and RC, the order of the
 fallback, and which script writes which table of `paper_data/`. Paths are relative to the repository root; `LB` = `experiments/late_binding`.
 Where a number was computed for this file, the script is named. The traffic tables (`LB/traffic*/`) and DeFT's tables (`LB/luts/`) are not
-in the repository; the drivers write them again on demand (sections 2 and 7).
+in the repository; the drivers write them again on demand (sections 2 and 7). Round 30 added the nine loads of the fault runs
+(section 3), its two rows (section 5) and its tables (section 10).
 
 ## 1. The system and one run
 
@@ -33,7 +34,8 @@ in the repository; the drivers write them again on demand (sections 2 and 7).
   the loads of the ladder; LAT and P99 = at 1.0 x Lsat of DeFT_P (the fourth load).
 * **Seeds.** 101 and 102: ladders and tuning only, never evaluation. Round 25: 121-130 (131-135 fault sweep, 141-145 one-cycle router,
   41-43 traces). Round 26: 151, 152. Round 27: 161-170. Round 28: 171-180. Round 29: 181-190 (held-out scenarios), 191-195 (D2); its
-  other parts pair with the seeds of the round whose rows they reuse.
+  other parts pair with the seeds of the round whose rows they reuse. Round 30 has no seed of its own: 151 and 152 on the fault masks
+  of round 26, 121-130 on the scenarios of round 25, 181-190 on the three patterns of round 29.
 
 ## 2. The six traffic patterns (`LB/gen_traffic.py`)
 
@@ -71,8 +73,25 @@ Every scenario (size, traffic pattern, fault mask) has its own nine loads, deriv
 1.0 x Lsat), `grid` (0.0005 or 0.0001), `l0` (cycles), `pipe_all`. It has 53 entries: the ladders at `pipe_all 2` that the paper uses, and
 those at `pipe_all 0` of round 23 (the one-cycle router; `chiptrans` exists at `pipe_all 2` only). The fault-free mask is spelled `0x0000`
 on 2x2 and `0x0` on 3x3 and 4x4. `results_v25_confirm/load_points_v25.md` shows the 24 scenarios of round 25 with L0, Lsat and the ladder.
-The ladders under random faults are in `results_v26_faults/load_points_v26.json` (four loads, 0.5, 1.0, 1.4 and 2.0 x Lsat, per mask and
-traffic pattern; key without the pipe depth), those of round 29's three patterns in `results_v29_review/load_points_v29.json`.
+The ladders of round 29's three patterns are in `results_v29_review/load_points_v29.json`.
+
+**The loads of the fault runs.** Under random VL faults every cell (mask, traffic pattern) has its own Lsat of DeFT_P with 4-flit
+buffers, measured in round 26 by the rule above and stored in `results_v26_faults/load_points_v26.json` (key
+`<size>__<pattern>__<mask>`, without the pipe depth; `lsat`, `grid`, `l0`, and in `eval` the four loads that rounds 26 to 29 ran: 0.5,
+1.0, 1.4 and 2.0 x Lsat). Round 30 runs the other five, so that the fault runs have the nine loads of step 3:
+`results_v30_grid/load_points_v30.json`, key `fault`, has for each of the 384 cells `eval` (the nine rates, computed from the stored
+`lsat` and `grid` by `experiments_v30.ladder9`, the expression of step 3; `eval[3]` is 1.0 x Lsat) and `new` (the five rates of round
+30: 0.2, 0.8, 1.2, 1.6 and 2.4 x Lsat). No Lsat was measured again, and in every cell the loads 2, 4, 6 and 8 of the nine are the four stored loads
+(`results_v30_grid/load_points_v30.md`). Every row of a cell runs at these loads, whatever its buffers. With all nine loads under
+faults: the five rows of round 26 and `CI_heurLA_O_LF` (`fault_rate_runs.csv` with `results_v30_grid/fault_grid_runs.csv`), `EB_best`
+at the rates 1/16 and 4/16 (`results_v28_anchor/fault_runs.csv` with `early_fault_grid_runs.csv`), `LB_noVLrep`
+(`results_v28_anchor/novlrep_runs.csv` with `novlrep_grid_runs.csv`) and the DeFT variants with 7-flit interposer buffers
+(`results_v30_grid/ipos7_fault_runs.csv`, all nine loads in one file: `DeFT_P_i7` and `DeFT_B_i7` at the four rates, `DeFT_Dis_i7` and
+`DeFT_Ran_i7` at 4/16 and 8/16). The other rows of rounds 27 to 29 under faults keep the four loads.
+
+**Two loads beyond the ladder** (round 30, Part D): key `beyond` of the same file has, for the 24 cells of round 25 and the 9 cells of
+round 29, the stored ladder and the rates at 3.0 and 4.0 x Lsat (`beyond`; `experiments_v30.beyond_loads`, the expression of step 3).
+The paper's THR is over the nine loads; these two are a check of it.
 
 ## 4. Fault patterns
 
@@ -114,6 +133,7 @@ Printed from the drivers themselves (`experiments_v25.row_args`, `experiments_v2
 | `LB_b0` (round 29) | the main row with `lut_bias 0` (run on 2x2, where it differs) |
 | `LB_noLA` (round 29) | the main row with `heur_lookahead 0` |
 | `X_d5`, `X_d6`, `X_i7` (round 29; X = `DeFT_P`, `DeFT_B`, `MTR`, `RC`) | row X and `-buffer 5`, `-buffer 6` or `-buffer_ipos 7` |
+| `DeFT_Dis_i7`, `DeFT_Ran_i7` (round 30) | `DeFT_Dis` or `DeFT_Ran` and `-buffer_ipos 7` (`experiments_v30.row_args`) |
 | `LB_d6` (round 29) | the main row and `-buffer 6` |
 | `MTR_static`, `RC_static` (rounds 23 and 29) | `MTR` and `RC` without `-vc_per_hop 1` |
 | `EB_first` (round 29) | the main row with its own `lut_bias` (section 6) and `-deft_lb entry_commit first -deft_lb entry_stats 1` |
@@ -222,7 +242,8 @@ module `lb25_fallback`; there the vertical link is output 4, in the simulator 5)
 ## 10. Which script writes which table of `paper_data/`
 
 Every report script reads the per-run CSVs of its results folder and writes `paper_data/`; nothing there is edited by hand. Each script
-takes its results folder from an environment variable if set (`V25_RES` ... `V29_RES`).
+takes its results folder from an environment variable if set (`V25_RES` ... `V30_RES`). `report_v30.py` reads the per-run CSVs of
+round 30 together with those of the rounds that they extend.
 
 | folder | file | script (part) | content |
 |---|---|---|---|
@@ -251,6 +272,15 @@ takes its results folder from an environment variable if set (`V25_RES` ... `V29
 | | `early_more.csv` | `report_v29.py` (f) | `EB_first` and the age of the source's knowledge |
 | | `apps_loaded.csv` | `report_v29.py` (g) | the application traces of round 25 with `-netrace_compress S` (S per trace: the smallest of 2, 4, 8, 16, 32 at which DeFT_P's mean latency is 1.5 times its latency at S = 1), relative to DeFT_P; one trace of the nine reaches the factor (x264 at S = 16), the search for all nine is in `results_v29_review/trace_compress.md` |
 | | `hw_variants.csv` | `report_v29_hw.py` | area, timing, link budget and power of DeFT, the main row and its two variants |
+| `results_v30_grid/paper_data` | `fault_rate_effects_9.csv`, `fault_rate_per_mask_9.csv` | `report_v30.py` (b) | `fault_rate_effects.csv` and `fault_rate_per_mask.csv` of round 26 with THR over the nine loads, next to the four-load values |
+| | `equal_area_i7_9.csv` | `report_v30.py` (c) | the main row against the references with 7-flit interposer buffers without faults, THR over the nine loads on both sides, next to the four-load values of round 29 |
+| | `beyond_ladder.csv`, `beyond_effects.csv` | `report_v30.py` (d) | every row at the eleven loads up to 4.0 x Lsat; the THR effects of the main row with the highest load at 2.4, 3.0 and 4.0 x Lsat |
+| | `equal_area_faults_i7.csv` | `report_v30.py` (e) | under random VL faults: the main row against the DeFT variants with 7-flit interposer buffers, next to the comparisons with 4-flit and 6-flit buffers |
+| | `grid_more.csv` | `report_v30.py` (f) | `CI_heurLA_O_LF`, `EB_best` and `LB_noVLrep` under faults with THR over the nine loads, next to the four-load values |
+
+Where a table of round 30 and a table of an earlier round give the same comparison under faults, the one of round 30 has the paper's
+THR (nine loads) and the earlier one the four-load value; LAT and P99 are the same runs in both.
 
 The independent second computation of the tested families is `check_v25_families.py`, `check_v26_family.py`, `check_v27_family.py`,
-`check_v28_family.py` and `check_v29_family.py`; each writes `report/families_check.md` (or the file its header names) in its folder.
+`check_v28_family.py`, `check_v29_family.py` and `check_v30_family.py`; each writes `report/families_check.md` (or the file its header
+names) in its folder.
