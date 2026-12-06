@@ -167,6 +167,76 @@
      "fits": false
     }
    ]
+  },
+  {
+   "at": 1796389759.3520527,
+   "label": "the end of e1b",
+   "decisions": [
+    {
+     "item": "e3",
+     "estimate_hours": 10.080752169243809,
+     "spent_hours": 52.14972677489122,
+     "remaining_hours": 20.757372449520698,
+     "scale": 1.0150212975133637,
+     "fits": false
+    }
+   ]
+  },
+  {
+   "at": 1796424571.8386805,
+   "label": "the end of e2",
+   "decisions": [
+    {
+     "item": "e3",
+     "estimate_hours": 10.014236078868223,
+     "spent_hours": 61.81986194928487,
+     "remaining_hours": 10.606172457778543,
+     "scale": 1.0083238559708039,
+     "fits": false
+    }
+   ]
+  },
+  {
+   "at": 1796440320.4561794,
+   "label": "the end of f1",
+   "decisions": [
+    {
+     "item": "e3",
+     "estimate_hours": 10.0342679355142,
+     "spent_hours": 66.1944779211945,
+     "remaining_hours": 6.376433032342626,
+     "scale": 1.0103408444636304,
+     "fits": false
+    }
+   ]
+  },
+  {
+   "at": 1796448159.2268236,
+   "label": "the end of f2",
+   "decisions": [
+    {
+     "item": "e3",
+     "estimate_hours": 10.041899185210784,
+     "spent_hours": 68.3719142112467,
+     "remaining_hours": 4.254188286482194,
+     "scale": 1.0111092276991898,
+     "fits": false
+    }
+   ]
+  },
+  {
+   "at": 1796463707.3427362,
+   "label": "the end of f3",
+   "decisions": [
+    {
+     "item": "e3",
+     "estimate_hours": 10.050849689684494,
+     "spent_hours": 72.6908352981011,
+     "remaining_hours": 0.0,
+     "scale": 1.0120104454368921,
+     "fits": false
+    }
+   ]
   }
  ]
 }
