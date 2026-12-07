@@ -166,6 +166,11 @@
    "at": 1796663450.8360677,
    "label": "the end of b2b",
    "decisions": []
+  },
+  {
+   "at": 1796664363.9205081,
+   "label": "the end of b2c",
+   "decisions": []
   }
  ]
 }
