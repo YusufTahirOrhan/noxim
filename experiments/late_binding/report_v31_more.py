@@ -1,0 +1,355 @@
+"""v31, second report: what PREREGISTRATION.md states in advance next to the measured values, and three descriptive tables that
+report_v31.py does not have. Written after the pre-registration was committed and while the runs of Part B were being made, before any
+result of Part B was looked at; it changes nothing of report_v31.py and of the family.
+
+Usage: python3 report_v31_more.py        (V31_RES overrides the results directory, as for report_v31.py)
+Reads what report_v31.py reads (report_v31.build) -> report/more.md. Every effect that is also in paper_data/tables_effects.csv is
+compared with that file; the script fails if one differs.
+
+The ranges below are those of PREREGISTRATION.md ("What I expect") and the statements of PROMPT.md ("What I state in advance"), typed
+once here. A measured value is compared after rounding to one decimal, the precision in which the ranges were stated.
+"""
+import csv
+import math
+import os
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import report_v29 as R29  # noqa: E402
+import report_v31 as R31  # noqa: E402
+
+RES, OUT, PD = R31.RES, R31.OUT, R31.PD
+SIZES, MAIN, REFS5, REFS7, SIX, NEWP, OTHER2 = R31.SIZES, R31.MAIN, R31.REFS5, R31.REFS7, R31.SIX, R31.NEWP, R31.OTHER2
+PT, BT, PO, BO = R31.PT, R31.BT, R31.PO, R31.BO
+FREE, NORTH = R31.FREE, R31.NORTH
+NL = chr(10)
+eci, mean, isnan, sname = R29.eci, R29.mean, R29.isnan, R31.sname
+
+# PREREGISTRATION.md, "What I expect": (comparison, scenario, kind, metric) -> the range per size (None: no cell on that size)
+B1 = [
+    ('`DeFT_P_T` against `DeFT_P`', PT, 'DeFT_P', 'hotspot', 'free', 'THR', [(10, 20), (5, 13), (3, 8)]),
+    ('`DeFT_P_T` against `DeFT_P`', PT, 'DeFT_P', 'hotspot', 'north', 'THR', [(15, 30), (8, 18), (4, 11)]),
+    ('`DeFT_P_T` against `DeFT_P`', PT, 'DeFT_P', 'tornado', 'free', 'THR', [(6, 14), None, None]),
+    ('`DeFT_P_T` against `DeFT_P`', PT, 'DeFT_P', 'randperm', 'free', 'THR', [(3, 9), (-1.5, 1.5), (0, 3)]),
+    ('the main row against `DeFT_P_T`', MAIN, PT, 'hotspot', 'free', 'THR', [(1, 10), (7.5, 15.5), (15, 21)]),
+    ('the main row against `DeFT_P_T`', MAIN, PT, 'hotspot', 'north', 'THR', [(0.5, 13.5), (10, 20), (14, 21)]),
+    ('the main row against `DeFT_P_T`', MAIN, PT, 'tornado', 'free', 'THR', [(0, 7.5), None, None]),
+    ('the main row against `DeFT_P_T`', MAIN, PT, 'randperm', 'free', 'THR', [(-12, -7), (16, 19.5), (11.5, 15)]),
+    ('the main row against `DeFT_P_T`', MAIN, PT, 'hotspot', 'free', 'LAT', [(-25, -5), (-35, -10), (-45, -20)]),
+]
+FAM_B = {'THR': [(4.1, 5.6), (11.8, 13.1), (10.5, 11.5)], 'LAT': [(-25.5, -22.5), (-30, -26.5), (-32.5, -28)]}
+FIVE = [(0.5, 3.1), (8.7, 9.3), (8.9, 9.6)]
+B2 = [('chipperm', [(50, 65), (3, 20), (80, 100)]), ('chiptrans', [(9, 16), (25, 36), (38, 52)]), ('tornado', [(32, 58), (14, 23), (3, 9)]),
+      ('neighbour', [(15, 26), (2, 9), (13, 23)]), ('randperm', [(10, 24), (5, 11), (9, 17)]), ('hotspot', [None, (-2, 2), (-2, 2)])]
+MR = [('chipperm', [(-3, 3), (3, 20), (-3, 3)]), ('chiptrans', [(-3, 3), (-3, 3), (-3, 3)])]
+SEVEN_SIX = [(-0.7, 0.0), (4.0, 6.2), (5.2, 6.0)]
+CHIPPERM_3 = (8, 20)
+# PROMPT.md, "What I state in advance"
+PROMPT_RISE = (35, 15, 8)
+PROMPT_FALL = (1, 3)
+PROMPT_TM = (16.9, 19.5, 32.4)      # rounds 2, 6 and 8: DeFT_tm against DeFT under chipperm
+MY_BOUND = (25, 11.5, 6.6)          # PREREGISTRATION.md, reasoning (1)
+
+
+def main():
+    B = R31.build()
+    Do, Dn, state = B['Do'], B['Dn'], B['state']
+    USED = []
+
+    def D(p):
+        return Dn if p in NEWP else Do
+
+    def sc(z, p, kind='free'):
+        return (p, FREE[z] if kind == 'free' else NORTH[z])
+
+    def T(a, ref, z, pats, name, kind='free'):
+        scs = [sc(z, p, kind) for p in pats]
+        t = D(pats[0]).test(a, ref, z, scs, name)
+        t['scenarios'] = '+'.join(sname(s) for s in scs)
+        USED.append(t)
+        return t
+
+    def ran(row, z, p, kind='free'):
+        return state.get(({PT: PO, BT: BO}[row], z, p, kind)) == 'run'
+
+    def v1(t):
+        return None if isnan(t['effect_pct']) else round(t['effect_pct'], 1)
+
+    def inr(v, r):
+        return v is not None and r[0] <= v <= r[1]
+
+    def rcell(t, r):
+        """value [interval], the range, yes / no."""
+        v = v1(t)
+        if v is None:
+            return 'not run', None
+        ok = inr(v, r)
+        return '%s; expected %+g to %+g: **%s**' % (eci(t), r[0], r[1], 'yes' if ok else 'no'), ok
+
+    def five(ref, name):
+        out = []
+        for z in SIZES:
+            ms = [mean(D(p).lr(MAIN, ref, z, [sc(z, p)], name)) for p in NEWP + OTHER2]
+            out.append(100.0 * (math.exp(mean(ms)) - 1.0))
+        return out
+
+    def best7(z, p, name):
+        b = D(p).best(REFS7, z, sc(z, p), name)
+        return {PO: PT if ran(PT, z, p) else 'DeFT_P', BO: BT if ran(BT, z, p) else 'DeFT_B'}.get(b, b)
+
+    tally = []      # (statement, met?) of every range of mine
+    L = ['# v31: what was stated in advance next to the result, and three more tables (generated by report_v31_more.py)', '',
+         'The ranges are those of `PREREGISTRATION.md` ("What I expect") and the statements those of `PROMPT.md` ("What I state in advance"). Effects in per cent with',
+         'the 95 % interval over the ten seeds, as in `summary.md`; a value is compared with its range after rounding to one decimal. Everything here is descriptive',
+         'and unadjusted except the count of Family 31, which is that of `primary.csv`. This script was written before any result of Part B was looked at.', '']
+
+    # -----------------------------------------------------------------------------------------------------------------
+    # M1. PROMPT.md
+    # -----------------------------------------------------------------------------------------------------------------
+    L += ['## M1. What `PROMPT.md` states in advance', '',
+          '| statement | 2x2 | 3x3 | 4x4 | result |', '|---|---|---|---|---|']
+    rise = [T(PT, 'DeFT_P', z, ['hotspot'], 'THR') for z in SIZES]
+    ok = [v1(t) is not None and 0 < v1(t) < b for t, b in zip(rise, PROMPT_RISE)]
+    L.append('| under hotspot the throughput of DeFT "can rise by up to 35 / 15 / 8 %"; "I expect a smaller rise" (`DeFT_P_T` against `DeFT_P`, THR) | ' + ' | '.join(
+        '%s; below %d: %s' % (eci(t), b, 'yes' if o else 'no') for t, b, o in zip(rise, PROMPT_RISE, ok)) + ' | a rise below the bound on %d of 3 sizes |' % sum(ok))
+    old = [T(MAIN, 'DeFT_P', z, ['hotspot'], 'THR') for z in SIZES]
+    new = [T(MAIN, PT, z, ['hotspot'], 'THR') for z in SIZES]
+    shr = [o['effect_pct'] - n['effect_pct'] for o, n in zip(old, new)]
+    L.append('| "the lead of the main row over DeFT under hotspot to shrink on every size, most on 2x2" (the main row against `DeFT_P` -> against `DeFT_P_T`, THR) | ' + ' | '.join(
+        '%+.1f -> %+.1f (%+.1f points)' % (o['effect_pct'], n['effect_pct'], -s) for o, n, s in zip(old, new, shr)) + ' | shrinks on %d of 3 sizes; most on %s |' % (
+            sum(1 for s in shr if s > 0), SIZES[shr.index(max(shr))]))
+    old6 = [T(MAIN, 'DeFT_P', z, list(SIX), 'THR') for z in SIZES]
+    new6 = [T(MAIN, PO, z, list(SIX), 'THR') for z in SIZES]
+    fall = [round(o['effect_pct'] - n['effect_pct'], 1) for o, n in zip(old6, new6)]
+    ok = [PROMPT_FALL[0] <= f <= PROMPT_FALL[1] for f in fall]
+    L.append('| "the six-scenario gain over DeFT (paper: +7.3 / +14.1 / +12.0 %) to fall by one to three points" (THR, against `DeFT_P` -> against `DeFT_P` with its own tables) | ' + ' | '.join(
+        '%+.1f -> %+.1f (a fall of %.1f points): %s' % (o['effect_pct'], n['effect_pct'], f, 'yes' if k else 'no') for o, n, f, k in zip(old6, new6, fall, ok)) + ' | within one to three points on %d of 3 sizes |' % sum(ok))
+    for p in ('chipperm', 'chiptrans'):
+        a = [T(BT, 'DeFT_B', z, [p], 'THR') for z in SIZES]
+        extra = (' Rounds 2, 6 and 8 (`DeFT_tm` against `DeFT`, seven loads, other seeds): ' + ' / '.join('%+.1f' % v for v in PROMPT_TM) + '.') if p == 'chipperm' else ''
+        L.append('| "For `DeFT_B_T` I expect a large rise under the two chiplet patterns": %s (`DeFT_B_T` against `DeFT_B`, THR) | ' % p + ' | '.join(eci(t) for t in a) + ' | no number was stated.%s |' % extra)
+    for p in ('chipperm', 'chiptrans'):
+        a = [T(BT, ('MTR', 'RC'), z, [p], 'THR') for z in SIZES]
+        L.append('| "I do not know whether it then passes MTR and RC there": %s (`DeFT_B_T` against the best of `MTR` and `RC`, THR) | ' % p + ' | '.join(eci(t) for t in a) + ' | above the best of the two (interval above zero) on: %s; below on: %s |' % (
+            ', '.join(z for z, t in zip(SIZES, a) if not isnan(t['effect_pct']) and t['ci_low'] > 0) or 'no size', ', '.join(z for z, t in zip(SIZES, a) if not isnan(t['effect_pct']) and t['ci_high'] < 0) or 'no size'))
+    L.append('')
+
+    # -----------------------------------------------------------------------------------------------------------------
+    # M2. my ranges
+    # -----------------------------------------------------------------------------------------------------------------
+    L += ['## M2. What `PREREGISTRATION.md` expects ("What I expect")', '',
+          '### B1: `DeFT_P_T`', '',
+          '| comparison | scenario | metric | 2x2 | 3x3 | 4x4 |', '|---|---|---|---|---|---|']
+    for title, a, ref, p, kind, name, rs in B1:
+        cells = []
+        for z, r in zip(SIZES, rs):
+            if r is None:
+                cells.append('-')
+                continue
+            c, ok = rcell(T(a, ref, z, [p], name, kind), r)
+            cells.append(c)
+            if ok is not None:
+                tally.append(('%s, %s%s, %s, %s' % (title, p, ' with the north VLs faulty' if kind == 'north' else '', name, z), ok))
+        L.append('| %s | %s%s | %s | %s |' % (title, p, ', north VLs faulty' if kind == 'north' else '', name, ' | '.join(cells)))
+    L += ['', 'My bound for the rise of `DeFT_P_T` over `DeFT_P` under hotspot, if the link behind the VL of the hot router is the next limit: about ' + ' / '.join('%+g' % b for b in MY_BOUND) + ' %. Measured: ' + ' / '.join(
+        '%+.1f (%s)' % (t['effect_pct'], 'within' if v1(t) is not None and v1(t) <= b else 'above') if not isnan(t['effect_pct']) else 'not run' for t, b in zip(rise, MY_BOUND)) + '.', '']
+
+    prim = list(csv.DictReader(open(os.path.join(OUT, 'primary.csv'))))
+    L += ['### Family 31', '',
+          '| test | metric | 2x2 | 3x3 | 4x4 |', '|---|---|---|---|---|']
+    for name in ('THR', 'LAT'):
+        cells = []
+        for z, r in zip(SIZES, FAM_B[name]):
+            c, ok = rcell(T(MAIN, PO, z, list(SIX), name), r)
+            cells.append(c)
+            if ok is not None:
+                tally.append(('Family 31 (b), %s, %s' % (name, z), ok))
+        L.append('| (b) the main row against `DeFT_P` with its own tables, six scenarios | %s | %s |' % (name, ' | '.join(cells)))
+    sup = [x for x in prim if x['verdict'] == 'supported']
+    notsup = ['(%s) %s %s: %s' % (x['group'], x['size'], x['metric'], x['verdict']) for x in prim if x['verdict'] != 'supported']
+    only_ok = len(sup) == 12 or (len(sup) == 11 and notsup and notsup[0].startswith('(a) 2x2 THR'))
+    tally.append(('Family 31: 12 of 12 supported, or 11 with THR under hotspot on 2x2 not significant', only_ok))
+    L += ['', 'Expected: 12 of 12 supported, or 11 with THR under hotspot on 2x2 not significant. `primary.csv`: %d of %d supported%s: **%s**.' % (
+        len(sup), len(prim), ('; not supported: ' + '; '.join(notsup)) if notsup else '', 'yes' if only_ok else 'no'),
+          'The ranges of the six tests (a) are the rows "the main row against `DeFT_P_T`", hotspot, THR and LAT, of the table above.', '']
+
+    a5, b5 = five('DeFT_P', 'THR'), five(PO, 'THR')
+    cells = []
+    for z, v, r in zip(SIZES, b5, FIVE):
+        ok = inr(round(v, 1), r)
+        cells.append('%+.1f; expected %+g to %+g: **%s**' % (v, r[0], r[1], 'yes' if ok else 'no'))
+        tally.append(('the five scenarios not used for tuning against `DeFT_P` with its own tables, THR, %s' % z, ok))
+    L += ['### The five scenarios not used for tuning (mean of the five per-scenario effects, THR)', '',
+          '| against | 2x2 | 3x3 | 4x4 |', '|---|---|---|---|',
+          '| `DeFT_P` (paper: +4.9 / +9.0 / +9.6) | %s |' % ' | '.join('%+.1f' % v for v in a5),
+          '| `DeFT_P` with its own tables | %s |' % ' | '.join(cells), '']
+
+    L += ['### B2: `DeFT_B_T` against `DeFT_B`, THR', '',
+          '| scenario | 2x2 | 3x3 | 4x4 |', '|---|---|---|---|']
+    for p, rs in B2:
+        cells = []
+        for z, r in zip(SIZES, rs):
+            if r is None:
+                cells.append('-')
+                continue
+            c, ok = rcell(T(BT, 'DeFT_B', z, [p], 'THR'), r)
+            cells.append(c)
+            if ok is not None:
+                tally.append(('`DeFT_B_T` against `DeFT_B`, %s, THR, %s' % (p, z), ok))
+        L.append('| %s | %s |' % (p, ' | '.join(cells)))
+    L += ['', '### `DeFT_B_T` against the best of `MTR` and `RC`, THR', '',
+          'Expected: within 3 % of the best of the two under chipperm on 2x2 and 4x4 and under chiptrans on every size, the side not known; above both under chipperm on',
+          '3x3, by 3 to 20 %; below `RC` under tornado, neighbour and randperm.', '',
+          '| scenario | 2x2 | 3x3 | 4x4 |', '|---|---|---|---|']
+    for p, rs in MR:
+        cells = []
+        for z, r in zip(SIZES, rs):
+            c, ok = rcell(T(BT, ('MTR', 'RC'), z, [p], 'THR'), r)
+            cells.append(c)
+            if ok is not None:
+                tally.append(('`DeFT_B_T` against the best of `MTR` and `RC`, %s, THR, %s' % (p, z), ok))
+        L.append('| %s | %s |' % (p, ' | '.join(cells)))
+    for p in NEWP:
+        cells = []
+        for z in SIZES:
+            t = T(BT, 'RC', z, [p], 'THR')
+            if isnan(t['effect_pct']):
+                cells.append('not run')
+                continue
+            ok = v1(t) < 0
+            cells.append('%s; expected below `RC`: **%s**' % (eci(t), 'yes' if ok else 'no'))
+            tally.append(('`DeFT_B_T` below `RC`, %s, THR, %s' % (p, z), ok))
+        L.append('| %s (against `RC`) | %s |' % (p, ' | '.join(cells)))
+    L.append('')
+
+    L += ['### The best of seven references, THR', '']
+    b = best7('3x3', 'chipperm', 'THR')
+    ok = b == BT
+    tally.append(('`DeFT_B_T` is the best reference in THR under chipperm on 3x3', ok))
+    t = T(MAIN, tuple(REFS7), '3x3', ['chipperm'], 'THR')
+    ok2 = inr(v1(t), CHIPPERM_3)
+    tally.append(('under chipperm on 3x3 the lead of the main row falls to between +8 and +20 %', ok2))
+    L += ['* Expected: `DeFT_B_T` becomes the best reference under chipperm on 3x3. The best of seven there: `%s`: **%s**.' % (b, 'yes' if ok else 'no'),
+          '* Expected: the lead of the main row there falls from +25.4 %% to between +8 and +20 %%. Against the best of seven: %s: **%s**.' % (eci(t), 'yes' if ok2 else 'no')]
+    hb = [best7(z, 'hotspot', 'THR') for z in SIZES]
+    ok = all(x in ('DeFT_B', BT) for x in hb) and hb[0] == 'DeFT_B'
+    tally.append(('under hotspot `DeFT_B` (or `DeFT_B_T` on 3x3 and 4x4) stays the best reference in THR', ok))
+    L.append('* Expected: under hotspot `DeFT_B` (or, on 3x3 and 4x4, `DeFT_B_T`) stays the best reference. The best of seven: %s: **%s**.' % (', '.join('`%s`' % x for x in hb), 'yes' if ok else 'no'))
+    where = ['%s %s' % (p, z) for p in SIX + NEWP for z in SIZES if best7(z, p, 'THR') == PT]
+    tally.append(('`DeFT_P_T` is the best reference in THR nowhere', not where))
+    L.append('* Expected: `DeFT_P_T` becomes the best reference in THR nowhere. It is the best of seven in: %s: **%s**.' % (', '.join(where) or 'no (scenario, size)', 'yes' if not where else 'no'))
+    cells = []
+    for z, r in zip(SIZES, SEVEN_SIX):
+        c, ok = rcell(T(MAIN, tuple(REFS7), z, list(SIX), 'THR'), r)
+        cells.append('%s: %s' % (z, c))
+        tally.append(('the six scenarios against the best of seven, THR, %s' % z, ok))
+    L += ['* Expected: the main row against the best of seven over the six scenarios (paper, against the best of five: 0.0 / +6.7 / +6.0). ' + '; '.join(cells) + '.', '']
+
+    # reasoning (2), (3), (4) of the pre-registration: no range was given; the values
+    pb = [T(PT, 'DeFT_B', z, ['hotspot'], 'THR') for z in SIZES]
+    lat_old = [T(MAIN, 'DeFT_P', z, ['hotspot'], 'LAT') for z in SIZES]
+    lat_new = [T(MAIN, PT, z, ['hotspot'], 'LAT') for z in SIZES]
+    L += ['### Statements without a range', '',
+          '* "I expect `DeFT_P_T` below `DeFT_B` on 3x3 and 4x4 and near it on 2x2" (hotspot, THR): `DeFT_P_T` against `DeFT_B` ' + ' / '.join(eci(t) for t in pb) + '.',
+          '* "The LAT lead of the main row should shrink more than the THR lead" (hotspot, the main row against `DeFT_P` -> against `DeFT_P_T`): THR ' + ' / '.join(
+              '%+.1f -> %+.1f' % (o['effect_pct'], n['effect_pct']) for o, n in zip(old, new)) + '; LAT ' + ' / '.join('%+.1f -> %+.1f' % (o['effect_pct'], n['effect_pct']) for o, n in zip(lat_old, lat_new)) + '.',
+          '* "`DeFT_B_T` gets the same balance, so I expect it near `DeFT_P`" (THR, `DeFT_B_T` against `DeFT_P` with its own tables): chipperm ' + ' / '.join(
+              eci(T(BT, PO, z, ['chipperm'], 'THR')) for z in SIZES) + '; chiptrans ' + ' / '.join(eci(T(BT, PO, z, ['chiptrans'], 'THR')) for z in SIZES) + '.', '']
+    met = sum(1 for _, k in tally if k)
+    L += ['**Of the %d ranges and yes-or-no statements of mine above, %d are met and %d are not.** Not met:' % (len(tally), met, len(tally) - met), '']
+    L += ['* ' + s for s, k in tally if not k] or ['* none']
+    L.append('')
+
+    # -----------------------------------------------------------------------------------------------------------------
+    # M3. more comparisons
+    # -----------------------------------------------------------------------------------------------------------------
+    L += ['## M3. Comparisons that `summary.md` does not have', '',
+          '`DeFT_P_T` against `DeFT_B` under hotspot (with its own tables `DeFT_B` is `DeFT_B_T` on 3x3 and 4x4 where that row was run):', '',
+          '| mask | size | metric | `DeFT_P_T` against `DeFT_B` | `DeFT_P_T` against `DeFT_B` with its own tables |', '|---|---|---|---|---|']
+    for z in SIZES:
+        for n in ('THR', 'LAT', 'P99'):
+            L.append('| fault-free | %s | %s | %s | %s |' % (z, n, eci(T(PT, 'DeFT_B', z, ['hotspot'], n)), eci(T(PT, BO, z, ['hotspot'], n))))
+    L += ['', '`DeFT_B_T` against `MTR`, against `RC` and against `XY_SP`, each alone, THR:', '',
+          '| scenario | size | against `MTR` | against `RC` | against `XY_SP` | the best of five | the best of seven |', '|---|---|---|---|---|---|---|']
+    for p in SIX + NEWP:
+        for z in SIZES:
+            if ran(BT, z, p):
+                bst5 = D(p).best(REFS5, z, sc(z, p), 'THR')
+                L.append('| %s | %s | %s | %s | %s | %s | %s |' % (p, z, eci(T(BT, 'MTR', z, [p], 'THR')), eci(T(BT, 'RC', z, [p], 'THR')), eci(T(BT, 'XY_SP', z, [p], 'THR')), bst5, best7(z, p, 'THR')))
+    L.append('')
+
+    # -----------------------------------------------------------------------------------------------------------------
+    # M4. the busiest VL
+    # -----------------------------------------------------------------------------------------------------------------
+    L += ['## M4. The busiest VL into a chiplet, per load', '',
+          'Flits per cycle on the VL that carries the most packets from the interposer into a chiplet (`vl_max_up` of the per-run file: packets over the 10,000 cycles',
+          'of a run, times 8 flits, divided by 10,000), mean over the seeds. With `-pipe_all 2` a link carries at most 0.5 flits per cycle. The columns are the nine',
+          'loads in units of Lsat.', '']
+    for title, DD, rows, pats, kind in (('hotspot, fault-free', Do, ['DeFT_P', PT, 'DeFT_B', BT, MAIN], ['hotspot'], 'free'),
+                                        ('hotspot, north VLs faulty', Do, ['DeFT_P', PT, MAIN], ['hotspot'], 'north'),
+                                        ('chipperm', Do, ['DeFT_P', 'DeFT_B', BT, MAIN], ['chipperm'], 'free'),
+                                        ('chiptrans', Do, ['DeFT_P', 'DeFT_B', BT, MAIN], ['chiptrans'], 'free'),
+                                        ('tornado', Dn, ['DeFT_P', PT, 'DeFT_B', BT, MAIN], ['tornado'], 'free'),
+                                        ('randperm', Dn, ['DeFT_P', PT, 'DeFT_B', BT, MAIN], ['randperm'], 'free')):
+        T4 = vl_table(DD, rows, [(z, sc(z, pats[0], kind)) for z in SIZES])
+        if len(T4) > 2:
+            L += ['%s:' % title, ''] + T4 + ['']
+
+    # -----------------------------------------------------------------------------------------------------------------
+    # M5. accepted throughput per load where summary.md has no table
+    # -----------------------------------------------------------------------------------------------------------------
+    L += ['## M5. Mean accepted throughput per load, tornado and randperm', '']
+    for p in ('tornado', 'randperm'):
+        cs = [(z, sc(z, p)) for z in SIZES if ran(PT, z, p) or ran(BT, z, p)]
+        if cs:
+            L += ['%s (flits per node and cycle, mean over the seeds):' % p, '']
+            L += R31.curve_table(Dn, [('DeFT_P', 'DeFT_P'), (PT, PT), ('DeFT_B', 'DeFT_B'), (BT, BT), ('RC', 'RC'), (MAIN, 'main row')], cs)
+            L.append('')
+
+    # the cross-check with paper_data/tables_effects.csv
+    eff = {(r['size'], r['scenarios'], r['row'], r['reference'], r['metric']): r for r in csv.DictReader(open(os.path.join(PD, 'tables_effects.csv')))
+           if not r['statistic'].startswith('mean of the per-scenario')}
+    both = bad = 0
+    for t in USED:
+        r = eff.get((t['size'], t['scenarios'], t['row'], t['reference'], t['metric']))
+        if r is None or isnan(t['effect_pct']):
+            continue
+        both += 1
+        if (r['effect_pct'], r['ci_low'], r['ci_high']) != (str(t['effect_pct']), str(t['ci_low']), str(t['ci_high'])):
+            bad += 1
+            print('differs from tables_effects.csv:', t['size'], t['scenarios'], t['row'], t['reference'], t['metric'], t['effect_pct'], r['effect_pct'])
+    unt = {(r['size'], r['reference']): r['effect_pct'] for r in csv.DictReader(open(os.path.join(PD, 'tables_effects.csv')))
+           if r['statistic'].startswith('mean of the per-scenario') and r['metric'] == 'THR'}
+    for ref, vals in (('DeFT_P', a5), (PO, b5)):
+        for z, v in zip(SIZES, vals):
+            both += 1
+            if unt.get((z, ref)) != str(round(v, 2)):
+                bad += 1
+                print('differs from tables_effects.csv: five untuned', z, ref, round(v, 2), unt.get((z, ref)))
+    L += ['Cross-check: %d of the effects above are also in `paper_data/tables_effects.csv`; %d differ.' % (both, bad), '']
+    open(os.path.join(OUT, 'more.md'), 'w', encoding='utf-8', newline=NL).write(NL.join(L) + NL)
+    print(NL.join(L))
+    return 1 if bad else 0
+
+
+def vl_table(DD, rows, cells):
+    """Flits per cycle on the busiest VL into a chiplet, mean over the seeds, per load."""
+    L = ['| size | row | ' + ' | '.join('%.1f' % m for m in R29.MULTS) + ' |', '|---|---|' + '---|' * 9]
+    for z, s in cells:
+        for row in rows:
+            v = []
+            for i in range(9):
+                a = []
+                for sd in DD.seeds:
+                    k = (row, '%s-%s' % (z, s[0]), s[1], DD.lad(z, s)[i], sd)
+                    if k in DD.R and DD.R[k].get('vl_max_up') is not None:
+                        a.append(DD.R[k]['vl_max_up'] * 8 / 10000.0)
+                v.append('%.3f' % mean(a) if a else 'n/a')
+            if any(x != 'n/a' for x in v):
+                L.append('| %s | %s | %s |' % (z, 'main row' if row == MAIN else row, ' | '.join(v)))
+    return L
+
+
+if __name__ == '__main__':
+    sys.exit(main())

@@ -5,7 +5,8 @@ the loads, the fault patterns, the options of every row, the tuned values, DeFT'
 fallback, and which script writes which table of `paper_data/`. Paths are relative to the repository root; `LB` = `experiments/late_binding`.
 Where a number was computed for this file, the script is named. The traffic tables (`LB/traffic*/`) and DeFT's tables (`LB/luts/`) are not
 in the repository; the drivers write them again on demand (sections 2 and 7). Round 30 added the nine loads of the fault runs
-(section 3), its two rows (section 5) and its tables (section 10).
+(section 3), its two rows (section 5) and its tables (section 10). Round 31 added DeFT's tables for the traffic of a scenario
+(section 7), the two rows that read them (section 5) and its tables (section 10).
 
 ## 1. The system and one run
 
@@ -35,7 +36,8 @@ in the repository; the drivers write them again on demand (sections 2 and 7). Ro
 * **Seeds.** 101 and 102: ladders and tuning only, never evaluation. Round 25: 121-130 (131-135 fault sweep, 141-145 one-cycle router,
   41-43 traces). Round 26: 151, 152. Round 27: 161-170. Round 28: 171-180. Round 29: 181-190 (held-out scenarios), 191-195 (D2); its
   other parts pair with the seeds of the round whose rows they reuse. Round 30 has no seed of its own: 151 and 152 on the fault masks
-  of round 26, 121-130 on the scenarios of round 25, 181-190 on the three patterns of round 29.
+  of round 26, 121-130 on the scenarios of round 25, 181-190 on the three patterns of round 29. Round 31 has none either: 121-130 on
+  the scenarios of round 25, 181-190 on the three patterns of round 29.
 
 ## 2. The six traffic patterns (`LB/gen_traffic.py`)
 
@@ -138,6 +140,7 @@ Printed from the drivers themselves (`experiments_v25.row_args`, `experiments_v2
 | `MTR_static`, `RC_static` (rounds 23 and 29) | `MTR` and `RC` without `-vc_per_hop 1` |
 | `EB_first` (round 29) | the main row with its own `lut_bias` (section 6) and `-deft_lb entry_commit first -deft_lb entry_stats 1` |
 | `EB_best16`, `EB_best256` (round 29) | `EB_best` with its own T (section 6) and `-deft_lb oracle_period 16` or `256` |
+| `DeFT_P_T`, `DeFT_B_T` (round 31) | `DeFT_P` or `DeFT_B` with `-deft_vl_lut LB/results_v31_review/luts_v31/lut_<size>_<pattern>_<mask>.yaml`, the table made for the traffic of the scenario under test (section 7), in place of the table of round 23; no option differs (`experiments_v31.job_t`). **Run only in the cells in which the part of the table that the row reads selects another VL in a key with demand** (`results_v31_review/lut_diff.md`); in every other cell the `_T` row is the base row |
 
 What the options of the VN-based rows mean (`src/ConfigurationManager.cpp`): `-deft_vn_rr 1` DeFT's round-robin VN reassignment at the
 Down port, with a counter per router; `-deft_up_keep 1` the Up VL keeps the packet's VN, and VN1 is assigned at the destination boundary
@@ -209,6 +212,32 @@ ln(THR / THR of DeFT_P) - ln(LAT at 1.0 x Lsat / DeFT_P's) - ln(LAT at 0.5 x Lsa
     faults included: 0 of 3,840 exit entries and 0 of 256 entry entries differ on any mask.
   * DeFT_B's entry by the source router differs on all 66 masks (491 to 1,487 of its 3,840 entries).
   * The tables generated again with rho = 0.001 have the selections of the tables that the runs used (66 of 66).
+* **Tables for the traffic of a scenario** (round 31; `LB/experiments_v31.py a2_tables`, `gen_cmd`). The call above with the same rho,
+  the same mask and `--entry-model both`, plus
+  `--demand-table LB/<traffic folder>/<pattern>_<rate>.txt --traffic-profile-id table-<pattern>-time-averaged --output LB/results_v31_review/luts_v31/lut_<size>_<pattern>_<mask>.yaml`.
+  * **The demand** is the traffic table of the scenario at its Lsat load (the fourth load of the stored ladder; the selection does not
+    depend on the load). The generator reads the rate of every pair of routers, averaged over time where a line has an on/off period
+    (`movinghot`), and weights the load term of the objective with it; the distance term is unchanged. An exit point weighs what its
+    router sends to other chiplets, an entry point what its router receives from other chiplets (`entries_by_destination`) or what
+    its source router sends into the destination chiplet (`entries`). Equal weights give the table of round 23. The profile id is a
+    name in the head of the file and is read by nothing.
+  * **33 tables:** the nine patterns fault-free and `uniform` and `hotspot` with the North VL of every chiplet faulty, on three sizes.
+    About 40 MB, not in the repository. `results_v31_review/tables_v31.json` has the selected VL of every key of every table, the md5
+    of each file and the counts of `lut_diff.md`; the stage makes the tables again and fails if a table selects another VL than this
+    record, or if DeFT_P's counts are not those of `results_v31_review/PROMPT.md`.
+  * **Solver:** the problems with at most 64 points (exit, entry by the destination router, and entry by the source router on 2x2) by
+    the exact dynamic programme; entry by the source router on 3x3 and 4x4 (128 and 240 points) as a mixed-integer programme of the
+    same objective, `scipy.optimize.milp` (the HiGHS solver built into scipy 1.18.1; `mip_rel_gap` 0, every problem solved to
+    optimality). One table takes 1 to 109 s (`lut_diff.md`, "Solver and time").
+  * **What the simulator reads of a table:** per packet, the selected VL of the item of its source router and destination chiplet
+    (exit; for DeFT_B also the entry) or of its destination router (DeFT_P's entry). A **key with demand** is a key that a run of the
+    scenario looks up. Two tables that select the same VL in every key with demand give the same run, statistic for statistic.
+  * **Where the table for the traffic differs from the table of round 23, in keys with demand** (`lut_diff.md`). For DeFT_P: under
+    `hotspot` (the entry VL of 12 / 9 / 9 destination routers on 2x2 / 3x3 / 4x4), under `hotspot` with the North mask (the exit VL of
+    6 and the entry VL of 18 routers on every size), under `tornado` on 2x2 (12 and 8) and under `randperm` (4 and 3, 3 and 3, 1 and
+    2); nowhere else. For DeFT_B (entry by the source router): under `chipperm`, `chiptrans`, `tornado`, `neighbour` and `randperm` on
+    every size and under `hotspot` on 3x3 and 4x4; not under `uniform`, `localized` and `movinghot`. The rows `DeFT_P_T` and `DeFT_B_T`
+    (section 5) are run in these cells only (`DeFT_B_T` without faults only).
 
 ## 8. The VC policy of MTR and RC
 
@@ -242,8 +271,9 @@ module `lb25_fallback`; there the vertical link is output 4, in the simulator 5)
 ## 10. Which script writes which table of `paper_data/`
 
 Every report script reads the per-run CSVs of its results folder and writes `paper_data/`; nothing there is edited by hand. Each script
-takes its results folder from an environment variable if set (`V25_RES` ... `V30_RES`). `report_v30.py` reads the per-run CSVs of
-round 30 together with those of the rounds that they extend.
+takes its results folder from an environment variable if set (`V25_RES` ... `V31_RES`). `report_v30.py` reads the per-run CSVs of
+round 30 together with those of the rounds that they extend, and `report_v31.py` the two per-run files of round 31 together with
+`eval_runs.csv` of round 25 and `heldout_runs.csv` of round 29.
 
 | folder | file | script (part) | content |
 |---|---|---|---|
@@ -277,10 +307,13 @@ round 30 together with those of the rounds that they extend.
 | | `beyond_ladder.csv`, `beyond_effects.csv` | `report_v30.py` (d) | every row at the eleven loads up to 4.0 x Lsat; the THR effects of the main row with the highest load at 2.4, 3.0 and 4.0 x Lsat |
 | | `equal_area_faults_i7.csv` | `report_v30.py` (e) | under random VL faults: the main row against the DeFT variants with 7-flit interposer buffers, next to the comparisons with 4-flit and 6-flit buffers |
 | | `grid_more.csv` | `report_v30.py` (f) | `CI_heurLA_O_LF`, `EB_best` and `LB_noVLrep` under faults with THR over the nine loads, next to the four-load values |
+| `results_v31_review/paper_data` | `tables_effects.csv` | `report_v31.py` | DeFT_P and DeFT_B with the table for the traffic of the scenario: every comparison of the report, per size and scenario or group of scenarios (row, reference, metric: effect, 95 % interval, p; for the 12 tests of Family 31 the adjusted p and the verdict). `DeFT_P_own` and `DeFT_B_own` are the `_T` row where it was run and the base row elsewhere |
+| | `tables_per_cell.csv` | `report_v31.py` | per size, scenario and row: THR, LAT and P99 with their intervals; for a `_T` row whether it was run in the cell or is the base row there |
 
 Where a table of round 30 and a table of an earlier round give the same comparison under faults, the one of round 30 has the paper's
 THR (nine loads) and the earlier one the four-load value; LAT and P99 are the same runs in both.
 
 The independent second computation of the tested families is `check_v25_families.py`, `check_v26_family.py`, `check_v27_family.py`,
-`check_v28_family.py`, `check_v29_family.py` and `check_v30_family.py`; each writes `report/families_check.md` (or the file its header
-names) in its folder.
+`check_v28_family.py`, `check_v29_family.py`, `check_v30_family.py` and `check_v31_family.py`; each writes `report/families_check.md`
+(or the file its header names; round 31: `report/family_check.md`) in its folder. `report_v31_more.py` writes `report/more.md` of
+round 31 (the ranges stated in advance next to the measured values) and no table of `paper_data/`.
