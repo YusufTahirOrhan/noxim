@@ -136,6 +136,12 @@ to run were those of the pre-registration, in its order, under its time rule.
 part b1a had been seen, and its header says so. The reason: LAT and P99 are read at 1.0 x Lsat, and Lsat is the knee of `DeFT_P` with the
 tables for uniform traffic, which the prompt fixes ("it is not recomputed for a new row"). With the table for the traffic the knee of
 `DeFT_P` moves above that load under hotspot, so the LAT effect of the round depends on where the fixed load falls between the two
-knees. The script prints the mean latency and the LAT effects at each of the nine loads in the cells in which a `_T` row was run, and
-nothing else. It is descriptive, tests nothing and replaces no number: the LAT and P99 of the round, of Family 31 and of `paper_data/`
-are those at 1.0 x Lsat, as pre-registered. Its column of 1.0 x Lsat is compared with `paper_data/tables_effects.csv`.
+knees. The script prints the mean latency and the LAT effects at each of the nine loads in the cells in which a `_T` row was run (X1 to
+X4). It is descriptive, tests nothing and replaces no number: the LAT and P99 of the round, of Family 31 and of `paper_data/` are those
+at 1.0 x Lsat, as pre-registered. Its column of 1.0 x Lsat is compared with `paper_data/tables_effects.csv`.
+
+**One more table in that script, also after results (X5).** With the north VL of every chiplet faulty `summary.md` gives the hotspot cell
+only, per size. The paper's figure with that mask is over its two scenarios together (uniform and hotspot; round 30 quotes +21.1 / +24.2 /
++23.6 % against `DeFT_P`), so X5 gives that group against `DeFT_P` and against `DeFT_P` with its own tables, and under hotspot the main
+row against the better of `DeFT_P_T` and `DeFT_B`. `DeFT_B` is there with the table for uniform traffic: `DeFT_B_T` was not run with a
+fault mask, because B2 is without faults.

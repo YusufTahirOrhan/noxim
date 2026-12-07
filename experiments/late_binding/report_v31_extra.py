@@ -1,4 +1,4 @@
-"""v31, third report: the latency at every load of the ladder, in the cells in which a _T row was run.
+"""v31, third report: the latency at every load of the ladder in the cells in which a _T row was run, and the north mask as a group.
 
 WRITTEN AFTER RESULTS WERE SEEN (the first part of B1, hotspot): it is not part of the pre-registration, it tests nothing and it changes
 nothing of report_v31.py, of report_v31_more.py and of Family 31. The reason for it: LAT and P99 of the round are read at 1.0 x Lsat, and
@@ -91,6 +91,30 @@ def main():
             s = sc(z, p, kind)
             for a, ref, name in ((t, base, '`%s` against `%s`' % (t, base)), (MAIN, t, 'the main row against `%s`' % t), (MAIN, base, 'the main row against `%s`' % base)):
                 L.append('| %s | %s | %s | %s |' % (where(p, kind), z, name, eff_row(a, ref, z, s)))
+        L += ['']
+
+    # X5: the north mask (the cells of DeFT_P_T that summary.md gives per cell only)
+    def e3(a, ref, pats, n):
+        out = []
+        for z in SIZES:
+            t = Do.test(a, ref, z, [sc(z, p, 'north') for p in pats], n)
+            out.append('n/a' if isnan(t['effect_pct']) else eci(t))
+        return ' / '.join(out)
+
+    if all(state.get((PO, z, 'hotspot', 'north')) == 'run' for z in SIZES):
+        L += ['## X5. The north VL of every chiplet faulty: the two scenarios of round 25 together, and the better DeFT row under hotspot', '',
+              'At 1.0 x Lsat, as `summary.md`; 2x2 / 3x3 / 4x4. Under uniform traffic with the north mask the table of `DeFT_P` for the traffic is its table for',
+              'uniform traffic, so `DeFT_P` with its own tables is `DeFT_P` there and `DeFT_P_T` under hotspot.', '',
+              '| the two scenarios with the north mask (uniform, hotspot) | the main row against `DeFT_P` | the main row against `DeFT_P` with its own tables |', '|---|---|---|']
+        for n in ('THR', 'LAT', 'P99'):
+            L.append('| %s | %s | %s |' % (n, e3(MAIN, 'DeFT_P', ['uniform', 'hotspot'], n), e3(MAIN, PO, ['uniform', 'hotspot'], n)))
+        L += ['', 'Hotspot with the north mask. `DeFT_B` is the row with the table for uniform traffic: its table for the traffic differs there (`lut_diff.md`), and',
+              '`DeFT_B_T` was not run with a fault mask (B2 is without faults).', '',
+              '| metric | `DeFT_P_T` against `DeFT_B` | the main row against the better of `DeFT_P` and `DeFT_B` | the main row against the better of `DeFT_P_T` and `DeFT_B` | the better of `DeFT_P_T` and `DeFT_B` |',
+              '|---|---|---|---|---|']
+        for n in ('THR', 'LAT', 'P99'):
+            b = ', '.join({PO: PT}.get(x, x) for x in (Do.best(('DeFT_B', PO), z, sc(z, 'hotspot', 'north'), n) for z in SIZES))
+            L.append('| %s | %s | %s | %s | %s |' % (n, e3(PT, 'DeFT_B', ['hotspot'], n), e3(MAIN, ('DeFT_P', 'DeFT_B'), ['hotspot'], n), e3(MAIN, ('DeFT_B', PO), ['hotspot'], n), b))
         L += ['']
 
     # the column of 1.0 x Lsat against paper_data/tables_effects.csv
