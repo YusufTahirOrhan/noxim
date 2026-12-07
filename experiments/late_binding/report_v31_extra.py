@@ -117,6 +117,28 @@ def main():
             L.append('| %s | %s | %s | %s | %s |' % (n, e3(PT, 'DeFT_B', ['hotspot'], n), e3(MAIN, ('DeFT_P', 'DeFT_B'), ['hotspot'], n), e3(MAIN, ('DeFT_B', PO), ['hotspot'], n), b))
         L += ['']
 
+    # X6: the better of the two DeFT rows, each with the table for uniform traffic and each with its own table
+    def g3(pats, ref, n):
+        out = []
+        for z in SIZES:
+            t = D(pats[0]).test(MAIN, ref, z, [sc(z, p, 'free') for p in pats], n)
+            out.append('n/a' if isnan(t['effect_pct']) else eci(t))
+        return ' / '.join(out)
+
+    def own_name(x, z, p):
+        return {PO: PT, BO: BT}[x] if x in (PO, BO) and state.get((x, z, p, 'free')) == 'run' else {PO: 'DeFT_P', BO: 'DeFT_B'}.get(x, x)
+
+    L += ['## X6. The main row against the better of the two DeFT rows, with the tables for uniform traffic and with their own tables', '',
+          'The better of the two per (size, scenario, metric) by the mean over the seeds, as the best reference of `summary.md`, section 5; fault-free, at 1.0 x',
+          'Lsat for LAT and P99; 2x2 / 3x3 / 4x4. Family 31 compares with `DeFT_P` with its own tables; this table adds `DeFT_B` on both sides.', '',
+          '| scenarios | metric | against the better of `DeFT_P` and `DeFT_B` | against the better of the two with their own tables | the better with its own tables |',
+          '|---|---|---|---|---|']
+    for name, pats in [(p, [p]) for p in R31.SIX + R31.NEWP] + [('**the six of round 25**', R31.SIX), ('**tornado, neighbour, randperm**', R31.NEWP)]:
+        for n in ('THR', 'LAT', 'P99'):
+            b = ', '.join(own_name(D(pats[0]).best((PO, BO), z, sc(z, pats[0], 'free'), n), z, pats[0]) for z in SIZES) if len(pats) == 1 else ''
+            L.append('| %s | %s | %s | %s | %s |' % (name, n, g3(pats, ('DeFT_P', 'DeFT_B'), n), g3(pats, (PO, BO), n), b))
+    L += ['']
+
     # the column of 1.0 x Lsat against paper_data/tables_effects.csv
     eff = {(r['size'], r['scenarios'], r['row'], r['reference']): r for r in csv.DictReader(open(os.path.join(PD, 'tables_effects.csv')))
            if r['metric'] == 'LAT' and r['statistic'].startswith('mean over the seeds')}

@@ -316,4 +316,6 @@ THR (nine loads) and the earlier one the four-load value; LAT and P99 are the sa
 The independent second computation of the tested families is `check_v25_families.py`, `check_v26_family.py`, `check_v27_family.py`,
 `check_v28_family.py`, `check_v29_family.py`, `check_v30_family.py` and `check_v31_family.py`; each writes `report/families_check.md`
 (or the file its header names; round 31: `report/family_check.md`) in its folder. `report_v31_more.py` writes `report/more.md` of
-round 31 (the ranges stated in advance next to the measured values) and no table of `paper_data/`.
+round 31 (the ranges stated in advance next to the measured values) and `report_v31_extra.py` writes `report/extra.md` (the latency
+at every load of the ladder in the cells of the `_T` rows; written after results had been seen, descriptive); neither writes a table
+of `paper_data/`. Both are run after `report_v31.py`.

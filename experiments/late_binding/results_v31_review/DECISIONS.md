@@ -145,3 +145,10 @@ only, per size. The paper's figure with that mask is over its two scenarios toge
 +23.6 % against `DeFT_P`), so X5 gives that group against `DeFT_P` and against `DeFT_P` with its own tables, and under hotspot the main
 row against the better of `DeFT_P_T` and `DeFT_B`. `DeFT_B` is there with the table for uniform traffic: `DeFT_B_T` was not run with a
 fault mask, because B2 is without faults.
+
+**A last table in that script, after the results of the chiplet patterns (X6).** Family 31 compares the main row with `DeFT_P` with its
+own tables, as the prompt defines it. After part b2a `DeFT_B_T` is the better DeFT row under chipperm and chiptrans, so a reader who asks
+for the gain over DeFT may mean the better of the two DeFT rows, each with its own table. X6 gives the main row against the better of
+`DeFT_P` and `DeFT_B` per (size, scenario, metric), with the tables for uniform traffic and with their own tables: per scenario, over the
+six scenarios of round 25 and over tornado, neighbour and randperm. By construction it is the less favourable comparison for the main row.
+It is descriptive and replaces no number of the family.
