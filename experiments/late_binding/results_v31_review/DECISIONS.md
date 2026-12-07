@@ -111,3 +111,31 @@ repository.
 **What was looked at before the pre-registration.** The per-run files of rounds 25 and 29 (existing rows only: effects per scenario
 against `DeFT_P` and `DeFT_B`, the best reference per scenario, the mean accepted throughput per load and the busiest VL per load), the
 tables of A2 and `lut_diff.md`. No run of Part B existed.
+
+## After the pre-registration (7 December)
+
+**A second report script, written before any result.** `report_v31_more.py` (`report/more.md`) was written after the pre-registration was
+committed and while the first part of B1 was running, and it was committed before any result of Part B was looked at. It sets the ranges
+of `PREREGISTRATION.md` and the statements of `PROMPT.md` next to the measured values and says for each whether it was met, and it adds
+descriptive tables that `report_v31.py` does not have (the `_T` rows against single references, the busiest VL into a chiplet per load,
+the accepted throughput per load under tornado and randperm). It changes nothing of `report_v31.py` and of the family. A measured value
+is compared with its range after rounding to one decimal, the precision in which the ranges were stated. It was tried on the stand-in
+directory first, and it compares every effect that is also in `paper_data/tables_effects.csv` with that file.
+
+**The chain commits each part; the push is made from the Windows side.** `chain_v31.sh` commits the per-run file and `time_rule.md` at the
+end of every part. Git under WSL has no credentials for the remote, so a loop on the Windows side pushes each of these commits within a
+minute.
+
+**A report on the first part before the other parts were done.** When part b1a had ended (`DeFT_P_T` under hotspot, 540 runs), the report
+scripts were run on a copy of the per-run file in a scratch folder, so that the answers whose cells were complete could be written while
+the other parts ran. Family 31 needs only these cells and the runs of round 25, so its result was known from then on. No line of
+`report_v31.py`, `check_v31_family.py` and `report_v31_more.py` was changed after that, and the design did not change: the parts still
+to run were those of the pre-registration, in its order, under its time rule.
+
+**A third report script, written after results had been seen.** `report_v31_extra.py` (`report/extra.md`) was written after the result of
+part b1a had been seen, and its header says so. The reason: LAT and P99 are read at 1.0 x Lsat, and Lsat is the knee of `DeFT_P` with the
+tables for uniform traffic, which the prompt fixes ("it is not recomputed for a new row"). With the table for the traffic the knee of
+`DeFT_P` moves above that load under hotspot, so the LAT effect of the round depends on where the fixed load falls between the two
+knees. The script prints the mean latency and the LAT effects at each of the nine loads in the cells in which a `_T` row was run, and
+nothing else. It is descriptive, tests nothing and replaces no number: the LAT and P99 of the round, of Family 31 and of `paper_data/`
+are those at 1.0 x Lsat, as pre-registered. Its column of 1.0 x Lsat is compared with `paper_data/tables_effects.csv`.
