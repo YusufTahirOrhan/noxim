@@ -1,0 +1,13 @@
+size,row,reference,metric,scenarios,group,n_seeds,effect_pct,ci_low,ci_high,p,p_holm,verdict
+2x2,CI_heurLA_X_LF,DeFT_P_T,THR,hotspot,a,10,5.79,4.67,6.92,7.824e-07,3.13e-06,supported
+2x2,CI_heurLA_X_LF,DeFT_P_T,LAT,hotspot,a,10,-5.44,-6.77,-4.11,8.498e-06,2.549e-05,supported
+3x3,CI_heurLA_X_LF,DeFT_P_T,THR,hotspot,a,10,12.33,10.99,13.69,4.088e-09,3.27e-08,supported
+3x3,CI_heurLA_X_LF,DeFT_P_T,LAT,hotspot,a,10,-21.39,-28.17,-13.96,0.0001949,0.0003898,supported
+4x4,CI_heurLA_X_LF,DeFT_P_T,THR,hotspot,a,10,18.9,15.41,22.5,3.562e-07,1.781e-06,supported
+4x4,CI_heurLA_X_LF,DeFT_P_T,LAT,hotspot,a,10,-30.06,-40.18,-18.23,0.0005831,0.0005831,supported
+2x2,CI_heurLA_X_LF,DeFT_P_own,THR,uniform+localized+hotspot+chipperm+chiptrans+movinghot,b,10,4.91,4.68,5.14,3.132e-12,3.132e-11,supported
+2x2,CI_heurLA_X_LF,DeFT_P_own,LAT,uniform+localized+hotspot+chipperm+chiptrans+movinghot,b,10,-22.71,-25.72,-19.57,1.377e-07,8.263e-07,supported
+3x3,CI_heurLA_X_LF,DeFT_P_own,THR,uniform+localized+hotspot+chipperm+chiptrans+movinghot,b,10,12.6,12.07,13.13,8.069e-13,9.683e-12,supported
+3x3,CI_heurLA_X_LF,DeFT_P_own,LAT,uniform+localized+hotspot+chipperm+chiptrans+movinghot,b,10,-28.03,-29.74,-26.27,1.902e-10,1.712e-09,supported
+4x4,CI_heurLA_X_LF,DeFT_P_own,THR,uniform+localized+hotspot+chipperm+chiptrans+movinghot,b,10,11.16,10.68,11.65,1.103e-12,1.214e-11,supported
+4x4,CI_heurLA_X_LF,DeFT_P_own,LAT,uniform+localized+hotspot+chipperm+chiptrans+movinghot,b,10,-29.46,-32.37,-26.44,1.582e-08,1.107e-07,supported
