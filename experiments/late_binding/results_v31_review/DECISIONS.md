@@ -1,0 +1,80 @@
+# v31: decisions
+
+Choices that `PROMPT.md` leaves open, in the order in which they came up. Where there was a choice, the option that does not favour the
+main row was taken. Nothing here was decided after a result of Part B was seen, except where a section says so.
+
+## Before the gates (7 December)
+
+**No source file of the simulator is changed and no option is added.** `bin/noxim` is the binary of rounds 29 and 30 (md5 in
+`regression.md`). The two new rows are `DeFT_P` and `DeFT_B` of round 25 with another table file: `experiments_v31.job_t` builds the run of
+the base row with the code of rounds 25 and 29 (`experiments_v24.job`) and replaces the one argument after `-deft_vl_lut`.
+
+**The reference of the regression (A0).** The 1bc919f build, the last commit of round 29, as in round 30: rounds 30 and 31 change no source
+file, so a build of a later commit would be the same program. `regression.md` shows this with `git diff --name-only 1bc919f -- src
+bin/Makefile`, and the stage fails if that list is not empty.
+
+**A1 compares 120 runs, not 72.** The first group of `PROMPT.md` is "the main row, `DeFT_P`, `DeFT_B` and `MTR` on hotspot and chipperm,
+three sizes, at 1.0 and 2.4 x Lsat, seeds 121 and 122 (48 runs)". Four rows, two scenarios, three sizes, two loads and two seeds are 96
+runs; 48 would be one of the two loads or one of the two seeds, and the text does not say which. The whole product is run, so the 48 that
+were meant are among them. With the two other groups (12 and 12) the check has 120 runs, and all of them must be identical.
+
+**Which table is "the table for uniform traffic".** The file of round 23 that the old runs read, `luts/v23/lut_<size>_<mask>.yaml`, as it
+is on disk (A1 shows that it is the table the old runs used). It is not made again. Uniform traffic is also one of the nine scenarios of
+A2: its table for the traffic is generated from the traffic table of uniform traffic like every other one, and `lut_diff.md` shows whether
+that reproduces the file of round 23.
+
+**The generator call (A2).** The call of `experiments_v23._gen` (`--chiplets-x`, `--chiplets-y`, `--rho` of the size from
+`experiments_v10.CH5`: 0.01 / 0.01 / 0.001, `--fault-mask` of the cell, `--entry-model both`) plus `--demand-table` and
+`--traffic-profile-id table-<pattern>-time-averaged`. The profile id is a name that the generator writes into the head of the file; rounds
+2 to 8 set it the same way (`experiments_v5._gen`), and no code of the simulator reads it. Without it the head of a table for the traffic
+would carry the name of the uniform profile.
+
+**The demand of a cell.** The traffic table of the cell at its Lsat load, the fourth load of the stored ladder (`load_points_v25.json`;
+`load_points_v29.json` for tornado, neighbour and randperm). The two cells with the north VL of every chiplet faulty use their own ladder
+(the Lsat of `DeFT_P` under that mask).
+
+**Where the tables are, and what is in the repository.** `results_v31_review/luts_v31/lut_<size>_<pattern>_<mask>.yaml`. The 33 files
+have about 40 MB together and are not committed, like the tables of every earlier round (`luts/` is not in the repository). What is
+committed is `tables_v31.json`: for every table the selected VL of every key (the slot, one digit per key), the md5 of the file, and the
+counts of `lut_diff.md`. `python3 experiments_v31.py a2_tables` makes the tables again and fails if a table that was made again has
+another selected VL than this record.
+
+**What "identical table" means, and why an identical table is not run.** The simulator looks a table up per packet, by the source router
+and the destination (chiplet or router) of that packet, and reads the selected VL of the item; the other fields of an item
+(`ranked_vl_ids`, the endpoint ids, the costs) are parsed and checked when the file is loaded and are read by no routing code
+(`src/DeftVerticalLinkLut.cpp`, `src/routingAlgorithms/Routing_DEFT.cpp`, `src/DeftVirtualNetwork.cpp`; `ranked_vl_ids` occurs in no
+other source file). So two tables that select the same VL in every key that the traffic of a scenario uses give the same run, statistic
+for statistic. A **key with demand** is: for `exits`, a source router with demand to another chiplet; for `entries_by_destination`, a
+destination router with demand from another chiplet; for `entries`, a (source router, destination chiplet) with demand between them. The
+exit VL is stored per (source router, destination chiplet) but depends on the source router only (checked for every table), so `exits` is
+counted per source router, as `PROMPT.md` counts it ("routers with demand whose VL changes").
+
+**When a `_T` row is run.** `DeFT_P` reads `exits` and `entries_by_destination`; `DeFT_B` reads `exits` and `entries`. `DeFT_P_T` is run in
+a cell if `exits` or `entries_by_destination` differ in a key with demand, `DeFT_B_T` if `exits` or `entries` differ. `PROMPT.md` says
+"every (size, scenario) whose `entries` differ" for B2; a cell in which only the exit VLs differed would be another row for `DeFT_B` too,
+so both are counted. B2 is without faults: where the table of `DeFT_B` differs with the north mask, `lut_diff.md` says so and the row is
+not run.
+
+**The stop rule of A2.** The counts of `DeFT_P` (`exits`, `entries_by_destination`) of all 33 cells are compared with the table of
+`PROMPT.md`, zero for every cell that it does not list. One cell that differs stops the round (`a2_tables` ends with an error).
+
+**Drain tests (A3).** Every (row, table) that Part B runs: `DeFT_P_T` with the tables of its B1 cells (the cells with the north mask
+included), `DeFT_B_T` with the tables of its B2 cells. The protocol of round 26 (`experiments_v26_eval.drain_jobs`): all pairs, seed 1,
+`-pipe_all 2`, `-traffic_rng 1`. An all-pairs test uses every key of a table, also the keys without demand.
+
+**Per-run files.** `tm_eval_runs.csv` for the scenarios of round 25 (it extends `results_v25_confirm/eval_runs.csv`) and
+`tm_heldout_runs.csv` for tornado, neighbour and randperm (it extends `results_v29_review/heldout_runs.csv`); both have the columns of
+those two files, which are the same. The rows are named `DeFT_P_T-p2` and `DeFT_B_T-p2`.
+
+**The time rule.** One timing set per part and size (the runs of the part on that size at 0.2, 1.2 and 2.4 x Lsat with the first seeds,
+from 121, or from 181 for tornado, neighbour and randperm; as many seeds as make the set at least as large as the number of processes, so
+that a set runs at the width of the part), one after the other; the runs are runs of the design and are kept. The order of work is the order
+of priority: B1 (hotspot, then tornado and randperm), then `DeFT_B_T` under chipperm and chiptrans, then under tornado, neighbour,
+randperm, then under the other scenarios of round 25 where A2 finds a difference. At the end of the timing runs and of every part the time
+since the start of the timing runs plus the estimate of what is still to run, at the speed measured until then, is compared with 8 h;
+above it, parts are dropped from the end, and B1 and the two chiplet patterns are never dropped. What was dropped is taken back in the
+reverse order if it fits again.
+
+**The paper is not in the repository.** Answer 8 (which sentences of the abstract and the conclusion change) is written against the
+claims that `PROMPT.md` and the prompts of rounds 25 to 30 attribute to the paper, not against the text of draft v13. Which sentence
+carries which number is for the author to check.
