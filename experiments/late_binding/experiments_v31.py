@@ -439,7 +439,7 @@ def tables(nproc):
     os.makedirs(LUTD, exist_ok=True)
     gi = os.path.join(LUTD, '.gitignore')
     if not os.path.exists(gi):
-        open(gi, 'w', newline=NL).write('# the tables are made by `python3 experiments_v31.py a2_tables` and checked against ../tables_v31.json' + NL + '*.yaml' + NL + '*.tmp' + NL)
+        open(gi, 'w', newline=NL).write('# the tables are made by `python3 experiments_v31.py a2_tables` and checked against ../tables_v31.json' + NL + '*.yaml' + NL + '*.tmp' + NL + 'gen_seconds.json' + NL)
     from multiprocessing import Pool
     todo = [(z, p, m) for z in SIZES for p, m in cells(z)]
     for z, p, m in todo:

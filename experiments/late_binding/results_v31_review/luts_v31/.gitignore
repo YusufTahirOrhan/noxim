@@ -1,0 +1,4 @@
+# the tables are made by `python3 experiments_v31.py a2_tables` and checked against ../tables_v31.json
+*.yaml
+*.tmp
+gen_seconds.json
