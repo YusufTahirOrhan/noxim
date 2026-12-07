@@ -151,6 +151,11 @@
    "at": 1796659818.7369888,
    "label": "the end of b1b",
    "decisions": []
+  },
+  {
+   "at": 1796661732.448815,
+   "label": "the end of b2a",
+   "decisions": []
   }
  ]
 }
