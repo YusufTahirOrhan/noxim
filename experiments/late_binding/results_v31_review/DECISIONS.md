@@ -152,3 +152,17 @@ for the gain over DeFT may mean the better of the two DeFT rows, each with its o
 `DeFT_P` and `DeFT_B` per (size, scenario, metric), with the tables for uniform traffic and with their own tables: per scenario, over the
 six scenarios of round 25 and over tornado, neighbour and randperm. By construction it is the less favourable comparison for the main row.
 It is descriptive and replaces no number of the family.
+
+**The time rule dropped nothing.** The timing runs put the seven parts at 2.66 h. The rule was applied at the end of every part and
+never came near the budget: the chain ended 2.62 h after the start of the timing runs (0.985 times the estimate), of 8 h.
+
+**The session was interrupted once while the last part ran** (a usage limit, at about 20:30 on 7 December). The chain ran on
+unattended and committed the per-run file of the last part by itself. The report was run and the findings were written after the
+interruption, from the complete per-run files. Drafts of the answers had been written on partial data before it; answers 6 and 8 and
+the short answer were rewritten for the complete data, because the results of `DeFT_B_T` under tornado, neighbour and randperm came
+last and changed them (under tornado `DeFT_B_T` is ahead of the main row on every size).
+
+**The numbers of `FINDINGS.md` and of the README section were checked by a script** against `report/*.md`, the other files of the
+round and the findings of rounds 25 to 30: every decimal outside the copied tables has a source. The triples that the script could not
+find as a triple are differences in points, values without their sign or values read from three rows of a table; they were checked by
+hand.

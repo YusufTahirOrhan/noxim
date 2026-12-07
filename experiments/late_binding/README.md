@@ -1606,3 +1606,179 @@ The main row with 4-flit buffers against DeFT variants with 7-flit interposer bu
 Start with `results_v30_grid/FINDINGS.md` (the answer in short, the eleven answers, what was stated in advance, the limits). Every
 table of the report is in `results_v30_grid/report/summary.md`; the tables for the paper are in `results_v30_grid/paper_data/`
 (`paper_data/README.md` lists them).
+
+## Round 31 (results_v31_review/): DeFT and DeFT-B with tables for the traffic under test
+Draft v12 of the paper was reviewed twice from outside. One finding could not be settled without runs: DeFT ran with its tables for
+uniform traffic in every scenario, so the paper might show that late binding "beats the wrong table". This round makes DeFT's table for
+the traffic of every scenario with DeFT's own generator (`other/deft_vl_lut_generator.py --demand-table`, the call of round 23
+otherwise) and runs `DeFT_P` and `DeFT_B` with it wherever it selects another VL than the table for uniform traffic: `DeFT_P_T` in 10
+cells (Part B1, 900 runs) and `DeFT_B_T` in 17 cells without faults (Part B2, 1,530 runs), on the stored nine-load ladders and with the
+seeds of rounds 25 and 29, so that every new run is paired with the existing runs of its seed. The round takes no side: the new values
+are reported whichever way they moved. Nothing is retuned, no row is changed, no simulator option is added and no source file of the
+simulator is touched (`results_v31_review/regression.md`: `bin/noxim` is the binary that ran rounds 29 and 30). No file of an earlier
+round is modified. Rows, the tested family (Family 31, 12 tests) and what was expected are fixed in
+`results_v31_review/PREREGISTRATION.md`, committed before any run of Part B.
+
+**The answer.** The referee's point is real. The paper's comparison with `DeFT_P` survives it with smaller numbers; the comparison
+with the best reference does not survive it on every size, because `DeFT_B` with a table for the traffic becomes a much stronger
+reference. With DeFT's own table for the traffic the main row stays ahead of `DeFT_P` under hotspot and over the six scenarios of
+round 25 on every size, in THR and in LAT (Family 31: 12 of 12 supported, none against): under hotspot THR +5.8 / +12.3 / +18.9 % and LAT
+-5.4 / -21.4 / -30.1 % (2x2 / 3x3 / 4x4; the paper against `DeFT_P` with the table for uniform traffic: +21.3 / +21.5 / +24.4 and -60.0 / -54.7 /
+-52.5), over the six scenarios THR +4.9 / +12.6 / +11.2 % and LAT -22.7 / -28.0 / -29.5 % (+7.3 / +14.1 / +12.0 and -33.0 / -34.3 / -33.9). The table
+for hotspot traffic gives `DeFT_P` 14.7 / 8.2 / 4.6 % more throughput, and 27.9 / 18.2 / 13.1 % with the north VL of every chiplet
+faulty. Three results go against the main row. Under tornado on 2x2 the table gives `DeFT_P` 26.9 %, and `DeFT_P_T` is then ahead of
+the main row (THR -10.3 %, LAT +33.3 % for the main row); the gain over the five scenarios not used for tuning becomes +0.1 / +8.9 / +9.5 %
+(paper: +4.9 / +9.0 / +9.6). `DeFT_B` with its table for tornado traffic gains 88.9 / 47.9 / 15.7 % and is ahead of the main row on every
+size (THR -16.7 / -11.6 / -5.7 %, LAT +60.7 / +14.4 / +12.5 % for the main row). And under the chiplet patterns `DeFT_B_T` has 68.6 / 51.2 /
+109.5 % (chipperm) and 14.3 / 36.4 / 52.4 % (chiptrans) more throughput than `DeFT_B`, passes `MTR` and `RC` in all six cells and is the
+best reference there; under chipperm on 3x3 the main row is 17.1 % behind it, where it had its largest lead over the best of five
+(+25.4 %). Against the best of seven references (the five of the paper and the two `_T` rows) the main row has THR -0.7 / -1.1 / +3.9 %
+over the six scenarios (paper, best of five: 0.0 / +6.7 / +6.0) and -7.9 / +0.1 / +3.6 % over tornado, neighbour and randperm (-1.7 / +6.8 /
++7.5); its latency at the Lsat load stays lower over the six scenarios (-8.2 / -4.2 / -11.0 %; it was -11.1 / -9.7 / -13.2). The main row
+stays ahead of `DeFT_B_T` under chiptrans, neighbour, randperm and hotspot on every size and under chipperm on 2x2 and 4x4. The
+latency figures are read at the Lsat of `DeFT_P` with the table for uniform traffic, which the round does not measure again; where a
+`_T` row has its knee above that load they depend strongly on the load (`report/extra.md`). The comparisons under random VL faults
+(rounds 26 to 30) are not in this round and are still against DeFT variants with tables for uniform traffic.
+
+* **Rows.** No row is changed. Two rows are new: `DeFT_P_T` and `DeFT_B_T`, which are `DeFT_P` and `DeFT_B` of round 25 with one other
+  argument, the table file after `-deft_vl_lut` (`experiments_v31.job_t`). The table is made by the generator call of round 23 (the same
+  rho, the same fault mask, `--entry-model both`) plus `--demand-table`, the traffic table of the cell at its Lsat load. `DeFT_P` reads
+  the exit VL of the source router and the entry VL of the destination router of a packet, `DeFT_B` the exit VL and the entry VL of the
+  (source router, destination chiplet). A `_T` row is run only where the part of the table that it reads differs from the table for
+  uniform traffic in a key with demand: `DeFT_P_T` in 10 cells, `DeFT_B_T` in 17 (`lut_diff.md`); in every other cell it is the existing
+  row. Every run: `-pipe_all 2`, `-traffic_rng 1`, the VN options of round 25, 10,000 cycles with 2,000 of warm-up, the nine loads of the
+  stored ladders (`load_points_v25.json`, `load_points_v29.json`). No new seed: 121 to 130 on the scenarios of round 25, 181 to 190 on
+  `tornado`, `neighbour` and `randperm`; every new run is paired with the existing runs of the same seed.
+* **Per-run files** (2,430 runs, none missing, no dead-end event):
+
+  | file | runs | extends |
+  |---|---|---|
+  | `tm_eval_runs.csv` | 1,260 (`DeFT_P_T` under hotspot, without faults and with the north mask, 540; `DeFT_B_T` under chipperm and chiptrans 540, under hotspot on 3x3 and 4x4 180) | `results_v25_confirm/eval_runs.csv` |
+  | `tm_heldout_runs.csv` | 1,170 (`DeFT_P_T` under tornado on 2x2 and under randperm 360; `DeFT_B_T` under tornado, neighbour and randperm 810) | `results_v29_review/heldout_runs.csv` |
+
+* **Drivers.** `experiments_v31.py` (every stage; a run of the base row is built by the code of round 24, `experiments_v24.job`, and gets
+  the other table), `chain_v31.sh
+  timing|run|all` (the round unattended: the timing runs, then the parts in the order of priority; stops at the first failed check,
+  applies the time rule and commits the per-run file at the end of every part), `report_v31.py` (`report/summary.md`, `report/primary.csv`,
+  `paper_data/`), `check_v31_family.py` (Family 31 a second time without the report's code, `report/family_check.md`),
+  `report_v31_more.py` (`report/more.md`: what was stated in advance next to the results; written before any result was looked at),
+  `report_v31_extra.py` (`report/extra.md`: the latency at every load of the ladder; written after the first results, descriptive).
+```
+bash build_ref.sh 1bc919f && python3 experiments_v31.py regress 12          # A0; nothing is built in bin/
+python3 experiments_v31.py a1_reuse 12 && python3 experiments_v31.py a2_tables 12 && python3 experiments_v31.py a3_drain 12
+bash detach.sh v31 bash chain_v31.sh all        # the timing runs and the 8 h rule, then b1a b1b b2a b2e b2b b2c b2d
+python3 report_v31.py && python3 check_v31_family.py && python3 report_v31_more.py && python3 report_v31_extra.py
+```
+(The tables are written to `results_v31_review/luts_v31/`, about 40 MB, not in the repository; `a2_tables` makes them again and checks
+them against `tables_v31.json`. The raw outputs stay under `~/lbraw/v31` until the stage that writes the CSV.)
+
+### Gates
+* **Regression** (`regression.md`): 84 / 84 byte-identical to the build of the last commit of round 29 (1bc919f), with the options absent
+  and with every option given at its default, and to the e7569b1 build. `bin/noxim` is the file of that build; nothing was built.
+* **Reuse check** (`reuse_check.md`): 120 runs of rounds 25 and 29 made again with the tables of round 23 as they are on disk (108 of
+  `eval_runs.csv`, 12 of `heldout_runs.csv`): 120 / 120 identical in every column of their per-run file. So the files in `luts/v23/` are
+  the tables that the old runs used.
+* **Tables** (`lut_diff.md`, `tables_v31.json`): 33 tables (nine scenarios without faults, uniform and hotspot with the north mask, three
+  sizes). For `DeFT_P` the number of routers whose VL changes is the number that the prompt gives in each of the 33 cells: it differs
+  under hotspot (with and without the north mask) on every size, under tornado on 2x2 and under randperm on every size, and nowhere
+  else. For `DeFT_B` it differs under chipperm, chiptrans, tornado, neighbour and randperm on every size and under hotspot on 3x3 and
+  4x4. With the table for uniform traffic `DeFT_B` puts up to 75.0 / 68.8 / 93.8 % of the traffic into a chiplet on one VL in these
+  cells; an even split is 25.0 %. The `entries` problems of 3x3 and 4x4 are solved as mixed-integer programmes (`scipy.optimize.milp`,
+  scipy 1.18.1, HiGHS), every one to optimality.
+* **Drain tests** (`drain_v31.csv`): `DeFT_P_T` with each of its 10 tables and `DeFT_B_T` with each of its 17, all pairs: 27 / 27, no
+  dead-end event.
+* **Time rule** (`runtime_estimate.md`, `time_rule.md`, `drops.json`): the timing runs estimated the seven parts at 2.66 h against the
+  budget of 8 h. Nothing was dropped; the chain ended 2.62 h after the start of the timing runs.
+
+### Family 31 (`report/summary.md`, section 1; Holm over 12 two-sided tests)
+12 of 12 supported, none against. A script that shares no code with the report computes the family again from the per-run files and
+agrees in every test (`report/family_check.md`).
+
+| test | 2x2 | 3x3 | 4x4 |
+|---|---|---|---|
+| (a) hotspot, the main row against `DeFT_P_T`, THR | +5.8 [+4.7, +6.9] | +12.3 [+11.0, +13.7] | +18.9 [+15.4, +22.5] |
+| (a) hotspot, the main row against `DeFT_P_T`, LAT | -5.4 [-6.8, -4.1] | -21.4 [-28.2, -14.0] | -30.1 [-40.2, -18.2] |
+| (b) the six scenarios, the main row against `DeFT_P` with its own tables, THR | +4.9 [+4.7, +5.1] | +12.6 [+12.1, +13.1] | +11.2 [+10.7, +11.7] |
+| (b) the six scenarios, the main row against `DeFT_P` with its own tables, LAT | -22.7 [-25.7, -19.6] | -28.0 [-29.7, -26.3] | -29.5 [-32.4, -26.4] |
+
+### Part B1: `DeFT_P_T` (`report/summary.md`, sections 2 to 4; 900 runs)
+* **Hotspot.** `DeFT_P_T` against `DeFT_P`: THR +14.7 / +8.2 / +4.6 %, LAT -57.7 / -42.4 / -32.1 %; with the north VL of every chiplet
+  faulty THR +27.9 / +18.2 / +13.1 %. The main row against `DeFT_P_T`: THR +5.8 / +12.3 / +18.9 %, LAT -5.4 / -21.4 / -30.1 %, P99 -14.6 /
+  -57.2 / -72.8 % (against `DeFT_P`: +21.3 / +21.5 / +24.4, -60.0 / -54.7 / -52.5, -79.5 / -86.2 / -89.1); with the north mask THR +2.1 / +9.6 /
+  +11.5 % (+30.6 / +29.6 / +26.2) and LAT -4.0 / -6.5 / -9.7 % (-25.6 / -57.4 / -64.2). The prompt gave 35 / 15 / 8 % as the most that the
+  table can give DeFT if the VL of the hot router alone is the limit; the rise is less than half of that on 2x2. The busiest VL into a
+  chiplet stops at about 0.40 flits per cycle with either table (`report/more.md`, M4), which is below what a VL carries in other
+  scenarios (0.47 to 0.49).
+* **The six scenarios against `DeFT_P` with its own tables:** THR +4.9 / +12.6 / +11.2 % (paper: +7.3 / +14.1 / +12.0), LAT -22.7 / -28.0 /
+  -29.5 % (-33.0 / -34.3 / -33.9), P99 -38.9 / -53.9 / -55.7 % (-51.8 / -61.8 / -62.0). Only hotspot changes: in the other five scenarios the
+  table of `DeFT_P` for the traffic is its table for uniform traffic.
+* **Tornado on 2x2.** `DeFT_P_T` against `DeFT_P`: THR +26.9 %, LAT -49.4 %. The main row against `DeFT_P_T`: THR -10.3 [-10.6, -10.0] %,
+  LAT +33.3 [+27.0, +39.9] %, P99 +74.6 % (against `DeFT_P`: +13.8, -32.5, -42.4). `DeFT_P_T` passes the five references of the paper
+  there; `DeFT_B_T` is 7.7 % above it (Part B2).
+* **Randperm.** `DeFT_P_T` against `DeFT_P`: THR -0.5 / +0.6 / +0.2 %. The main row against `DeFT_P_T`: THR -3.9 / +16.8 / +14.8 % (against
+  `DeFT_P`: -4.3 / +17.6 / +15.0), LAT -28.9 / -37.5 / -44.1 % (-40.6 / -42.7 / -44.2).
+* **The five scenarios not used for tuning** (localized, movinghot, tornado, neighbour, randperm; no test): THR +0.1 / +8.9 / +9.5 %
+  against `DeFT_P` with its own tables (paper: +4.9 / +9.0 / +9.6), LAT -15.7 / -32.4 / -26.3 % (-29.0 / -33.6 / -26.3).
+* **The latency at every load** (`report/extra.md`, made after the first results; descriptive). Under hotspot the main row against
+  `DeFT_P_T` has LAT -2.6 / -8.4 / -9.3 % at 0.8 x Lsat, -5.4 / -21.4 / -30.1 % at 1.0 x Lsat and -43.9 / -68.5 / -70.4 % at 1.2 x Lsat;
+  against `DeFT_P` -10.8 / -15.8 / -12.6, -60.0 / -54.7 / -52.5 and -80.8 / -77.5 / -73.0 %.
+
+### Part B2: `DeFT_B_T` without faults (`report/summary.md`, sections 4 and 5; 1,530 runs; pre-registered for chipperm and chiptrans, descriptive for the rest)
+* **The chiplet patterns.** `DeFT_B_T` against `DeFT_B`: THR +68.6 / +51.2 / +109.5 % under chipperm and +14.3 / +36.4 / +52.4 % under
+  chiptrans (rounds 2 to 8 had +16.9 / +19.5 / +32.4 % under chipperm with the tables of that time). Against the best of `MTR` and `RC`:
+  +3.4 / +59.4 / +9.6 % and +1.2 / +3.7 / +4.2 %, above both in all six cells. The main row against `DeFT_B_T`: THR +4.2 / -17.1 / +0.6 %
+  under chipperm and +1.5 / +1.6 / +2.1 % under chiptrans (against the best of five: +7.8 / +25.4 / +8.7 and +2.7 / +5.4 / +6.4), LAT -25.9 /
+  +4.1 / -18.8 % and -22.1 / -11.2 / -36.7 %.
+* **Tornado.** `DeFT_B_T` against `DeFT_B`: THR +88.9 / +47.9 / +15.7 %; against the best of `MTR` and `RC`: +21.6 / +20.0 / +8.1 %. It is
+  the best of all rows on every size. The main row against `DeFT_B_T`: THR -16.7 [-16.9, -16.5] / -11.6 [-11.8, -11.3] / -5.7 [-5.8, -5.6] %,
+  LAT +60.7 / +14.4 / +12.5 % (against the best of five, `RC`: THR +1.3 / +6.1 / +1.9 %, LAT -17.9 / -40.9 / -8.6 %). At 0.2 x Lsat the
+  busiest VL into a chiplet carries 0.072 / 0.062 / 0.064 flits per cycle with `DeFT_B_T` and 0.098 / 0.099 / 0.104 with the main row
+  (`report/more.md`, M4); why the main row is behind was not examined.
+* **Neighbour and randperm.** `DeFT_B_T` against `DeFT_B`: THR +26.9 / +11.9 / +30.0 % and +4.3 / +6.9 / +16.2 %. The main row stays ahead of
+  `DeFT_B_T`: THR +6.5 / +1.7 / +5.3 % and +4.4 / +18.5 / +11.9 %, LAT -22.2 / -14.5 / -17.1 % and -25.6 / -46.3 / -43.5 %.
+* **Hotspot on 3x3 and 4x4.** The two tables of `DeFT_B` differ in about a third of the keys and are equally even; `DeFT_B_T` against
+  `DeFT_B`: THR +0.3 [-0.2, +0.8] and -0.1 [-1.5, +1.2] %.
+* **`DeFT_B_T` against `DeFT_P` with its own tables:** THR +5.5 / +62.6 / +8.0 % under chipperm, +1.8 / +4.3 / +5.0 % under chiptrans, +7.7 /
+  +24.2 / +9.5 % under tornado, +4.5 / +6.6 / +9.7 % under neighbour and -7.9 / -1.4 / +2.5 % under randperm. With matched tables `DeFT_B` is
+  the better DeFT row in 13 of these 15 cells.
+
+### The best of seven references (`report/summary.md`, section 5; `report/extra.md`, X6)
+* A `_T` row is the best reference in THR in 13 of the 27 (scenario, size) without faults, always `DeFT_B_T`: under chipperm,
+  chiptrans and tornado on every size, under neighbour on 3x3 and 4x4, under randperm on 4x4 and under hotspot on 3x3. In LAT and P99
+  `DeFT_P_T` is the best reference under hotspot on 2x2.
+* **The six scenarios of round 25**, the main row against the best of seven: THR -0.7 [-1.0, -0.5] / -1.1 [-1.3, -0.8] / +3.9 [+3.6, +4.2] %
+  (best of five: 0.0 / +6.7 / +6.0), LAT -8.2 / -4.2 / -11.0 % (-11.1 / -9.7 / -13.2), P99 -15.9 / -12.0 / -24.3 % (-24.4 / -27.3 / -29.6).
+* **Tornado, neighbour and randperm together:** THR -7.9 [-8.2, -7.6] / +0.1 [-0.1, +0.3] / +3.6 [+3.3, +3.9] % (best of five: -1.7 / +6.8 /
+  +7.5), LAT +10.4 / -12.6 / -14.3 % (-11.7 / -29.9 / -20.0).
+* **Against the better of `DeFT_P` and `DeFT_B`, each with its own table** (X6, a table made after results had been seen): THR +3.2 /
+  +1.1 / +6.2 % over the six scenarios (with the tables for uniform traffic: +4.4 / +9.2 / +8.4) and -5.2 / +1.7 / +3.6 % over tornado,
+  neighbour and randperm (+6.6 / +11.9 / +11.1).
+
+### What was stated in advance (`report/more.md`; `FINDINGS.md`, "Compared with what was stated in advance")
+The three statements of the prompt on `DeFT_P_T` hold: the rise under hotspot is below 35 / 15 / 8 %, the hotspot lead shrinks on every
+size and most on 2x2, and the six-scenario gain falls by 2.4 / 1.5 / 0.8 points (one to three were expected). The rise of `DeFT_B_T`
+under the chiplet patterns is larger than in rounds 2 to 8, and it passes `MTR` and `RC` there. Of the 72 ranges and statements of
+`PREREGISTRATION.md`, 37 are met and 35 are not: the rise that a matched table gives DeFT was expected too low in 14 cells and too high
+in 2, and the main row was expected ahead under tornado and under chipperm on 3x3.
+
+### Limits (`FINDINGS.md`, "Limits")
+* Lsat and the load of LAT and P99 are those of `DeFT_P` with the tables for uniform traffic, for every row; no ladder was measured for
+  a `_T` row. Where the knee of a `_T` row lies above that load the LAT effect changes several-fold from one load to the next.
+* THR is a lower bound where the accepted throughput still rises at the last load (`DeFT_P_T`, `DeFT_P` and the main row under
+  tornado on 2x2 and under randperm; `DeFT_B_T` in about half to two thirds of its cells). No load beyond 2.4 x Lsat was run for a `_T`
+  row.
+* Why the main row is behind `DeFT_B_T` under tornado and under chipperm on 3x3 was not examined; no setting of the main row was
+  changed.
+* "Its own table" is the table of DeFT's generator with the cost of round 23 and the demand of the scenario, not the best table there
+  is. The `_T` rows are given the traffic matrix of the scenario under test; the main row is not.
+* `DeFT_B_T` was not run with a fault mask, and the random fault masks of rounds 26 to 30 are not in the round: every comparison under
+  random faults is still against DeFT variants with tables for uniform traffic.
+* A `_T` row exists only where its table differs; elsewhere it is the existing row by construction, not by a run.
+* Only Family 31 is tested; everything else is descriptive and unadjusted. `report_v31_extra.py` was written after results had been
+  seen (`DECISIONS.md`).
+* Answer 8 of `FINDINGS.md` (which sentences of the abstract and the conclusion change) is written without the paper draft.
+
+Start with `results_v31_review/FINDINGS.md` (the answer in short, the eight answers, what was stated in advance, the limits). Every
+table of the report is in `results_v31_review/report/summary.md`; what was stated in advance next to the results is in
+`report/more.md`, the latency at every load in `report/extra.md`, and the tables for the paper are in `results_v31_review/paper_data/`
+(`tables_effects.csv`, `tables_per_cell.csv`).
