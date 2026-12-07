@@ -12,3 +12,10 @@ Time since the start of the timing runs: 0.27 h. Runs finished in it: b1a 36 of 
 
 Nothing to decide: within the budget and nothing is dropped.
 
+## 2026-12-07 18:53:28: the end of b1a
+
+Time since the start of the timing runs: 0.83 h. Runs finished in it: b1a 540 of 540; b1b 36 of 360; b2a 36 of 540; b2e 24 of 180; b2b 36 of 270; b2c 36 of 270; b2d 36 of 270; by the seconds per run of the timing sets they are 0.83 h, so the speed is
+0.990 times the estimate. Still to run of the kept parts: 1.81 h at this speed; together 2.63 h of 8 h. Dropped at this moment: nothing.
+
+Nothing to decide: within the budget and nothing is dropped.
+

@@ -141,6 +141,11 @@
    "at": 1796656815.0666206,
    "label": "after the timing runs",
    "decisions": []
+  },
+  {
+   "at": 1796658808.9188828,
+   "label": "the end of b1a",
+   "decisions": []
   }
  ]
 }
