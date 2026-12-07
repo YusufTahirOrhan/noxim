@@ -1,0 +1,14 @@
+# v31: the time rule (experiments_v31.py rule)
+
+The rule of `PREREGISTRATION.md`: the budget is 8 h from the start of the timing runs. At the end of the timing runs and of every part: the time since the
+start plus the estimate of what is still to run of the kept parts, at the speed measured until then. Above the budget, parts are dropped from the end of the
+order of work (randperm, neighbour, tornado of `DeFT_B_T`, then its other scenarios of round 25); B1 and the two chiplet patterns of B2 are never dropped.
+What was dropped is taken back, in the reverse order, if it fits again. Each entry reads the clock and counts finished runs, and opens no result.
+
+## 2026-12-07 18:20:15: after the timing runs
+
+Time since the start of the timing runs: 0.27 h. Runs finished in it: b1a 36 of 540; b1b 36 of 360; b2a 36 of 540; b2e 24 of 180; b2b 36 of 270; b2c 36 of 270; b2d 36 of 270; by the seconds per run of the timing sets they are 0.27 h, so the speed is
+1.000 times the estimate. Still to run of the kept parts: 2.39 h at this speed; together 2.66 h of 8 h. Dropped at this moment: nothing.
+
+Nothing to decide: within the budget and nothing is dropped.
+
