@@ -12,12 +12,13 @@ Stages (python3 experiments_v31.py STAGE [nproc] [extra]):
   a3_drain   A3: all-pairs drain tests of DeFT_P_T and DeFT_B_T with every table that the round runs -> drain_v31.csv
   t_timing   timing runs (runs of the designs, kept) and the 8 h rule -> runtime_estimate.md, drops.json
   rule LABEL the time rule at the end of a part -> time_rule.md, drops.json
-  <part>_eval, <part>_check, <part>_csv   the runs of a part, the integrity of its raw folder, its per-run CSV (raw outputs deleted):
+  <part>_eval, <part>_check, <part>_csv   the runs of a part, the integrity of its raw folder, its per-run CSV (raw outputs deleted); the
+  parts in the order of work, which is the order of priority:
       b1a  DeFT_P_T under hotspot, fault-free and with the north VL of every chiplet faulty     -> tm_eval_runs.csv
       b1b  DeFT_P_T under tornado and randperm, where its table differs                         -> tm_heldout_runs.csv
       b2a  DeFT_B_T under chipperm and chiptrans                                               -> tm_eval_runs.csv
-      b2b, b2c, b2d  DeFT_B_T under tornado, neighbour, randperm, where its table differs      -> tm_heldout_runs.csv
       b2e  DeFT_B_T under the other scenarios of round 25 where its table differs (fault-free) -> tm_eval_runs.csv
+      b2b, b2c, b2d  DeFT_B_T under tornado, neighbour, randperm, where its table differs      -> tm_heldout_runs.csv
 A row is run in a cell only if the part of the table that it reads differs, in a key with demand, from the table of round 23
 (tables_v31.json); elsewhere its _T row is the existing row. Raw outputs under ~/lbraw/v31/<stage> until the stage that writes the CSV.
 """
@@ -126,9 +127,15 @@ def sname(z, p, m):
     return X25.sname(z, p, m)
 
 
+_RA = {}
+
+
 def row_args(size, row):
-    """Noxim arguments of a row, without the pipe depth and -traffic_rng (job() adds both): a _T row has the arguments of its base row."""
-    return X25.row_args(size, T_ROWS.get(row, row))
+    """Noxim arguments of a row, without the pipe depth and -traffic_rng (job() adds both): a _T row has the arguments of its base row.
+    Kept per (size, row): experiments_v25.row_args reads files, and a job list calls this once per run."""
+    if (size, row) not in _RA:
+        _RA[(size, row)] = list(X25.row_args(size, T_ROWS.get(row, row)))
+    return list(_RA[(size, row)])
 
 
 def lut31(z, p, m):
@@ -599,9 +606,15 @@ def write_lut_diff(rec, bad, regen, checked_yaml):
     wmd('lut_diff.md', L)
 
 
+_TC = {}
+
+
 def tcells():
-    """The cells of tables_v31.json."""
-    return json.load(open(TABLES))['cells']
+    """The cells of tables_v31.json (read once per version of the file)."""
+    m = os.path.getmtime(TABLES)
+    if _TC.get('mtime') != m:
+        _TC['mtime'], _TC['cells'] = m, json.load(open(TABLES))['cells']
+    return _TC['cells']
 
 
 def run_cells(row, patterns=None, kinds=('free',), sizes=SIZES):
@@ -651,7 +664,7 @@ def t_jobs(stage, row, patterns, kinds=('free',)):
 
 
 B2E_PATTERNS = tuple(p for p in PAT25 if p not in ('chipperm', 'chiptrans'))
-ORDER = ['b1a', 'b1b', 'b2a', 'b2b', 'b2c', 'b2d', 'b2e']                    # the order of work = the order of priority
+ORDER = ['b1a', 'b1b', 'b2a', 'b2e', 'b2b', 'b2c', 'b2d']                    # the order of work = the order of priority
 PARTS = {      # part: (raw folder, per-run CSV, jobs, text)
     'b1a': ('p_eval', 'tm_eval_runs.csv', t_jobs('p_eval', 'DeFT_P_T', PAT25, ('free', 'north')), 'B1, `DeFT_P_T` under hotspot (fault-free and north VLs faulty)'),
     'b1b': ('p_held', 'tm_heldout_runs.csv', t_jobs('p_held', 'DeFT_P_T', PAT29), 'B1, `DeFT_P_T` under tornado and randperm'),
@@ -661,7 +674,7 @@ PARTS = {      # part: (raw folder, per-run CSV, jobs, text)
     'b2d': ('b_randperm', 'tm_heldout_runs.csv', t_jobs('b_randperm', 'DeFT_B_T', ('randperm',)), 'B2, `DeFT_B_T` under randperm'),
     'b2e': ('b_other', 'tm_eval_runs.csv', t_jobs('b_other', 'DeFT_B_T', B2E_PATTERNS), 'B2, `DeFT_B_T` under the other scenarios of round 25 where its table differs'),
 }
-DROP_ORDER = ['b2e', 'b2d', 'b2c', 'b2b']                                    # from the end of the order of work
+DROP_ORDER = ['b2d', 'b2c', 'b2b', 'b2e']                                    # from the end of the order of work
 NEVER = ('b1a', 'b1b', 'b2a')                                                # B1 and the two chiplet patterns of B2 are never dropped
 TIMING_SEEDS = ((121,), (181,))                                              # (scenarios of round 25, scenarios of round 29)
 TIMING_IDX = (0, 4, 8)                                                       # 0.2, 1.2 and 2.4 x Lsat
@@ -896,7 +909,7 @@ def rule(label, at=None):
         '# v31: the time rule (experiments_v31.py rule)', '',
         'The rule of `PREREGISTRATION.md`: the budget is %.0f h from the start of the timing runs. At the end of the timing runs and of every part: the time since the' % LIMIT_H,
         'start plus the estimate of what is still to run of the kept parts, at the speed measured until then. Above the budget, parts are dropped from the end of the',
-        'order of work (the other scenarios of `DeFT_B_T`, then randperm, neighbour, tornado of `DeFT_B_T`); B1 and the two chiplet patterns of B2 are never dropped.',
+        'order of work (randperm, neighbour, tornado of `DeFT_B_T`, then its other scenarios of round 25); B1 and the two chiplet patterns of B2 are never dropped.',
         'What was dropped is taken back, in the reverse order, if it fits again. Each entry reads the clock and counts finished runs, and opens no result.', '']
     open(log, 'a', encoding='utf-8', newline=NL).write(NL.join(head + L) + NL)
     print(NL.join(L))

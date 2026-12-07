@@ -2,8 +2,8 @@
 # v31 (results_v31_review/PREREGISTRATION.md), unattended:
 #   detach.sh v31t bash chain_v31.sh timing     the timing runs and the 8 h rule (runtime_estimate.md, drops.json, time_rule.md)
 #   detach.sh v31 bash chain_v31.sh run         the parts in the order of work, which is the order of priority: b1a, b1b (B1: DeFT_P_T),
-#                                               b2a (B2: DeFT_B_T under chipperm and chiptrans), b2b, b2c, b2d (tornado, neighbour,
-#                                               randperm), b2e (the other scenarios of round 25 where the table of DeFT_B differs)
+#                                               b2a (B2: DeFT_B_T under chipperm and chiptrans), b2e (the other scenarios of round 25
+#                                               where the table of DeFT_B differs), b2b, b2c, b2d (tornado, neighbour, randperm)
 #   detach.sh v31 bash chain_v31.sh all         timing, then run
 # The chain refuses to start before PREREGISTRATION.md is committed. A failed check of a raw folder, a missing run or a dead-end event
 # stops the chain. What the 8 h rule dropped (drops.json) is skipped by the stages themselves; at the end of every part
@@ -49,7 +49,7 @@ main() {
         [ -f $V/drops.json ] || { say "no drops.json (the timing runs)"; exit 90; }
         for pass in 1 2; do
             code=100
-            for p in b1a b1b b2a b2b b2c b2d b2e; do
+            for p in b1a b1b b2a b2e b2b b2c b2d; do
                 code=$((code + 1))
                 if python3 -c "import json,sys; sys.exit(0 if '$p' in json.load(open('$V/drops.json'))['dropped'] else 1)"; then
                     say "$p is dropped at this moment"; continue

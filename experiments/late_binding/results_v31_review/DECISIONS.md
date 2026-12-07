@@ -69,8 +69,8 @@ those two files, which are the same. The rows are named `DeFT_P_T-p2` and `DeFT_
 **The time rule.** One timing set per part and size (the runs of the part on that size at 0.2, 1.2 and 2.4 x Lsat with the first seeds,
 from 121, or from 181 for tornado, neighbour and randperm; as many seeds as make the set at least as large as the number of processes, so
 that a set runs at the width of the part), one after the other; the runs are runs of the design and are kept. The order of work is the order
-of priority: B1 (hotspot, then tornado and randperm), then `DeFT_B_T` under chipperm and chiptrans, then under tornado, neighbour,
-randperm, then under the other scenarios of round 25 where A2 finds a difference. At the end of the timing runs and of every part the time
+of priority: B1 (hotspot, then tornado and randperm), then `DeFT_B_T` under chipperm and chiptrans, then the rest of B2 (the order
+within the rest is decided in the section "After the gates"). At the end of the timing runs and of every part the time
 since the start of the timing runs plus the estimate of what is still to run, at the speed measured until then, is compared with 8 h;
 above it, parts are dropped from the end, and B1 and the two chiplet patterns are never dropped. What was dropped is taken back in the
 reverse order if it fits again.
@@ -78,3 +78,36 @@ reverse order if it fits again.
 **The paper is not in the repository.** Answer 8 (which sentences of the abstract and the conclusion change) is written against the
 claims that `PROMPT.md` and the prompts of rounds 25 to 30 attribute to the paper, not against the text of draft v13. Which sentence
 carries which number is for the author to check.
+
+## After the gates, before the pre-registration (7 December)
+
+**What A2 found for `DeFT_B` beyond the prompt.** `PROMPT.md` expects `DeFT_B_T` "under hotspot only where A2 finds a difference on 3x3 or
+4x4". A2 finds one on both: 390 of 1,152 `entries` with demand differ on 3x3 and 1,440 of 3,840 on 4x4, while the largest share of one VL
+is the same with both tables (25.2 and 25.1 per cent). The problem has many assignments of almost the same cost, and with unequal weights
+the solver returns another one. By the rule of this round ("a key with demand whose selected VL differs") the row is another row there
+and is run (180 runs). Under uniform, localized and movinghot the tables of `DeFT_B` do not differ on any size.
+
+**The order within "the rest of B2".** `PROMPT.md` fixes: B1, then chipperm and chiptrans of B2, then the rest of B2. Within the rest,
+`DeFT_B_T` under hotspot on 3x3 and 4x4 (180 runs) is run before tornado, neighbour and randperm (810 runs), and is dropped after them:
+hotspot is one of the six scenarios of round 25, so the comparison "the main row against the best of seven references over the six" is
+complete only with it, and it is the smaller part. The order of work is b1a, b1b, b2a, b2e, b2b, b2c, b2d; the time rule drops b2d
+(randperm), b2c (neighbour), b2b (tornado), b2e (hotspot), in this order.
+
+**`DeFT_B_T` with the north mask is not run.** The tables of `DeFT_B` differ under hotspot with the north VL of every chiplet faulty on
+every size (`lut_diff.md`). B2 is "without faults" in `PROMPT.md`, so these three cells are not run and no comparison of this round uses
+`DeFT_B` with its own tables under a fault mask. The seven references are used for the fault-free scenarios only.
+
+**"DeFT with its own tables" in a group of scenarios.** In a comparison over several scenarios (the six of round 25, the five scenarios
+not used for tuning, the three further scenarios) the reference "`DeFT_P` with its own tables" is, per (size, scenario), `DeFT_P_T` where
+that row is run and `DeFT_P` where its table for the traffic is its table for uniform traffic; the same for `DeFT_B`. In the set of
+seven references a `_T` row is counted as the best reference of a (size, scenario, metric) only where it was run and its mean over the
+seeds is strictly better than that of every other reference.
+
+**The analysis code is committed with the pre-registration.** `report_v31.py` and `check_v31_family.py` were written before any run of
+Part B and tried on a stand-in directory in which the two new rows are existing rows of rounds 25 and 29 under another name (`DeFT_P_T` :=
+`DeFT_B`, `DeFT_B_T` := `DeFT_P`), so that the known values of those rows had to come out (they did). The stand-in is not in the
+repository.
+
+**What was looked at before the pre-registration.** The per-run files of rounds 25 and 29 (existing rows only: effects per scenario
+against `DeFT_P` and `DeFT_B`, the best reference per scenario, the mean accepted throughput per load and the busiest VL per load), the
+tables of A2 and `lut_diff.md`. No run of Part B existed.
