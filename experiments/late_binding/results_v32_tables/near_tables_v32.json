@@ -1,0 +1,3767 @@
+{
+ "note": "One entry per fault mask of the round: the rule-built table file of LaBFAR_N (luts_v32/near_<size>_<mask>.yaml). selected.nearest: the slot (VL id mod 4) of the nearest functional VL of every chiplet router, in the order of the router id; it is the entries_by_destination VL of the router as a destination, the source_exit VL of the router as a source, and what `-deft_lb exit near` chooses. uniform_*: the same for the table of round 23 (luts/v23). exit_differs / ebd_differs: routers whose nearest functional VL is not the exit / entries_by_destination VL of the table of round 23. ties: routers with two functional VLs at the smallest distance. keys_checked / keys_wrong: the key-by-key check of the file against the rule by the second implementation (near_check).",
+ "tables": [
+  {
+   "size": "2x2",
+   "kind": "free",
+   "mask": "0x0000",
+   "rate": null,
+   "index": null,
+   "md5": "d10fda5a5fd386d2c69d703458629f48",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 0,
+   "ebd_differs": 0,
+   "ties": 0,
+   "selected": {
+    "nearest": "0001000130113011332133213222322200010001301130113321332132223222",
+    "uniform_exits": "0001000130113011332133213222322200010001301130113321332132223222",
+    "uniform_entries_by_destination": "0001000130113011332133213222322200010001301130113321332132223222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "north",
+   "mask": "0x1111",
+   "rate": null,
+   "index": null,
+   "md5": "2959e2f352bc860305d72c382c38f483",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 4,
+   "ebd_differs": 4,
+   "ties": 8,
+   "selected": {
+    "nearest": "3111311131113111332133213222322231113111311131113321332132223222",
+    "uniform_exits": "3111311131113111332233223222322231113111311131113322332232223222",
+    "uniform_entries_by_destination": "3111311131113111332233223222322231113111311131113322332232223222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x0001",
+   "rate": "1/16",
+   "index": 1,
+   "md5": "bd2679bad94cf88e47045582996388ca",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 1,
+   "ebd_differs": 1,
+   "ties": 2,
+   "selected": {
+    "nearest": "3111000131113011332133213222322200010001301130113321332132223222",
+    "uniform_exits": "3111000131113011332233213222322200010001301130113321332132223222",
+    "uniform_entries_by_destination": "3111000131113011332233213222322200010001301130113321332132223222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x0002",
+   "rate": "1/16",
+   "index": 2,
+   "md5": "4d3354b0ab4b4b33f4ff57bab94fe6fe",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 2,
+   "ebd_differs": 2,
+   "ties": 2,
+   "selected": {
+    "nearest": "0000000130003011332233213222322200010001301130113321332132223222",
+    "uniform_exits": "0000000130023011332233213322322200010001301130113321332132223222",
+    "uniform_entries_by_destination": "0000000130023011332233213322322200010001301130113321332132223222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x0004",
+   "rate": "1/16",
+   "index": 3,
+   "md5": "3bce71e37bec7c34bb7aa8fbcf6beb6a",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 1,
+   "ebd_differs": 1,
+   "ties": 2,
+   "selected": {
+    "nearest": "0001000130113011331133213311322200010001301130113321332132223222",
+    "uniform_exits": "0000000130113011331133213311322200010001301130113321332132223222",
+    "uniform_entries_by_destination": "0000000130113011331133213311322200010001301130113321332132223222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x0008",
+   "rate": "1/16",
+   "index": 4,
+   "md5": "862ae16ca1f5ba801c1c782f118fa369",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 1,
+   "ebd_differs": 1,
+   "ties": 2,
+   "selected": {
+    "nearest": "0001000100113011002133212222322200010001301130113321332132223222",
+    "uniform_exits": "0001000100113011012133212222322200010001301130113321332132223222",
+    "uniform_entries_by_destination": "0001000100113011012133212222322200010001301130113321332132223222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x0010",
+   "rate": "1/16",
+   "index": 5,
+   "md5": "cbf60c3e5cf70ba7a5fb2126098dc124",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 1,
+   "ebd_differs": 1,
+   "ties": 2,
+   "selected": {
+    "nearest": "0001311130113111332133213222322200010001301130113321332132223222",
+    "uniform_exits": "0001311130113111332133223222322200010001301130113321332132223222",
+    "uniform_entries_by_destination": "0001311130113111332133223222322200010001301130113321332132223222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x0020",
+   "rate": "1/16",
+   "index": 6,
+   "md5": "7b02f8ac1220778f8a2efc66835a44b2",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 2,
+   "ebd_differs": 2,
+   "ties": 2,
+   "selected": {
+    "nearest": "0001000030113000332133223222322200010001301130113321332132223222",
+    "uniform_exits": "0001000030113002332133223222332200010001301130113321332132223222",
+    "uniform_entries_by_destination": "0001000030113002332133223222332200010001301130113321332132223222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x0040",
+   "rate": "1/16",
+   "index": 7,
+   "md5": "932c231d9bb38930400e7c3f524d99d3",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 1,
+   "ebd_differs": 1,
+   "ties": 2,
+   "selected": {
+    "nearest": "0001000130113011332133113222331100010001301130113321332132223222",
+    "uniform_exits": "0001000030113011332133113222331100010001301130113321332132223222",
+    "uniform_entries_by_destination": "0001000030113011332133113222331100010001301130113321332132223222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x0080",
+   "rate": "1/16",
+   "index": 8,
+   "md5": "aa223856ceda751448eb163f72ac769b",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 1,
+   "ebd_differs": 1,
+   "ties": 2,
+   "selected": {
+    "nearest": "0001000130110011332100213222222200010001301130113321332132223222",
+    "uniform_exits": "0001000130110011332101213222222200010001301130113321332132223222",
+    "uniform_entries_by_destination": "0001000130110011332101213222222200010001301130113321332132223222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x0100",
+   "rate": "1/16",
+   "index": 9,
+   "md5": "8cd8106e9fdd4f5d2331dd1e4e8fab5c",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 1,
+   "ebd_differs": 1,
+   "ties": 2,
+   "selected": {
+    "nearest": "0001000130113011332133213222322231110001311130113321332132223222",
+    "uniform_exits": "0001000130113011332133213222322231110001311130113322332132223222",
+    "uniform_entries_by_destination": "0001000130113011332133213222322231110001311130113322332132223222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x0200",
+   "rate": "1/16",
+   "index": 10,
+   "md5": "f2200c59c177f3ac7e3196a9e2c2bdea",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 2,
+   "ebd_differs": 2,
+   "ties": 2,
+   "selected": {
+    "nearest": "0001000130113011332133213222322200000001300030113322332132223222",
+    "uniform_exits": "0001000130113011332133213222322200000001300230113322332133223222",
+    "uniform_entries_by_destination": "0001000130113011332133213222322200000001300230113322332133223222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x0400",
+   "rate": "1/16",
+   "index": 11,
+   "md5": "a3035f1d7827bab8ed78182db4acb82d",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 1,
+   "ebd_differs": 1,
+   "ties": 2,
+   "selected": {
+    "nearest": "0001000130113011332133213222322200010001301130113311332133113222",
+    "uniform_exits": "0001000130113011332133213222322200000001301130113311332133113222",
+    "uniform_entries_by_destination": "0001000130113011332133213222322200000001301130113311332133113222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x0800",
+   "rate": "1/16",
+   "index": 12,
+   "md5": "7f2bc64c2720884de18fea84ee3d9a5d",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 1,
+   "ebd_differs": 1,
+   "ties": 2,
+   "selected": {
+    "nearest": "0001000130113011332133213222322200010001001130110021332122223222",
+    "uniform_exits": "0001000130113011332133213222322200010001001130110121332122223222",
+    "uniform_entries_by_destination": "0001000130113011332133213222322200010001001130110121332122223222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x1000",
+   "rate": "1/16",
+   "index": 13,
+   "md5": "f74d72218747d5ad2911ae69531763ae",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 1,
+   "ebd_differs": 1,
+   "ties": 2,
+   "selected": {
+    "nearest": "0001000130113011332133213222322200013111301131113321332132223222",
+    "uniform_exits": "0001000130113011332133213222322200013111301131113321332232223222",
+    "uniform_entries_by_destination": "0001000130113011332133213222322200013111301131113321332232223222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x2000",
+   "rate": "1/16",
+   "index": 14,
+   "md5": "07895534e95e961768099a6fb2538178",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 2,
+   "ebd_differs": 2,
+   "ties": 2,
+   "selected": {
+    "nearest": "0001000130113011332133213222322200010000301130003321332232223222",
+    "uniform_exits": "0001000130113011332133213222322200010000301130023321332232223322",
+    "uniform_entries_by_destination": "0001000130113011332133213222322200010000301130023321332232223322"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x4000",
+   "rate": "1/16",
+   "index": 15,
+   "md5": "12d6878c6c9ca78fa65347d31cea969e",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 1,
+   "ebd_differs": 1,
+   "ties": 2,
+   "selected": {
+    "nearest": "0001000130113011332133213222322200010001301130113321331132223311",
+    "uniform_exits": "0001000130113011332133213222322200010000301130113321331132223311",
+    "uniform_entries_by_destination": "0001000130113011332133213222322200010000301130113321331132223311"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x8000",
+   "rate": "1/16",
+   "index": 16,
+   "md5": "901a99b601d19c6f803e34466bc76018",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 1,
+   "ebd_differs": 1,
+   "ties": 2,
+   "selected": {
+    "nearest": "0001000130113011332133213222322200010001301100113321002132222222",
+    "uniform_exits": "0001000130113011332133213222322200010001301100113321012132222222",
+    "uniform_entries_by_destination": "0001000130113011332133213222322200010001301100113321012132222222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x2010",
+   "rate": "2/16",
+   "index": 1,
+   "md5": "6e5e697b89a8e6077b56ded43ee4e4f5",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 3,
+   "ebd_differs": 3,
+   "ties": 4,
+   "selected": {
+    "nearest": "0001311130113111332133213222322200010000301130003321332232223222",
+    "uniform_exits": "0001311130113111332133223222322200010000301130023321332232223322",
+    "uniform_entries_by_destination": "0001311130113111332133223222322200010000301130023321332232223322"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x0201",
+   "rate": "2/16",
+   "index": 2,
+   "md5": "3b8991ab94875c23e15feabc4031285d",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 3,
+   "ebd_differs": 3,
+   "ties": 4,
+   "selected": {
+    "nearest": "3111000131113011332133213222322200000001300030113322332132223222",
+    "uniform_exits": "3111000131113011332233213222322200000001300230113322332133223222",
+    "uniform_entries_by_destination": "3111000131113011332233213222322200000001300230113322332133223222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x0A00",
+   "rate": "2/16",
+   "index": 3,
+   "md5": "fb1ed7515917acb79128405afb96aaa8",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 2,
+   "ebd_differs": 2,
+   "ties": 4,
+   "selected": {
+    "nearest": "0001000130113011332133213222322200000001000030110022332122223222",
+    "uniform_exits": "0001000130113011332133213222322200000001000030112222332122223222",
+    "uniform_entries_by_destination": "0001000130113011332133213222322200000001000030112222332122223222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x0101",
+   "rate": "2/16",
+   "index": 4,
+   "md5": "36557c573f1a4ae24f56b98921200cda",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 2,
+   "ebd_differs": 2,
+   "ties": 4,
+   "selected": {
+    "nearest": "3111000131113011332133213222322231110001311130113321332132223222",
+    "uniform_exits": "3111000131113011332233213222322231110001311130113322332132223222",
+    "uniform_entries_by_destination": "3111000131113011332233213222322231110001311130113322332132223222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x4008",
+   "rate": "2/16",
+   "index": 5,
+   "md5": "2da47a1b8c90b6c644cdc046df41f83a",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 2,
+   "ebd_differs": 2,
+   "ties": 4,
+   "selected": {
+    "nearest": "0001000100113011002133212222322200010001301130113321331132223311",
+    "uniform_exits": "0001000100113011012133212222322200010000301130113321331132223311",
+    "uniform_entries_by_destination": "0001000100113011012133212222322200010000301130113321331132223311"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x0240",
+   "rate": "2/16",
+   "index": 6,
+   "md5": "7e81501406f7b84a637698f8e6aa36ff",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 3,
+   "ebd_differs": 3,
+   "ties": 4,
+   "selected": {
+    "nearest": "0001000130113011332133113222331100000001300030113322332132223222",
+    "uniform_exits": "0001000030113011332133113222331100000001300230113322332133223222",
+    "uniform_entries_by_destination": "0001000030113011332133113222331100000001300230113322332133223222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x00A0",
+   "rate": "2/16",
+   "index": 7,
+   "md5": "ce1a36b05d66cf279c160c2e3a9be8c5",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 2,
+   "ebd_differs": 2,
+   "ties": 4,
+   "selected": {
+    "nearest": "0001000030110000332100223222222200010001301130113321332132223222",
+    "uniform_exits": "0001000030110000332122223222222200010001301130113321332132223222",
+    "uniform_entries_by_destination": "0001000030110000332122223222222200010001301130113321332132223222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x0044",
+   "rate": "2/16",
+   "index": 8,
+   "md5": "48c856a83a9f4df2a6ad489b300743aa",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 2,
+   "ebd_differs": 2,
+   "ties": 4,
+   "selected": {
+    "nearest": "0001000130113011331133113311331100010001301130113321332132223222",
+    "uniform_exits": "0000000030113011331133113311331100010001301130113321332132223222",
+    "uniform_entries_by_destination": "0000000030113011331133113311331100010001301130113321332132223222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x0408",
+   "rate": "2/16",
+   "index": 9,
+   "md5": "216ed8a72460afff123048347e4771b1",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 2,
+   "ebd_differs": 2,
+   "ties": 4,
+   "selected": {
+    "nearest": "0001000100113011002133212222322200010001301130113311332133113222",
+    "uniform_exits": "0001000100113011012133212222322200000001301130113311332133113222",
+    "uniform_entries_by_destination": "0001000100113011012133212222322200000001301130113311332133113222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x0808",
+   "rate": "2/16",
+   "index": 10,
+   "md5": "8089029edb5cc17d41e51b0006961e44",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 2,
+   "ebd_differs": 2,
+   "ties": 4,
+   "selected": {
+    "nearest": "0001000100113011002133212222322200010001001130110021332122223222",
+    "uniform_exits": "0001000100113011012133212222322200010001001130110121332122223222",
+    "uniform_entries_by_destination": "0001000100113011012133212222322200010001001130110121332122223222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x8040",
+   "rate": "2/16",
+   "index": 11,
+   "md5": "0e778005137b3738384084ddba7f418c",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 2,
+   "ebd_differs": 2,
+   "ties": 4,
+   "selected": {
+    "nearest": "0001000130113011332133113222331100010001301100113321002132222222",
+    "uniform_exits": "0001000030113011332133113222331100010001301100113321012132222222",
+    "uniform_entries_by_destination": "0001000030113011332133113222331100010001301100113321012132222222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x0081",
+   "rate": "2/16",
+   "index": 12,
+   "md5": "dbb705dd22b4d02061442d6ccb45188a",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 2,
+   "ebd_differs": 2,
+   "ties": 4,
+   "selected": {
+    "nearest": "3111000131110011332100213222222200010001301130113321332132223222",
+    "uniform_exits": "3111000131110011332201213222222200010001301130113321332132223222",
+    "uniform_entries_by_destination": "3111000131110011332201213222222200010001301130113321332132223222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x2100",
+   "rate": "2/16",
+   "index": 13,
+   "md5": "8c9e94a44f7512065c8acb1221acfae4",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 3,
+   "ebd_differs": 3,
+   "ties": 4,
+   "selected": {
+    "nearest": "0001000130113011332133213222322231110000311130003321332232223222",
+    "uniform_exits": "0001000130113011332133213222322231110000311130023322332232223322",
+    "uniform_entries_by_destination": "0001000130113011332133213222322231110000311130023322332232223322"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x0180",
+   "rate": "2/16",
+   "index": 14,
+   "md5": "7b356c21903563f61cf494884979fa39",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 2,
+   "ebd_differs": 2,
+   "ties": 4,
+   "selected": {
+    "nearest": "0001000130110011332100213222222231110001311130113321332132223222",
+    "uniform_exits": "0001000130110011332101213222222231110001311130113322332132223222",
+    "uniform_entries_by_destination": "0001000130110011332101213222222231110001311130113322332132223222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x0600",
+   "rate": "2/16",
+   "index": 15,
+   "md5": "8483d1cc1d3f54e00283a4661eb208bc",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 1,
+   "ebd_differs": 1,
+   "ties": 0,
+   "selected": {
+    "nearest": "0001000130113011332133213222322200000001300030113333332133333222",
+    "uniform_exits": "0001000130113011332133213222322200000001000030113333332133333222",
+    "uniform_entries_by_destination": "0001000130113011332133213222322200000001000030113333332133333222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x1400",
+   "rate": "2/16",
+   "index": 16,
+   "md5": "9df1177fb6198d81329233450c731455",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 2,
+   "ebd_differs": 2,
+   "ties": 4,
+   "selected": {
+    "nearest": "0001000130113011332133213222322200013111301131113311332133113222",
+    "uniform_exits": "0001000130113011332133213222322200003111301131113311332233113222",
+    "uniform_entries_by_destination": "0001000130113011332133213222322200003111301131113311332233113222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x1023",
+   "rate": "4/16",
+   "index": 1,
+   "md5": "9d7c2f9cffcd5343ca2752b592dfebaa",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 4,
+   "ebd_differs": 4,
+   "ties": 4,
+   "selected": {
+    "nearest": "3322000033223000332233223222322200013111301131113321332132223222",
+    "uniform_exits": "3322000033223002332233223322332200013111301131113321332232223222",
+    "uniform_entries_by_destination": "3322000033223002332233223322332200013111301131113321332232223222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x0886",
+   "rate": "4/16",
+   "index": 2,
+   "md5": "553562a58d6e4c786d22fc295d77a8a2",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 3,
+   "ebd_differs": 3,
+   "ties": 4,
+   "selected": {
+    "nearest": "0000000130000011333300213333222200010001001130110021332122223222",
+    "uniform_exits": "0000000100000011333301213333222200010001001130110121332122223222",
+    "uniform_entries_by_destination": "0000000100000011333301213333222200010001001130110121332122223222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x9042",
+   "rate": "4/16",
+   "index": 3,
+   "md5": "0ff48a3a19c683e9cd69232744b52cec",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 4,
+   "ebd_differs": 4,
+   "ties": 4,
+   "selected": {
+    "nearest": "0000000130003011332233113222331100011111301111113321222132222222",
+    "uniform_exits": "0000000030023011332233113322331100011111301111113321222232222222",
+    "uniform_entries_by_destination": "0000000030023011332233113322331100011111301111113321222232222222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x2888",
+   "rate": "4/16",
+   "index": 4,
+   "md5": "7b7c8c85ccda69362c814d0003e36dd0",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 5,
+   "ebd_differs": 5,
+   "ties": 8,
+   "selected": {
+    "nearest": "0001000100110011002100212222222200010000001130000021332222223222",
+    "uniform_exits": "0001000100110011012101212222222200010000001130020121332222223322",
+    "uniform_entries_by_destination": "0001000100110011012101212222222200010000001130020121332222223322"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x4901",
+   "rate": "4/16",
+   "index": 5,
+   "md5": "83e06c95fb5061a2c6e24e63e5c0cc39",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 3,
+   "ebd_differs": 3,
+   "ties": 4,
+   "selected": {
+    "nearest": "3111000131113011332133213222322211110001111130112221331122223311",
+    "uniform_exits": "3111000131113011332233213222322211110000111130112222331122223311",
+    "uniform_entries_by_destination": "3111000131113011332233213222322211110000111130112222331122223311"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x00C9",
+   "rate": "4/16",
+   "index": 6,
+   "md5": "47763c40a39dbf014a6597a374374262",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 2,
+   "ebd_differs": 2,
+   "ties": 0,
+   "selected": {
+    "nearest": "1111000111110011222100112222001100010001301130113321332132223222",
+    "uniform_exits": "1111000111110011222200112222011100010001301130113321332132223222",
+    "uniform_entries_by_destination": "1111000111110011222200112222011100010001301130113321332132223222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0xC204",
+   "rate": "4/16",
+   "index": 7,
+   "md5": "3ffb48b79af4227b4a0b0eaebf8c5c90",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 4,
+   "ebd_differs": 4,
+   "ties": 4,
+   "selected": {
+    "nearest": "0001000130113011331133213311322200000001300000113322001132220011",
+    "uniform_exits": "0000000130113011331133213311322200000001300200113322001133220111",
+    "uniform_entries_by_destination": "0000000130113011331133213311322200000001300200113322001133220111"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x018C",
+   "rate": "4/16",
+   "index": 8,
+   "md5": "8af4ce83a1b76eec48c9be638d0245fe",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 3,
+   "ebd_differs": 3,
+   "ties": 4,
+   "selected": {
+    "nearest": "0001000100110011001100210011222231110001311130113321332132223222",
+    "uniform_exits": "0001000100110011001101210111222231110001311130113322332132223222",
+    "uniform_entries_by_destination": "0001000100110011001101210111222231110001311130113322332132223222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x3240",
+   "rate": "4/16",
+   "index": 9,
+   "md5": "00525f5aa60361b8c7ed6e100282d129",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 4,
+   "ebd_differs": 4,
+   "ties": 4,
+   "selected": {
+    "nearest": "0001000130113011332133113222331100003322300033223322332232223222",
+    "uniform_exits": "0001000030113011332133113222331100003322300233223322332233223322",
+    "uniform_entries_by_destination": "0001000030113011332133113222331100003322300233223322332233223322"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x0892",
+   "rate": "4/16",
+   "index": 10,
+   "md5": "d2e90de77d6aef72d2259a6c68d640d7",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 4,
+   "ebd_differs": 4,
+   "ties": 4,
+   "selected": {
+    "nearest": "0000111130001111332222213222222200010001001130110021332122223222",
+    "uniform_exits": "0000111130021111332222223322222200010001001130110121332122223222",
+    "uniform_entries_by_destination": "0000111130021111332222223322222200010001001130110121332122223222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x101C",
+   "rate": "4/16",
+   "index": 11,
+   "md5": "7b0d7ef22897e39070059cd9b2aff51a",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 3,
+   "ebd_differs": 3,
+   "ties": 4,
+   "selected": {
+    "nearest": "0001311100113111001133210011322200013111301131113321332132223222",
+    "uniform_exits": "0001311100113111001133220111322200013111301131113321332232223222",
+    "uniform_entries_by_destination": "0001311100113111001133220111322200013111301131113321332232223222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x1844",
+   "rate": "4/16",
+   "index": 12,
+   "md5": "661956a3c4b18348a831c532ef3b1604",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 4,
+   "ebd_differs": 4,
+   "ties": 8,
+   "selected": {
+    "nearest": "0001000130113011331133113311331100013111001131110021332122223222",
+    "uniform_exits": "0000000030113011331133113311331100013111001131110121332222223222",
+    "uniform_entries_by_destination": "0000000030113011331133113311331100013111001131110121332222223222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x6420",
+   "rate": "4/16",
+   "index": 13,
+   "md5": "7c1e11f68e14c43ee4841d0793b98fcd",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 4,
+   "ebd_differs": 4,
+   "ties": 4,
+   "selected": {
+    "nearest": "0001000030113000332133223222322200010000301130003311333333113333",
+    "uniform_exits": "0001000030113002332133223222332200000000301100003311333333113333",
+    "uniform_entries_by_destination": "0001000030113002332133223222332200000000301100003311333333113333"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x0A88",
+   "rate": "4/16",
+   "index": 14,
+   "md5": "d5ba85bfeb3dc18a1e59a20564f4db33",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 4,
+   "ebd_differs": 4,
+   "ties": 8,
+   "selected": {
+    "nearest": "0001000100110011002100212222222200000001000030110022332122223222",
+    "uniform_exits": "0001000100110011012101212222222200000001000030112222332122223222",
+    "uniform_entries_by_destination": "0001000100110011012101212222222200000001000030112222332122223222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x3201",
+   "rate": "4/16",
+   "index": 15,
+   "md5": "434fe3aa95b2358aeb98a8a0d21568ce",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 4,
+   "ebd_differs": 4,
+   "ties": 4,
+   "selected": {
+    "nearest": "3111000131113011332133213222322200003322300033223322332232223222",
+    "uniform_exits": "3111000131113011332233213222322200003322300233223322332233223322",
+    "uniform_entries_by_destination": "3111000131113011332233213222322200003322300233223322332233223322"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x1290",
+   "rate": "4/16",
+   "index": 16,
+   "md5": "69380a6e423f033532abafd32cc7164c",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 4,
+   "ebd_differs": 4,
+   "ties": 4,
+   "selected": {
+    "nearest": "0001111130111111332122213222222200003111300031113322332132223222",
+    "uniform_exits": "0001111130111111332122223222222200003111300231113322332233223222",
+    "uniform_entries_by_destination": "0001111130111111332122223222222200003111300231113322332233223222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x64CE",
+   "rate": "8/16",
+   "index": 1,
+   "md5": "077588522b6fb13f8f41cbdd3fa6a86a",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 3,
+   "ebd_differs": 3,
+   "ties": 2,
+   "selected": {
+    "nearest": "0000000100000011000000110000001100010000301130003311333333113333",
+    "uniform_exits": "0000000100000011000000110000011100000000301100003311333333113333",
+    "uniform_entries_by_destination": "0000000100000011000000110000011100000000301100003311333333113333"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0xE86A",
+   "rate": "8/16",
+   "index": 2,
+   "md5": "661a3cabd678c54600a60ead4975cbb0",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 4,
+   "ebd_differs": 4,
+   "ties": 6,
+   "selected": {
+    "nearest": "0000000000003000002233332222333300010000001100000021000022220000",
+    "uniform_exits": "0000000000000000222233332222333300010000001100000121000022220000",
+    "uniform_entries_by_destination": "0000000000000000222233332222333300010000001100000121000022220000"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x4AD3",
+   "rate": "8/16",
+   "index": 3,
+   "md5": "162b00c934f74ba01e0d6475131bf410",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 4,
+   "ebd_differs": 4,
+   "ties": 6,
+   "selected": {
+    "nearest": "3322111133221111332211113222111100000001000030110022331122223311",
+    "uniform_exits": "3322111133221111332211113322111100000000000030112222331122223311",
+    "uniform_entries_by_destination": "3322111133221111332211113322111100000000000030112222331122223311"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x3965",
+   "rate": "8/16",
+   "index": 4,
+   "md5": "0f9de37cce1d76b4c3c76eb19987c6c1",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 5,
+   "ebd_differs": 5,
+   "ties": 4,
+   "selected": {
+    "nearest": "3111000031113000331133333311333311113322111133222221332222223222",
+    "uniform_exits": "3111000031110000333133333331333311113322111133222222332222223322",
+    "uniform_entries_by_destination": "3111000031110000333133333331333311113322111133222222332222223322"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x3559",
+   "rate": "8/16",
+   "index": 5,
+   "md5": "72a8bca845320210d7e6bf11a10dd4ef",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 6,
+   "ebd_differs": 6,
+   "ties": 8,
+   "selected": {
+    "nearest": "1111311111113111222133112222331131113322311133223311332233113222",
+    "uniform_exits": "1111311111113111222233312222333131113322311133223331332233313322",
+    "uniform_entries_by_destination": "1111311111113111222233312222333131113322311133223331332233313322"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x5E89",
+   "rate": "8/16",
+   "index": 6,
+   "md5": "93f46c1d2ee7baf71cf8412c168b053f",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 4,
+   "ebd_differs": 4,
+   "ties": 6,
+   "selected": {
+    "nearest": "1111000111110011222100212222222200003111000031110000331100003311",
+    "uniform_exits": "1111000111110011222201212222222200003111000031110000333100003331",
+    "uniform_entries_by_destination": "1111000111110011222201212222222200003111000031110000333100003331"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0xC473",
+   "rate": "8/16",
+   "index": 7,
+   "md5": "0b077c80e2e9bd889d99a145dff2876a",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 3,
+   "ebd_differs": 3,
+   "ties": 2,
+   "selected": {
+    "nearest": "3322333333223333332233333222333300010001301100113311001133110011",
+    "uniform_exits": "3322333333223333332233333322333300000001301100113311001133110111",
+    "uniform_entries_by_destination": "3322333333223333332233333322333300000001301100113311001133110111"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x7C49",
+   "rate": "8/16",
+   "index": 8,
+   "md5": "56e34c42aa6565d860a8aa4e4db01bd2",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 3,
+   "ebd_differs": 3,
+   "ties": 2,
+   "selected": {
+    "nearest": "1111000111113011222133112222331100013333001133330011333300113333",
+    "uniform_exits": "1111000011113011222233112222331100013333001133330011333301113333",
+    "uniform_entries_by_destination": "1111000011113011222233112222331100013333001133330011333301113333"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x75B0",
+   "rate": "8/16",
+   "index": 9,
+   "md5": "ff3a43ed998688d3ddbe5476ea32495d",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 2,
+   "ebd_differs": 2,
+   "ties": 4,
+   "selected": {
+    "nearest": "0001222230112222332122223222222231113333311133333311333333113333",
+    "uniform_exits": "0001222230112222332122223222222231113333311133333331333333313333",
+    "uniform_entries_by_destination": "0001222230112222332122223222222231113333311133333331333333313333"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0xA23E",
+   "rate": "8/16",
+   "index": 10,
+   "md5": "0e2e668296a479e458f2ba42f3788793",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 5,
+   "ebd_differs": 5,
+   "ties": 6,
+   "selected": {
+    "nearest": "0000332200003322000033220000322200000000300000003322002232222222",
+    "uniform_exits": "0000332200003322000033220000332200000000300200003322222233222222",
+    "uniform_entries_by_destination": "0000332200003322000033220000332200000000300200003322222233222222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0xAC6A",
+   "rate": "8/16",
+   "index": 11,
+   "md5": "7a3f2b997b2c8c3b2cf29deb49daf509",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 6,
+   "ebd_differs": 6,
+   "ties": 8,
+   "selected": {
+    "nearest": "0000000000003000002233332222333300010000001100000011002200112222",
+    "uniform_exits": "0000000000000000222233332222333300010000001100000011222201112222",
+    "uniform_entries_by_destination": "0000000000000000222233332222333300010000001100000011222201112222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0xD474",
+   "rate": "8/16",
+   "index": 12,
+   "md5": "b28edd5efec685a878e690b84d37a7ae",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 2,
+   "ebd_differs": 2,
+   "ties": 4,
+   "selected": {
+    "nearest": "0001333330113333331133333311333300011111301111113311111133111111",
+    "uniform_exits": "0000333330113333331133333311333300001111301111113311111133111111",
+    "uniform_entries_by_destination": "0000333330113333331133333311333300001111301111113311111133111111"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x9D8C",
+   "rate": "8/16",
+   "index": 13,
+   "md5": "b65fa65873798ce7b7f61aab82bb9a64",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 3,
+   "ebd_differs": 3,
+   "ties": 2,
+   "selected": {
+    "nearest": "0001000100110011001100210011222211111111111111111111222111112222",
+    "uniform_exits": "0001000100110011001101210111222211111111111111111111222211112222",
+    "uniform_entries_by_destination": "0001000100110011001101210111222211111111111111111111222211112222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x1A6E",
+   "rate": "8/16",
+   "index": 14,
+   "md5": "8acdfa22f9ca14a05f3657206c310fba",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 4,
+   "ebd_differs": 4,
+   "ties": 6,
+   "selected": {
+    "nearest": "0000000000003000000033330000333300003111000031110022332122223222",
+    "uniform_exits": "0000000000000000000033330000333300003111000031112222332222223222",
+    "uniform_entries_by_destination": "0000000000000000000033330000333300003111000031112222332222223222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0xA533",
+   "rate": "8/16",
+   "index": 15,
+   "md5": "0c1a3ecb62a85b6369aaa135cd28494a",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 6,
+   "ebd_differs": 6,
+   "ties": 8,
+   "selected": {
+    "nearest": "3322332233223322332233223222322231110000311100003311002233112222",
+    "uniform_exits": "3322332233223322332233223322332231110000311100003331222233312222",
+    "uniform_entries_by_destination": "3322332233223322332233223322332231110000311100003331222233312222"
+   }
+  },
+  {
+   "size": "2x2",
+   "kind": "pattern",
+   "mask": "0x7C92",
+   "rate": "8/16",
+   "index": 16,
+   "md5": "44abfa8313a250fe6e891aa2260fcd8f",
+   "keys_checked": 448,
+   "keys_wrong": 0,
+   "routers": 64,
+   "exit_differs": 4,
+   "ebd_differs": 4,
+   "ties": 2,
+   "selected": {
+    "nearest": "0000111130001111332222213222222200013333001133330011333300113333",
+    "uniform_exits": "0000111130021111332222223322222200013333001133330011333301113333",
+    "uniform_entries_by_destination": "0000111130021111332222223322222200013333001133330011333301113333"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "free",
+   "mask": "0x0",
+   "rate": null,
+   "index": null,
+   "md5": "609f157ddefeb733ef3bf6eb9a819836",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 0,
+   "ebd_differs": 0,
+   "ties": 0,
+   "selected": {
+    "nearest": "000100010001301130113011332133213321322232223222000100010001301130113011332133213321322232223222000100010001301130113011332133213321322232223222",
+    "uniform_exits": "000100010001301130113011332133213321322232223222000100010001301130113011332133213321322232223222000100010001301130113011332133213321322232223222",
+    "uniform_entries_by_destination": "000100010001301130113011332133213321322232223222000100010001301130113011332133213321322232223222000100010001301130113011332133213321322232223222"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "north",
+   "mask": "0x111111111",
+   "rate": null,
+   "index": null,
+   "md5": "cf6968f65cfe15758f1e6a4a70d0e12d",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 9,
+   "ebd_differs": 9,
+   "ties": 18,
+   "selected": {
+    "nearest": "311131113111311131113111332133213321322232223222311131113111311131113111332133213321322232223222311131113111311131113111332133213321322232223222",
+    "uniform_exits": "311131113111311131113111332233223322322232223222311131113111311131113111332233223322322232223222311131113111311131113111332233223322322232223222",
+    "uniform_entries_by_destination": "311131113111311131113111332233223322322232223222311131113111311131113111332233223322322232223222311131113111311131113111332233223322322232223222"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x200000040",
+   "rate": "1/16",
+   "index": 1,
+   "md5": "a8630bd0a1321fa68b2c44c7140e089d",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 3,
+   "ebd_differs": 3,
+   "ties": 4,
+   "selected": {
+    "nearest": "000100010001301130113011332133113321322233113222000100010001301130113011332133213321322232223222000100010000301130113000332133213322322232223222",
+    "uniform_exits": "000100000001301130113011332133113321322233113222000100010001301130113011332133213321322232223222000100010000301130113002332133213322322232223322",
+    "uniform_entries_by_destination": "000100000001301130113011332133113321322233113222000100010001301130113011332133213321322232223222000100010000301130113002332133213322322232223322"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x000000108",
+   "rate": "1/16",
+   "index": 2,
+   "md5": "0babf7ca6afb2c0c83fd62121afbef5c",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 2,
+   "ebd_differs": 2,
+   "ties": 4,
+   "selected": {
+    "nearest": "000100013111001130113111002133213321222232223222000100010001301130113011332133213321322232223222000100010001301130113011332133213321322232223222",
+    "uniform_exits": "000100013111001130113111012133213322222232223222000100010001301130113011332133213321322232223222000100010001301130113011332133213321322232223222",
+    "uniform_entries_by_destination": "000100013111001130113111012133213322222232223222000100010001301130113011332133213321322232223222000100010001301130113011332133213321322232223222"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x002200000",
+   "rate": "1/16",
+   "index": 3,
+   "md5": "55f251195c135ad369940f1b173b137e",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 4,
+   "ebd_differs": 4,
+   "ties": 4,
+   "selected": {
+    "nearest": "000100010001301130113011332133213321322232223222000100010000301130113000332133213322322232223222000000010001300030113011332233213321322232223222",
+    "uniform_exits": "000100010001301130113011332133213321322232223222000100010000301130113002332133213322322232223322000000010001300230113011332233213321332232223222",
+    "uniform_entries_by_destination": "000100010001301130113011332133213321322232223222000100010000301130113002332133213322322232223322000000010001300230113011332233213321332232223222"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x084000000",
+   "rate": "1/16",
+   "index": 4,
+   "md5": "0d8a00ffa5c7d2ac8cc060a3b1835ae1",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 2,
+   "ebd_differs": 2,
+   "ties": 4,
+   "selected": {
+    "nearest": "000100010001301130113011332133213321322232223222000100010001301130113011332133213321322232223222000100010001301100113011331100213321331122223222",
+    "uniform_exits": "000100010001301130113011332133213321322232223222000100010001301130113011332133213321322232223222000000010001301100113011331101213321331122223222",
+    "uniform_entries_by_destination": "000100010001301130113011332133213321322232223222000100010001301130113011332133213321322232223222000000010001301100113011331101213321331122223222"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x080000004",
+   "rate": "1/16",
+   "index": 5,
+   "md5": "1d870f4a226bdbe44c7e332cfa292cb8",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 2,
+   "ebd_differs": 2,
+   "ties": 4,
+   "selected": {
+    "nearest": "000100010001301130113011331133213321331132223222000100010001301130113011332133213321322232223222000100010001301100113011332100213321322222223222",
+    "uniform_exits": "000000010001301130113011331133213321331132223222000100010001301130113011332133213321322232223222000100010001301100113011332101213321322222223222",
+    "uniform_entries_by_destination": "000000010001301130113011331133213321331132223222000100010001301130113011332133213321322232223222000100010001301100113011332101213321322222223222"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x480000000",
+   "rate": "1/16",
+   "index": 6,
+   "md5": "fa6583e51c820274d14419e40e67d2a9",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 2,
+   "ebd_differs": 2,
+   "ties": 4,
+   "selected": {
+    "nearest": "000100010001301130113011332133213321322232223222000100010001301130113011332133213321322232223222000100010001301100113011332100213311322222223311",
+    "uniform_exits": "000100010001301130113011332133213321322232223222000100010001301130113011332133213321322232223222000100010000301100113011332101213311322222223311",
+    "uniform_entries_by_destination": "000100010001301130113011332133213321322232223222000100010001301130113011332133213321322232223222000100010000301100113011332101213311322222223311"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x000100400",
+   "rate": "1/16",
+   "index": 7,
+   "md5": "99d5d94d2a8bf969f2145f6d91c51bd1",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 2,
+   "ebd_differs": 2,
+   "ties": 4,
+   "selected": {
+    "nearest": "000100010001301130113011332133213311322232223311000100013111301130113111332133213321322232223222000100010001301130113011332133213321322232223222",
+    "uniform_exits": "000100010000301130113011332133213311322232223311000100013111301130113111332133213322322232223222000100010001301130113011332133213321322232223222",
+    "uniform_entries_by_destination": "000100010000301130113011332133213311322232223311000100013111301130113111332133213322322232223222000100010001301130113011332133213321322232223222"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x000000410",
+   "rate": "1/16",
+   "index": 8,
+   "md5": "41cfa14d9dfaa413677a619ad678ce5a",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 2,
+   "ebd_differs": 2,
+   "ties": 4,
+   "selected": {
+    "nearest": "000131110001301131113011332133213311322232223311000100010001301130113011332133213321322232223222000100010001301130113011332133213321322232223222",
+    "uniform_exits": "000131110000301131113011332133223311322232223311000100010001301130113011332133213321322232223222000100010001301130113011332133213321322232223222",
+    "uniform_entries_by_destination": "000131110000301131113011332133223311322232223311000100010001301130113011332133213321322232223222000100010001301130113011332133213321322232223222"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x000000028",
+   "rate": "1/16",
+   "index": 9,
+   "md5": "d67251b763b4f21ea9a3e2c6ff12b8c9",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 3,
+   "ebd_differs": 3,
+   "ties": 4,
+   "selected": {
+    "nearest": "000100000001001130003011002133223321222232223222000100010001301130113011332133213321322232223222000100010001301130113011332133213321322232223222",
+    "uniform_exits": "000100000001001130023011012133223321222233223222000100010001301130113011332133213321322232223222000100010001301130113011332133213321322232223222",
+    "uniform_entries_by_destination": "000100000001001130023011012133223321222233223222000100010001301130113011332133213321322232223222000100010001301130113011332133213321322232223222"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x200000800",
+   "rate": "1/16",
+   "index": 10,
+   "md5": "076b24f81105caa97945521b1a1345b7",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 3,
+   "ebd_differs": 3,
+   "ties": 4,
+   "selected": {
+    "nearest": "000100010001301130110011332133210021322232222222000100010001301130113011332133213321322232223222000100010000301130113000332133213322322232223222",
+    "uniform_exits": "000100010001301130110011332133210121322232222222000100010001301130113011332133213321322232223222000100010000301130113002332133213322322232223322",
+    "uniform_entries_by_destination": "000100010001301130110011332133210121322232222222000100010001301130113011332133213321322232223222000100010000301130113002332133213322322232223322"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x010001000",
+   "rate": "1/16",
+   "index": 11,
+   "md5": "90f92ee45c3ccb917916d996face314d",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 2,
+   "ebd_differs": 2,
+   "ties": 4,
+   "selected": {
+    "nearest": "000100010001301130113011332133213321322232223222311100010001311130113011332133213321322232223222000131110001301131113011332133213321322232223222",
+    "uniform_exits": "000100010001301130113011332133213321322232223222311100010001311130113011332233213321322232223222000131110001301131113011332133223321322232223222",
+    "uniform_entries_by_destination": "000100010001301130113011332133213321322232223222311100010001311130113011332233213321322232223222000131110001301131113011332133223321322232223222"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x000008080",
+   "rate": "1/16",
+   "index": 12,
+   "md5": "880b7721749e65762afc3df5c20f045c",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 2,
+   "ebd_differs": 2,
+   "ties": 4,
+   "selected": {
+    "nearest": "000100010001301100113011332100213321322222223222000100010001001130113011002133213321222232223222000100010001301130113011332133213321322232223222",
+    "uniform_exits": "000100010001301100113011332101213321322222223222000100010001001130113011012133213321222232223222000100010001301130113011332133213321322232223222",
+    "uniform_entries_by_destination": "000100010001301100113011332101213321322222223222000100010001001130113011012133213321222232223222000100010001301130113011332133213321322232223222"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x000800800",
+   "rate": "1/16",
+   "index": 13,
+   "md5": "ab7dbf8c42ae4862b735e91b16cd66d0",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 2,
+   "ebd_differs": 2,
+   "ties": 4,
+   "selected": {
+    "nearest": "000100010001301130110011332133210021322232222222000100010001301130110011332133210021322232222222000100010001301130113011332133213321322232223222",
+    "uniform_exits": "000100010001301130110011332133210121322232222222000100010001301130110011332133210121322232222222000100010001301130113011332133213321322232223222",
+    "uniform_entries_by_destination": "000100010001301130110011332133210121322232222222000100010001301130110011332133210121322232222222000100010001301130113011332133213321322232223222"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x000005000",
+   "rate": "1/16",
+   "index": 14,
+   "md5": "b26774cd4bc27ff3bfca67463b0b76d6",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 2,
+   "ebd_differs": 2,
+   "ties": 4,
+   "selected": {
+    "nearest": "000100010001301130113011332133213321322232223222311100010001311130113011331133213321331132223222000100010001301130113011332133213321322232223222",
+    "uniform_exits": "000100010001301130113011332133213321322232223222311100010001311130113011333133213321333132223222000100010001301130113011332133213321322232223222",
+    "uniform_entries_by_destination": "000100010001301130113011332133213321322232223222311100010001311130113011333133213321333132223222000100010001301130113011332133213321322232223222"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x000000041",
+   "rate": "1/16",
+   "index": 15,
+   "md5": "c1593519a54d3f31548b6baf7195a4ef",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 2,
+   "ebd_differs": 2,
+   "ties": 4,
+   "selected": {
+    "nearest": "311100010001311130113011332133113321322233113222000100010001301130113011332133213321322232223222000100010001301130113011332133213321322232223222",
+    "uniform_exits": "311100000001311130113011332233113321322233113222000100010001301130113011332133213321322232223222000100010001301130113011332133213321322232223222",
+    "uniform_entries_by_destination": "311100000001311130113011332233113321322233113222000100010001301130113011332133213321322232223222000100010001301130113011332133213321322232223222"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x000000110",
+   "rate": "1/16",
+   "index": 16,
+   "md5": "39296539634c401b762da78cebe726d6",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 2,
+   "ebd_differs": 2,
+   "ties": 4,
+   "selected": {
+    "nearest": "000131113111301131113111332133213321322232223222000100010001301130113011332133213321322232223222000100010001301130113011332133213321322232223222",
+    "uniform_exits": "000131113111301131113111332133223322322232223222000100010001301130113011332133213321322232223222000100010001301130113011332133213321322232223222",
+    "uniform_entries_by_destination": "000131113111301131113111332133223322322232223222000100010001301130113011332133213321322232223222000100010001301130113011332133213321322232223222"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x080180004",
+   "rate": "2/16",
+   "index": 1,
+   "md5": "3b78737e3a61950e72d516f95e9d36c6",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 4,
+   "ebd_differs": 4,
+   "ties": 8,
+   "selected": {
+    "nearest": "000100010001301130113011331133213321331132223222000100013111301100113111332100213321322222223222000100010001301100113011332100213321322222223222",
+    "uniform_exits": "000000010001301130113011331133213321331132223222000100013111301100113111332101213322322222223222000100010001301100113011332101213321322222223222",
+    "uniform_entries_by_destination": "000000010001301130113011331133213321331132223222000100013111301100113111332101213322322222223222000100010001301100113011332101213321322222223222"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x008100104",
+   "rate": "2/16",
+   "index": 2,
+   "md5": "4472e409e1a2603a8d19b9f192fb78b9",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 4,
+   "ebd_differs": 4,
+   "ties": 8,
+   "selected": {
+    "nearest": "000100013111301130113111331133213321331132223222000100013111301130113111332133213321322232223222000100010001001130113011002133213321222232223222",
+    "uniform_exits": "000000013111301130113111331133213322331132223222000100013111301130113111332133213322322232223222000100010001001130113011012133213321222232223222",
+    "uniform_entries_by_destination": "000000013111301130113111331133213322331132223222000100013111301130113111332133213322322232223222000100010001001130113011012133213321222232223222"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x008480400",
+   "rate": "2/16",
+   "index": 3,
+   "md5": "cd747ba0c8b61d42a8c5cc4f7070d0b4",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 4,
+   "ebd_differs": 4,
+   "ties": 8,
+   "selected": {
+    "nearest": "000100010001301130113011332133213311322232223311000100010001301100113011332100213311322222223311000100010001001130113011002133213321222232223222",
+    "uniform_exits": "000100010000301130113011332133213311322232223311000100010000301100113011332101213311322222223311000100010001001130113011012133213321222232223222",
+    "uniform_entries_by_destination": "000100010000301130113011332133213311322232223311000100010000301100113011332101213311322222223311000100010001001130113011012133213321222232223222"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x200001208",
+   "rate": "2/16",
+   "index": 4,
+   "md5": "397bc3099ca8ca396573f1cacc888a22",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 6,
+   "ebd_differs": 6,
+   "ties": 8,
+   "selected": {
+    "nearest": "000100010000001130113000002133213322222232223222311100010001311130113011332133213321322232223222000100010000301130113000332133213322322232223222",
+    "uniform_exits": "000100010000001130113002012133213322222232223322311100010001311130113011332233213321322232223222000100010000301130113002332133213322322232223322",
+    "uniform_entries_by_destination": "000100010000001130113002012133213322222232223322311100010001311130113011332233213321322232223222000100010000301130113002332133213322322232223322"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x008002018",
+   "rate": "2/16",
+   "index": 5,
+   "md5": "6298255c9c9a63bc43adf2ce814eda52",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 5,
+   "ebd_differs": 5,
+   "ties": 8,
+   "selected": {
+    "nearest": "000131110001001131113011002133213321222232223222000000010001300030113011332233213321322232223222000100010001001130113011002133213321222232223222",
+    "uniform_exits": "000131110001001131113011012133223321222232223222000000010001300230113011332233213321332232223222000100010001001130113011012133213321222232223222",
+    "uniform_entries_by_destination": "000131110001001131113011012133223321222232223222000000010001300230113011332233213321332232223222000100010001001130113011012133213321222232223222"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x8000A4000",
+   "rate": "2/16",
+   "index": 6,
+   "md5": "d42205c4dd527c60ebca08e31fd63aa3",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 4,
+   "ebd_differs": 4,
+   "ties": 8,
+   "selected": {
+    "nearest": "000100010001301130113011332133213321322232223222000100000001301100003011331100223321331122223222000100010001301130110011332133210021322232222222",
+    "uniform_exits": "000100010001301130113011332133213321322232223222000000000001301100003011331122223321331122223222000100010001301130110011332133210121322232222222",
+    "uniform_entries_by_destination": "000100010001301130113011332133213321322232223222000000000001301100003011331122223321331122223222000100010001301130110011332133210121322232222222"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x406004000",
+   "rate": "2/16",
+   "index": 7,
+   "md5": "20a9753d363daa7ad89ecb9905347269",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 3,
+   "ebd_differs": 3,
+   "ties": 4,
+   "selected": {
+    "nearest": "000100010001301130113011332133213321322232223222000100010001301130113011331133213321331132223222000000010001300030113011333333213311333332223311",
+    "uniform_exits": "000100010001301130113011332133213321322232223222000000010001301130113011331133213321331132223222000000010000000030113011333333213311333332223311",
+    "uniform_entries_by_destination": "000100010001301130113011332133213321322232223222000000010001301130113011331133213321331132223222000000010000000030113011333333213311333332223311"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x010030200",
+   "rate": "2/16",
+   "index": 8,
+   "md5": "f1f24d67fd7cf1dbfa8e81f758ba61f4",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 4,
+   "ebd_differs": 4,
+   "ties": 4,
+   "selected": {
+    "nearest": "000100010000301130113000332133213322322232223222000133220001301133223011332133223321322232223222000131110001301131113011332133213321322232223222",
+    "uniform_exits": "000100010000301130113002332133213322322232223322000133220001301133223011332133223321322233223222000131110001301131113011332133223321322232223222",
+    "uniform_entries_by_destination": "000100010000301130113002332133213322322232223322000133220001301133223011332133223321322233223222000131110001301131113011332133223321322232223222"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x096000000",
+   "rate": "2/16",
+   "index": 9,
+   "md5": "d97616d19e8baea3e57f24e194e68602",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 2,
+   "ebd_differs": 2,
+   "ties": 0,
+   "selected": {
+    "nearest": "000100010001301130113011332133213321322232223222000100010001301130113011332133213321322232223222000011110001300011113011333322213321333322223222",
+    "uniform_exits": "000100010001301130113011332133213321322232223222000100010001301130113011332133213321322232223222000011110001000011113011333322223321333322223222",
+    "uniform_entries_by_destination": "000100010001301130113011332133213321322232223222000100010001301130113011332133213321322232223222000011110001000011113011333322223321333322223222"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x090100002",
+   "rate": "2/16",
+   "index": 10,
+   "md5": "048d3c46ccf4cec5e4249bc0bb16ddc4",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 4,
+   "ebd_differs": 4,
+   "ties": 4,
+   "selected": {
+    "nearest": "000000010001300030113011332233213321322232223222000100013111301130113111332133213321322232223222000111110001301111113011332122213321322222223222",
+    "uniform_exits": "000000010001300230113011332233213321332232223222000100013111301130113111332133213322322232223222000111110001301111113011332122223321322222223222",
+    "uniform_entries_by_destination": "000000010001300230113011332233213321332232223222000100013111301130113111332133213322322232223222000111110001301111113011332122223321322222223222"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x480000500",
+   "rate": "2/16",
+   "index": 11,
+   "md5": "e471935e6e9c2a9293bcb3d54f5dfcdb",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 4,
+   "ebd_differs": 4,
+   "ties": 8,
+   "selected": {
+    "nearest": "000100013111301130113111332133213311322232223311000100010001301130113011332133213321322232223222000100010001301100113011332100213311322222223311",
+    "uniform_exits": "000100013111301130113111332133213331322232223331000100010001301130113011332133213321322232223222000100010000301100113011332101213311322222223311",
+    "uniform_entries_by_destination": "000100013111301130113111332133213331322232223331000100010001301130113011332133213321322232223222000100010000301100113011332101213311322222223311"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x02D000000",
+   "rate": "2/16",
+   "index": 12,
+   "md5": "eb4d9dc2c4632362bc9cae6fd024ee4e",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 2,
+   "ebd_differs": 2,
+   "ties": 2,
+   "selected": {
+    "nearest": "000100010001301130113011332133213321322232223222000100010001301130113011332133213321322232223222111100000001111130003011111133223321111132223222",
+    "uniform_exits": "000100010001301130113011332133213321322232223222000100010001301130113011332133213321322232223222111100000001111130023011111133223321111133223222",
+    "uniform_entries_by_destination": "000100010001301130113011332133213321322232223222000100010001301130113011332133213321322232223222111100000001111130023011111133223321111133223222"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x080208004",
+   "rate": "2/16",
+   "index": 13,
+   "md5": "cf7aeb30eba108fe70b45db7c196307a",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 5,
+   "ebd_differs": 5,
+   "ties": 8,
+   "selected": {
+    "nearest": "000100010001301130113011331133213321331132223222000100010000001130113000002133213322222232223222000100010001301100113011332100213321322222223222",
+    "uniform_exits": "000000010001301130113011331133213321331132223222000100010000001130113002012133213322222232223322000100010001301100113011332101213321322222223222",
+    "uniform_entries_by_destination": "000000010001301130113011331133213321331132223222000100010000001130113002012133213322222232223322000100010001301100113011332101213321322222223222"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x000001700",
+   "rate": "2/16",
+   "index": 14,
+   "md5": "33d4173f4ba1809abedeaaf50df61a80",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 1,
+   "ebd_differs": 1,
+   "ties": 2,
+   "selected": {
+    "nearest": "000100013333301130113333332133213333322232223333311100010001311130113011332133213321322232223222000100010001301130113011332133213321322232223222",
+    "uniform_exits": "000100013333301130113333332133213333322232223333311100010001311130113011332233213321322232223222000100010001301130113011332133213321322232223222",
+    "uniform_entries_by_destination": "000100013333301130113333332133213333322232223333311100010001311130113011332233213321322232223222000100010001301130113011332133213321322232223222"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x000010A40",
+   "rate": "2/16",
+   "index": 15,
+   "md5": "d217d7aa8264aedcba444fd6f5f2250e",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 4,
+   "ebd_differs": 4,
+   "ties": 8,
+   "selected": {
+    "nearest": "000100010000301130110000332133110022322233112222000131110001301131113011332133213321322232223222000100010001301130113011332133213321322232223222",
+    "uniform_exits": "000100000000301130110000332133112222322233112222000131110001301131113011332133223321322232223222000100010001301130113011332133213321322232223222",
+    "uniform_entries_by_destination": "000100000000301130110000332133112222322233112222000131110001301131113011332133223321322232223222000100010001301130113011332133213321322232223222"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x000440021",
+   "rate": "2/16",
+   "index": 16,
+   "md5": "fc6e93d4f448175f4de74d7c95bdc0a3",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 5,
+   "ebd_differs": 5,
+   "ties": 8,
+   "selected": {
+    "nearest": "311100000001311130003011332133223321322232223222000100010001301130113011332133113311322233113311000100010001301130113011332133213321322232223222",
+    "uniform_exits": "311100000001311130023011332233223321322233223222000100000000301130113011332133113311322233113311000100010001301130113011332133213321322232223222",
+    "uniform_entries_by_destination": "311100000001311130023011332233223321322233223222000100000000301130113011332133113311322233113311000100010001301130113011332133213321322232223222"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0xC82846001",
+   "rate": "4/16",
+   "index": 1,
+   "md5": "0e144d714114ddda2dd2e3cf7c2129d0",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 8,
+   "ebd_differs": 8,
+   "ties": 10,
+   "selected": {
+    "nearest": "311100010001311130113011332133213321322232223222000000010001300030110011333333110021333333112222000000010001300000110011332200210011322222220011",
+    "uniform_exits": "311100010001311130113011332233213321322232223222000000000001000030110011333333110121333333112222000000010001300200110011332201210011332222220111",
+    "uniform_entries_by_destination": "311100010001311130113011332233213321322232223222000000000001000030110011333333110121333333112222000000010001300200110011332201210011332222220111"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x012C40215",
+   "rate": "4/16",
+   "index": 2,
+   "md5": "9128a1f376d8a8f84a69749c4ec50077",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 10,
+   "ebd_differs": 10,
+   "ties": 14,
+   "selected": {
+    "nearest": "311131110000311131113000331133213322331132223222000100010001301130110011332133110011322233110011000031110001300031113011332233213321322232223222",
+    "uniform_exits": "311131110000311131113002333133223322333132223322000100000001301130110011332133110011322233110111000031110001300231113011332233223321332232223222",
+    "uniform_entries_by_destination": "311131110000311131113002333133223322333132223322000100000001301130110011332133110011322233110111000031110001300231113011332233223321332232223222"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x501111029",
+   "rate": "4/16",
+   "index": 3,
+   "md5": "bc2964ce7470780c5b1d39dde2fd1947",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 9,
+   "ebd_differs": 9,
+   "ties": 14,
+   "selected": {
+    "nearest": "111100000001111130003011222133223321222232223222311131113111311131113111332133213321322232223222311100013111311130113111332133213311322232223311",
+    "uniform_exits": "111100000001111130023011222233223321222233223222311131113111311131113111332233223322322232223222311100013111311130113111332233213331322232223331",
+    "uniform_entries_by_destination": "111100000001111130023011222233223321222233223222311131113111311131113111332233223322322232223222311100013111311130113111332233213331322232223331"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0xC40181282",
+   "rate": "4/16",
+   "index": 4,
+   "md5": "668ca0785b739fe946a3f8deeb4db6d9",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 10,
+   "ebd_differs": 10,
+   "ties": 14,
+   "selected": {
+    "nearest": "000000010000300000113000332200213322322222223222311100013111311100113111332100213321322222223222000100010001301130110011332133110011322233110011",
+    "uniform_exits": "000000010000300200113002332201213322332222223322311100013111311100113111332201213322322222223222000100000001301130110011332133110011322233110111",
+    "uniform_entries_by_destination": "000000010000300200113002332201213322332222223322311100013111311100113111332201213322322222223222000100000001301130110011332133110011322233110111"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x102292448",
+   "rate": "4/16",
+   "index": 5,
+   "md5": "706deedc5017345216d5da294c0c0369",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 11,
+   "ebd_differs": 11,
+   "ties": 14,
+   "selected": {
+    "nearest": "000100010001001130113011002133113311222233113311000011110000300011113000332222213322322222223222000000013111300030113111332233213321322232223222",
+    "uniform_exits": "000100000000001130113011012133113311222233113311000011110000300211113002332222223322332222223322000000013111300230113111332233213322332232223222",
+    "uniform_entries_by_destination": "000100000000001130113011012133113311222233113311000011110000300211113002332222223322332222223322000000013111300230113111332233213322332232223222"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x01226D020",
+   "rate": "4/16",
+   "index": 6,
+   "md5": "d31910d25e78e627c079a6975dcdd356",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 8,
+   "ebd_differs": 8,
+   "ties": 8,
+   "selected": {
+    "nearest": "000100000001301130003011332133223321322232223222111100000000111130003000111133333322111133333222000031110001300031113011332233213321322232223222",
+    "uniform_exits": "000100000001301130023011332133223321322233223222111100000000111100003002111133333322111133333322000031110001300231113011332233223321332232223222",
+    "uniform_entries_by_destination": "000100000001301130023011332133223321322233223222111100000000111100003002111133333322111133333322000031110001300231113011332233223321332232223222"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x409141980",
+   "rate": "4/16",
+   "index": 7,
+   "md5": "fe0bbbf9061e735c7ae4a5ac78786735",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 7,
+   "ebd_differs": 7,
+   "ties": 10,
+   "selected": {
+    "nearest": "000100011111301100111111332100212221322222222222311100013111311130113111332133113321322233113222111100010001111130113011222133213311222232223311",
+    "uniform_exits": "000100011111301100111111332101212222322222222222311100003111311130113111332233113322322233113222111100010000111130113011222233213311222232223311",
+    "uniform_entries_by_destination": "000100011111301100111111332101212222322222222222311100003111311130113111332233113322322233113222111100010000111130113011222233213311222232223311"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x040822B48",
+   "rate": "4/16",
+   "index": 8,
+   "md5": "c1ae2fa73c20bf94afe7198753b4e276",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 8,
+   "ebd_differs": 8,
+   "ties": 12,
+   "selected": {
+    "nearest": "000100012222001130112222002133112222222233112222000000000001300030000011332233220021322232222222000100010001301130113011332133113321322233113222",
+    "uniform_exits": "000100002222001130112222012133112222222233112222000000000001300230020011332233220121332233222222000100000001301130113011332133113321322233113222",
+    "uniform_entries_by_destination": "000100002222001130112222012133112222222233112222000000000001300230020011332233220121332233222222000100000001301130113011332133113321322233113222"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x0000588E6",
+   "rate": "4/16",
+   "index": 9,
+   "md5": "4f47c31713ab02c040065aa6c7087694",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 5,
+   "ebd_differs": 5,
+   "ties": 8,
+   "selected": {
+    "nearest": "000000000001300000000011333300000021333300002222000131110001001131113011002133113321222233113222000100010001301130113011332133213321322232223222",
+    "uniform_exits": "000000000001000000000011333300000121333300002222000131110001001131113011012133313321222233313222000100010001301130113011332133213321322232223222",
+    "uniform_entries_by_destination": "000000000001000000000011333300000121333300002222000131110001001131113011012133313321222233313222000100010001301130113011332133213321322232223222"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x482109214",
+   "rate": "4/16",
+   "index": 10,
+   "md5": "59dbad1d6264baa83d194803f2a5d3cf",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 10,
+   "ebd_differs": 10,
+   "ties": 14,
+   "selected": {
+    "nearest": "000131110000301131113000331133213322331132223222111100013111111130113111222133213321222232223222000000010001300000113011332200213311322222223311",
+    "uniform_exits": "000031110000301131113002331133223322331132223322111100013111111130113111222233213322222232223222000000010000300200113011332201213311332222223311",
+    "uniform_entries_by_destination": "000031110000301131113002331133223322331132223322111100013111111130113111222233213322222232223222000000010000300200113011332201213311332222223311"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x0A1B80021",
+   "rate": "4/16",
+   "index": 11,
+   "md5": "d4cda04c823da90370b81063adfd0b58",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 7,
+   "ebd_differs": 7,
+   "ties": 12,
+   "selected": {
+    "nearest": "311100000001311130003011332133223321322232223222000100012222301100112222332100212222322222222222311100000001311100003011332100223321322222223222",
+    "uniform_exits": "311100000001311130023011332233223321322233223222000100012222301100112222332101212222322222222222311100000001311100003011332222223321322222223222",
+    "uniform_entries_by_destination": "311100000001311130023011332233223321322233223222000100012222301100112222332101212222322222222222311100000001311100003011332222223321322222223222"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x049411144",
+   "rate": "4/16",
+   "index": 12,
+   "md5": "b0c9cac8cb738aecd460318c4f5dd707",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 8,
+   "ebd_differs": 8,
+   "ties": 14,
+   "selected": {
+    "nearest": "000100013111301130113111331133113321331133113222311131110001311131113011332133213311322232223311111100010001111130113011222133113321222233113222",
+    "uniform_exits": "000000003111301130113111331133113322331133113222311131110000311131113011332233223311322232223311111100000001111130113011222233113321222233113222",
+    "uniform_entries_by_destination": "000000003111301130113111331133113322331133113222311131110000311131113011332233223311322232223311111100000001111130113011222233113321222233113222"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x04005E0A1",
+   "rate": "4/16",
+   "index": 13,
+   "md5": "2692610869b2e407044f54caa3acbcc0",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 6,
+   "ebd_differs": 6,
+   "ties": 12,
+   "selected": {
+    "nearest": "311100000001311100003011332100223321322222223222000031110001000031113011000033113321000033113222000100010001301130113011332133113321322233113222",
+    "uniform_exits": "311100000001311100003011332222223321322222223222000031110001000031113011000033313321000033313222000100000001301130113011332133113321322233113222",
+    "uniform_entries_by_destination": "311100000001311100003011332222223321322222223222000031110001000031113011000033313321000033313222000100000001301130113011332133113321322233113222"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x07C881080",
+   "rate": "4/16",
+   "index": 14,
+   "md5": "56223be28f33b979f9d830cba841db56",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 5,
+   "ebd_differs": 5,
+   "ties": 8,
+   "selected": {
+    "nearest": "000100010001301100113011332100213321322222223222311100010001311100110011332100210021322222222222000133330001001133333011001133333321001133333222",
+    "uniform_exits": "000100010001301100113011332101213321322222223222311100010001311100110011332201210121322222222222000133330001001133333011001133333321011133333222",
+    "uniform_entries_by_destination": "000100010001301100113011332101213321322222223222311100010001311100110011332201210121322222222222000133330001001133333011001133333321011133333222"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x080068C15",
+   "rate": "4/16",
+   "index": 15,
+   "md5": "c5aae71a81e60f2fa379a9bd73ce0740",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 7,
+   "ebd_differs": 7,
+   "ties": 10,
+   "selected": {
+    "nearest": "311131110001311131110011331133210011331132220011000100000001001130003011002133333321222233333222000100010001301100113011332100213321322222223222",
+    "uniform_exits": "311131110001311131110011333133220011333132220111000100000001001100003011012133333321222233333222000100010001301100113011332101213321322222223222",
+    "uniform_entries_by_destination": "311131110001311131110011333133220011333132220111000100000001001100003011012133333321222233333222000100010001301100113011332101213321322222223222"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x15095000C",
+   "rate": "4/16",
+   "index": 16,
+   "md5": "8d683c166cd9a9f3165d6d352ec5cade",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 7,
+   "ebd_differs": 7,
+   "ties": 10,
+   "selected": {
+    "nearest": "000100010001001130113011001133213321001132223222000131111111301131111111332133112221322233112222000131113111301131113111332133113321322233113222",
+    "uniform_exits": "000100010001001130113011001133213321011132223222000131111111301131111111332133312222322233312222000131113111301131113111332133313322322233313222",
+    "uniform_entries_by_destination": "000100010001001130113011001133213321011132223222000131111111301131111111332133312222322233312222000131113111301131113111332133313322322233313222"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x83BE46B4A",
+   "rate": "8/16",
+   "index": 1,
+   "md5": "88d2bc1afd3be1b80556146b719296d4",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 7,
+   "ebd_differs": 7,
+   "ties": 10,
+   "selected": {
+    "nearest": "000000012222000030112222002233112222222233112222000000010000300030110000333333110000333333110000222233220001222233220011222233220021222232222222",
+    "uniform_exits": "000000002222000030112222222233112222222233112222000000000000000030110000333333110000333333110000222233220001222233220011222233220121222233222222",
+    "uniform_entries_by_destination": "000000002222000030112222222233112222222233112222000000000000000030110000333333110000333333110000222233220001222233220011222233220121222233222222"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0xE55AD2561",
+   "rate": "8/16",
+   "index": 2,
+   "md5": "6f46f45f0f161a668d0f9ca6a6d9f674",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 12,
+   "ebd_differs": 12,
+   "ties": 20,
+   "selected": {
+    "nearest": "311100003111311130003111332133333311322233333311000011110000300011110000332211110022322211112222311131110000311131110000331133110000331133110000",
+    "uniform_exits": "311100003111311100003111332233333331322233333331000011110000300211110000332211112222332211112222311131110000311131110000333133310000333133310000",
+    "uniform_entries_by_destination": "311100003111311100003111332233333331322233333331000011110000300211110000332211112222332211112222311131110000311131110000333133310000333133310000"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x14A433DDE",
+   "rate": "8/16",
+   "index": 3,
+   "md5": "347403ce71b1f1ac517feada0a03b3e3",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 7,
+   "ebd_differs": 7,
+   "ties": 10,
+   "selected": {
+    "nearest": "000011111111000011111111000011111111000011111111332233220001332233223011332233223311322232223311000000013111000030113111002233113321222233113222",
+    "uniform_exits": "000011111111000011111111000011111111000011111111332233220000332233223011332233223311332233223311000000003111000030113111222233113322222233113222",
+    "uniform_entries_by_destination": "000011111111000011111111000011111111000011111111332233220000332233223011332233223311332233223311000000003111000030113111222233113322222233113222"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0xC4CCC6D56",
+   "rate": "8/16",
+   "index": 4,
+   "md5": "6a06a8e80e3a4b1724121ecaf87467da",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 9,
+   "ebd_differs": 9,
+   "ties": 6,
+   "selected": {
+    "nearest": "000031111111300031111111333333111111333333111111000000010001300000110011333300110011333300110011000100010001001130110011001133110011001133110011",
+    "uniform_exits": "000031111111000031111111333333311111333333311111000000010001000000110011333300110011333301110111000100000001001130110011001133110011011133110111",
+    "uniform_entries_by_destination": "000031111111000031111111333333311111333333311111000000010001000000110011333300110011333301110111000100000001001130110011001133110011011133110111"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x2AE5655E1",
+   "rate": "8/16",
+   "index": 5,
+   "md5": "708053706b63d43cce454469b0692a41",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 12,
+   "ebd_differs": 12,
+   "ties": 20,
+   "selected": {
+    "nearest": "311100003111311100003111332100003311322200003311311100003111311130003111331133333311331133333311000000000000000000003000000000223322000022223222",
+    "uniform_exits": "311100003111311100003111332200003331322200003331311100003111311100003111333133333331333133333331000000000000000000003002000022223322000022223322",
+    "uniform_entries_by_destination": "311100003111311100003111332200003331322200003331311100003111311100003111333133333331333133333331000000000000000000003002000022223322000022223322"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x6E696E151",
+   "rate": "8/16",
+   "index": 6,
+   "md5": "cc5cb2cfd6b4931b09e98e7f05eec745",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 8,
+   "ebd_differs": 8,
+   "ties": 8,
+   "selected": {
+    "nearest": "311131113111311131113111332133113321322233113222000000001111000030001111000033332221000033332222000000000000300000003000333300003333333300003333",
+    "uniform_exits": "311131113111311131113111332233313322322233313222000000001111000000001111000033332222000033332222000000000000000000000000333300003333333300003333",
+    "uniform_entries_by_destination": "311131113111311131113111332233313322322233313222000000001111000000001111000033332222000033332222000000000000000000000000333300003333333300003333"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0xD1D132B96",
+   "rate": "8/16",
+   "index": 7,
+   "md5": "d763af1d36bcc67418e7f0bc041a6302",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 7,
+   "ebd_differs": 7,
+   "ties": 6,
+   "selected": {
+    "nearest": "000011112222300011112222333322212222333322222222000033223111300033223111332233223321322232223222111131111111111131111111111133211111111132221111",
+    "uniform_exits": "000011112222000011112222333322222222333322222222000033223111300233223111332233223322332233223222111131111111111131111111111133221111111132221111",
+    "uniform_entries_by_destination": "000011112222000011112222333322222222333322222222000033223111300233223111332233223322332233223222111131111111111131111111111133221111111132221111"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0xDC64748EA",
+   "rate": "8/16",
+   "index": 8,
+   "md5": "534821350b1990e0b82a641bece2cabd",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 7,
+   "ebd_differs": 7,
+   "ties": 10,
+   "selected": {
+    "nearest": "000000000001000000000011002200000021222200002222000133330001301133333011331133333311331133333311000000011111300000111111333300111111333300111111",
+    "uniform_exits": "000000000001000000000011222200000121222200002222000033330000301133333011331133333311331133333311000000011111000000111111333300111111333301111111",
+    "uniform_entries_by_destination": "000000000001000000000011222200000121222200002222000033330000301133333011331133333311331133333311000000011111000000111111333300111111333301111111"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x723107D37",
+   "rate": "8/16",
+   "index": 9,
+   "md5": "335fb214e37c40145849d1483db087e2",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 5,
+   "ebd_differs": 5,
+   "ties": 4,
+   "selected": {
+    "nearest": "333333221111333333221111333333221111333332221111333300013111333330113111333333213321333332223222332200003333332230003333332233223333322232223333",
+    "uniform_exits": "333333221111333333221111333333221111333333221111333300013111333330113111333333213322333332223222332200003333332230023333332233223333332233223333",
+    "uniform_entries_by_destination": "333333221111333333221111333333221111333333221111333300013111333330113111333333213322333332223222332200003333332230023333332233223333332233223333"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0xA4E3D9923",
+   "rate": "8/16",
+   "index": 10,
+   "md5": "c729dfa0f1c9928f513cb4ece03d583d",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 9,
+   "ebd_differs": 9,
+   "ties": 8,
+   "selected": {
+    "nearest": "332200001111332230001111332233222221322232222222111111113322111111113322222111113322222211113222000000010000000030110000000033110022000033112222",
+    "uniform_exits": "332200001111332230021111332233222222332233222222111111113322111111113322222211113322222211113322000000000000000030110000000033112222000033112222",
+    "uniform_entries_by_destination": "332200001111332230021111332233222222332233222222111111113322111111113322222211113322222211113322000000000000000030110000000033112222000033112222"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x5AEA3B852",
+   "rate": "8/16",
+   "index": 11,
+   "md5": "8e5c1f0fe9354de544816856faacfa0c",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 12,
+   "ebd_differs": 12,
+   "ties": 20,
+   "selected": {
+    "nearest": "000031110001300031110011332233110021322233112222222233220000222233220000222233220022222232222222000000003111000000003111000000223311000022223311",
+    "uniform_exits": "000031110001300231110011332233310121332233312222222233220000222233220000222233222222222233222222000000003111000000003111000022223331000022223331",
+    "uniform_entries_by_destination": "000031110001300231110011332233310121332233312222222233220000222233220000222233222222222233222222000000003111000000003111000022223331000022223331"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x7BE650E42",
+   "rate": "8/16",
+   "index": 12,
+   "md5": "15166f42519403bf4a974390bdcc47d6",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 6,
+   "ebd_differs": 6,
+   "ties": 8,
+   "selected": {
+    "nearest": "000000010000300030110000332233110000322233110000000131110000301131113000332133113333322233113333000022223333000022223333000022223333000022223333",
+    "uniform_exits": "000000000000300230110000332233110000332233110000000131110000301131110000332133313333322233313333000022223333000022223333000022223333000022223333",
+    "uniform_entries_by_destination": "000000000000300230110000332233110000332233110000000131110000301131110000332133313333322233313333000022223333000022223333000022223333000022223333"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x34CA79EA1",
+   "rate": "8/16",
+   "index": 13,
+   "md5": "78a98c9aeb83138d355bf615471fc008",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 9,
+   "ebd_differs": 9,
+   "ties": 12,
+   "selected": {
+    "nearest": "311100000000311100000000332100220000322222220000111133330000111133330000222133330022222233332222000100013322001130113322001133113322001133113222",
+    "uniform_exits": "311100000000311100000000332222220000322222220000111133330000111133330000222233332222222233332222000100003322001130113322001133113322011133113322",
+    "uniform_entries_by_destination": "311100000000311100000000332222220000322222220000111133330000111133330000222233332222222233332222000100003322001130113322001133113322011133113322"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0xC93DE00BE",
+   "rate": "8/16",
+   "index": 14,
+   "md5": "e5a4a9b75f1dfecafd8ab76953161db6",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 3,
+   "ebd_differs": 3,
+   "ties": 0,
+   "selected": {
+    "nearest": "000022220001000022223011000022223321000022223222000100001111301100001111332100001111322200001111332211110001332211110011332222210011322222220011",
+    "uniform_exits": "000022220001000022223011000022223321000022223222000100001111301100001111332100001111322200001111332211110001332211110011332222220011332222220111",
+    "uniform_entries_by_destination": "000022220001000022223011000022223321000022223222000100001111301100001111332100001111322200001111332211110001332211110011332222220011332222220111"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0xEB523413B",
+   "rate": "8/16",
+   "index": 15,
+   "md5": "455e1025640cc906a460e1caaf810205",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 8,
+   "ebd_differs": 8,
+   "ties": 10,
+   "selected": {
+    "nearest": "222233223111222233223111222233223321222232223222000133220000301133223000331133223322331132223222311122220000311122220000331122220000331122220000",
+    "uniform_exits": "222233223111222233223111222233223322222233223222000033220000301133223002331133223322331133223322311122220000311122220000333122220000333122220000",
+    "uniform_entries_by_destination": "222233223111222233223111222233223322222233223222000033220000301133223002331133223322331133223322311122220000311122220000333122220000333122220000"
+   }
+  },
+  {
+   "size": "3x3",
+   "kind": "pattern",
+   "mask": "0x955ED9528",
+   "rate": "8/16",
+   "index": 16,
+   "md5": "3af4b81b1b06cdfba3872b386713405e",
+   "keys_checked": 2448,
+   "keys_wrong": 0,
+   "routers": 144,
+   "exit_differs": 11,
+   "ebd_differs": 11,
+   "ties": 16,
+   "selected": {
+    "nearest": "000100003111001130003111002133223311222232223311111111110000111111110000222111110000222211110000311131111111311131111111331133112221331133112222",
+    "uniform_exits": "000100003111001130023111012133223331222233223331111111110000111111110000222211110000222211110000311131111111311131111111333133312222333133312222",
+    "uniform_entries_by_destination": "000100003111001130023111012133223331222233223331111111110000111111110000222211110000222211110000311131111111311131111111333133312222333133312222"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "free",
+   "mask": "0x0",
+   "rate": null,
+   "index": null,
+   "md5": "a554499b547b470a6f311c4ae0ec83f3",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 0,
+   "ebd_differs": 0,
+   "ties": 0,
+   "selected": {
+    "nearest": "0001000100010001301130113011301133213321332133213222322232223222000100010001000130113011301130113321332133213321322232223222322200010001000100013011301130113011332133213321332132223222322232220001000100010001301130113011301133213321332133213222322232223222",
+    "uniform_exits": "0001000100010001301130113011301133213321332133213222322232223222000100010001000130113011301130113321332133213321322232223222322200010001000100013011301130113011332133213321332132223222322232220001000100010001301130113011301133213321332133213222322232223222",
+    "uniform_entries_by_destination": "0001000100010001301130113011301133213321332133213222322232223222000100010001000130113011301130113321332133213321322232223222322200010001000100013011301130113011332133213321332132223222322232220001000100010001301130113011301133213321332133213222322232223222"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "north",
+   "mask": "0x1111111111111111",
+   "rate": null,
+   "index": null,
+   "md5": "20156dd30ce961ebee72d1c4726f6da6",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 16,
+   "ebd_differs": 16,
+   "ties": 32,
+   "selected": {
+    "nearest": "3111311131113111311131113111311133213321332133213222322232223222311131113111311131113111311131113321332133213321322232223222322231113111311131113111311131113111332133213321332132223222322232223111311131113111311131113111311133213321332133213222322232223222",
+    "uniform_exits": "3111311131113111311131113111311133223322332233223222322232223222311131113111311131113111311131113322332233223322322232223222322231113111311131113111311131113111332233223322332232223222322232223111311131113111311131113111311133223322332233223222322232223222",
+    "uniform_entries_by_destination": "3111311131113111311131113111311133223322332233223222322232223222311131113111311131113111311131113322332233223322322232223222322231113111311131113111311131113111332233223322332232223222322232223111311131113111311131113111311133223322332233223222322232223222"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x0000040080080400",
+   "rate": "1/16",
+   "index": 1,
+   "md5": "fd412ee46af50221027c3e3353db0665",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 4,
+   "ebd_differs": 4,
+   "ties": 8,
+   "selected": {
+    "nearest": "0001000100010001301130113011301133213321331133213222322233113222000100010001000100113011301100110021332133210021222232223222222200010001000100013011301130113011332133213311332132223222331132220001000100010001301130113011301133213321332133213222322232223222",
+    "uniform_exits": "0001000100000001301130113011301133213321331133213222322233113222000100010001000100113011301100110121332133210121222232223222222200010001000000013011301130113011332133213311332132223222331132220001000100010001301130113011301133213321332133213222322232223222",
+    "uniform_entries_by_destination": "0001000100000001301130113011301133213321331133213222322233113222000100010001000100113011301100110121332133210121222232223222222200010001000000013011301130113011332133213311332132223222331132220001000100010001301130113011301133213321332133213222322232223222"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x8000900000000800",
+   "rate": "1/16",
+   "index": 2,
+   "md5": "2fbde7bf9abbaba3ffebcaf6e77c847b",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 3,
+   "ebd_differs": 3,
+   "ties": 4,
+   "selected": {
+    "nearest": "0001000100010001301130110011301133213321002133213222322222223222000100010001000130113011301130113321332133213321322232223222322200010001000111113011301130111111332133213321222132223222322222220001000100010001301130113011001133213321332100213222322232222222",
+    "uniform_exits": "0001000100010001301130110011301133213321012133213222322222223222000100010001000130113011301130113321332133213321322232223222322200010001000111113011301130111111332133213321222232223222322222220001000100010001301130113011001133213321332101213222322232222222",
+    "uniform_entries_by_destination": "0001000100010001301130110011301133213321012133213222322222223222000100010001000130113011301130113321332133213321322232223222322200010001000111113011301130111111332133213321222232223222322222220001000100010001301130113011001133213321332101213222322232222222"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x0000050200200000",
+   "rate": "1/16",
+   "index": 3,
+   "md5": "b9a574ff353475342f90a9bf829fef33",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 6,
+   "ebd_differs": 6,
+   "ties": 8,
+   "selected": {
+    "nearest": "0001000100010001301130113011301133213321332133213222322232223222000100000001000130113000301130113321332233213321322232223222322200000001311100013000301131113011332233213311332132223222331132220001000100010001301130113011301133213321332133213222322232223222",
+    "uniform_exits": "0001000100010001301130113011301133213321332133213222322232223222000100000001000130113002301130113321332233213321322233223222322200000001311100013002301131113011332233213331332133223222333132220001000100010001301130113011301133213321332133213222322232223222",
+    "uniform_entries_by_destination": "0001000100010001301130113011301133213321332133213222322232223222000100000001000130113002301130113321332233213321322233223222322200000001311100013002301131113011332233213331332133223222333132220001000100010001301130113011301133213321332133213222322232223222"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x0020002001000002",
+   "rate": "1/16",
+   "index": 4,
+   "md5": "e2f2475e75c7071c1d676cae83790172",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 7,
+   "ebd_differs": 7,
+   "ties": 8,
+   "selected": {
+    "nearest": "0000000100010001300030113011301133223321332133213222322232223222000100013111000130113011311130113321332133213321322232223222322200010000000100013011300030113011332133223321332132223222322232220001000000010001301130003011301133213322332133213222322232223222",
+    "uniform_exits": "0000000100010001300230113011301133223321332133213322322232223222000100013111000130113011311130113321332133223321322232223222322200010000000100013011300230113011332133223321332132223322322232220001000000010001301130023011301133213322332133213222332232223222",
+    "uniform_entries_by_destination": "0000000100010001300230113011301133223321332133213322322232223222000100013111000130113011311130113321332133223321322232223222322200010000000100013011300230113011332133223321332132223322322232220001000000010001301130023011301133213322332133213222332232223222"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x0420000004000200",
+   "rate": "1/16",
+   "index": 5,
+   "md5": "3f8e2e53e3b224b6e1b1cc895e82f9d9",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 6,
+   "ebd_differs": 6,
+   "ties": 8,
+   "selected": {
+    "nearest": "0001000100000001301130113000301133213321332233213222322232223222000100010001000130113011301130113321332133113321322232223311322200010001000100013011301130113011332133213321332132223222322232220001000000010001301130003011301133213322331133213222322233113222",
+    "uniform_exits": "0001000100000001301130113002301133213321332233213222322233223222000100010000000130113011301130113321332133113321322232223311322200010001000100013011301130113011332133213321332132223222322232220001000000000001301130023011301133213322331133213222332233113222",
+    "uniform_entries_by_destination": "0001000100000001301130113002301133213321332233213222322233223222000100010000000130113011301130113321332133113321322232223311322200010001000100013011301130113011332133213321332132223222322232220001000000000001301130023011301133213322331133213222332233113222"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x0188800000000000",
+   "rate": "1/16",
+   "index": 6,
+   "md5": "3a74eb129b39b1bbf5d9ca700be0cdef",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 4,
+   "ebd_differs": 4,
+   "ties": 8,
+   "selected": {
+    "nearest": "0001000100010001301130113011301133213321332133213222322232223222000100010001000130113011301130113321332133213321322232223222322200010001000100013011301130110011332133213321002132223222322222220001000131110001001100113111301100210021332133212222222232223222",
+    "uniform_exits": "0001000100010001301130113011301133213321332133213222322232223222000100010001000130113011301130113321332133213321322232223222322200010001000100013011301130110011332133213321012132223222322222220001000131110001001100113111301101210121332233212222222232223222",
+    "uniform_entries_by_destination": "0001000100010001301130113011301133213321332133213222322232223222000100010001000130113011301130113321332133213321322232223222322200010001000100013011301130110011332133213321012132223222322222220001000131110001001100113111301101210121332233212222222232223222"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x1000008008800000",
+   "rate": "1/16",
+   "index": 7,
+   "md5": "27766026a9d0ccb70702ca5936e641e6",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 4,
+   "ebd_differs": 4,
+   "ties": 8,
+   "selected": {
+    "nearest": "0001000100010001301130113011301133213321332133213222322232223222000100010001000130110011001130113321002100213321322222222222322200010001000100013011001130113011332100213321332132222222322232220001000100013111301130113011311133213321332133213222322232223222",
+    "uniform_exits": "0001000100010001301130113011301133213321332133213222322232223222000100010001000130110011001130113321012101213321322222222222322200010001000100013011001130113011332101213321332132222222322232220001000100013111301130113011311133213321332133223222322232223222",
+    "uniform_entries_by_destination": "0001000100010001301130113011301133213321332133213222322232223222000100010001000130110011001130113321012101213321322222222222322200010001000100013011001130113011332101213321332132222222322232220001000100013111301130113011311133213321332133223222322232223222"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x0808002000000004",
+   "rate": "1/16",
+   "index": 8,
+   "md5": "c106af169b480d8e7adf55fe2f282294",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 5,
+   "ebd_differs": 5,
+   "ties": 8,
+   "selected": {
+    "nearest": "0001000100010001301130113011301133113321332133213311322232223222000100010001000130113011301130113321332133213321322232223222322200010000000100013011300030113011332133223321332132223222322232220001000100010001001130110011301100213321002133212222322222223222",
+    "uniform_exits": "0000000100010001301130113011301133113321332133213311322232223222000100010001000130113011301130113321332133213321322232223222322200010000000100013011300230113011332133223321332132223322322232220001000100010001001130110011301101213321012133212222322222223222",
+    "uniform_entries_by_destination": "0000000100010001301130113011301133113321332133213311322232223222000100010001000130113011301130113321332133213321322232223222322200010000000100013011300230113011332133223321332132223322322232220001000100010001001130110011301101213321012133212222322222223222"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x0000060000100800",
+   "rate": "1/16",
+   "index": 9,
+   "md5": "30d14d8eaeed323aa439859d33427c4a",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 3,
+   "ebd_differs": 3,
+   "ties": 4,
+   "selected": {
+    "nearest": "0001000100010001301130110011301133213321002133213222322222223222000131110001000130113111301130113321332133213321322232223222322200010001000000013011301130003011332133213333332132223222333332220001000100010001301130113011301133213321332133213222322232223222",
+    "uniform_exits": "0001000100010001301130110011301133213321012133213222322222223222000131110001000130113111301130113321332233213321322232223222322200010001000000013011301100003011332133213333332132223222333332220001000100010001301130113011301133213321332133213222322232223222",
+    "uniform_entries_by_destination": "0001000100010001301130110011301133213321012133213222322222223222000131110001000130113111301130113321332233213321322232223222322200010001000000013011301100003011332133213333332132223222333332220001000100010001301130113011301133213321332133213222322232223222"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x4100001010000000",
+   "rate": "1/16",
+   "index": 10,
+   "md5": "cbe6d6f49daae1af8926239c2e16678b",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 4,
+   "ebd_differs": 4,
+   "ties": 8,
+   "selected": {
+    "nearest": "0001000100010001301130113011301133213321332133213222322232223222000100010001311130113011301131113321332133213321322232223222322200013111000100013011311130113011332133213321332132223222322232220001000131110001301130113111301133213321332133113222322232223311",
+    "uniform_exits": "0001000100010001301130113011301133213321332133213222322232223222000100010001311130113011301131113321332133213322322232223222322200013111000100013011311130113011332133223321332132223222322232220001000131110000301130113111301133213321332233113222322232223311",
+    "uniform_entries_by_destination": "0001000100010001301130113011301133213321332133213222322232223222000100010001311130113011301131113321332133213322322232223222322200013111000100013011311130113011332133223321332132223222322232220001000131110000301130113111301133213321332233113222322232223311"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x4040004000008000",
+   "rate": "1/16",
+   "index": 11,
+   "md5": "927877c560b8bd1ec8bc1329dd7e879a",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 4,
+   "ebd_differs": 4,
+   "ties": 8,
+   "selected": {
+    "nearest": "0001000100010001301130113011001133213321332100213222322232222222000100010001000130113011301130113321332133213321322232223222322200010001000100013011301130113011332133113321332132223311322232220001000100010001301130113011301133213311332133113222331132223311",
+    "uniform_exits": "0001000100010001301130113011001133213321332101213222322232222222000100010001000130113011301130113321332133213321322232223222322200010000000100013011301130113011332133113321332132223311322232220001000000010000301130113011301133213311332133113222331132223311",
+    "uniform_entries_by_destination": "0001000100010001301130113011001133213321332101213222322232222222000100010001000130113011301130113321332133213321322232223222322200010000000100013011301130113011332133113321332132223311322232220001000000010000301130113011301133213311332133113222331132223311"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x2104000000000800",
+   "rate": "1/16",
+   "index": 12,
+   "md5": "a3fc78d69e8eac8bbc4fb4c2bfae4bba",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 5,
+   "ebd_differs": 5,
+   "ties": 8,
+   "selected": {
+    "nearest": "0001000100010001301130110011301133213321002133213222322222223222000100010001000130113011301130113321332133213321322232223222322200010001000100013011301130113011332133213321332132223222322232220001000131110000301130113111300033113321332133223311322232223222",
+    "uniform_exits": "0001000100010001301130110011301133213321012133213222322222223222000100010001000130113011301130113321332133213321322232223222322200010001000100013011301130113011332133213321332132223222322232220000000131110000301130113111300233113321332233223311322232223322",
+    "uniform_entries_by_destination": "0001000100010001301130110011301133213321012133213222322222223222000100010001000130113011301130113321332133213321322232223222322200010001000100013011301130113011332133213321332132223222322232220000000131110000301130113111300233113321332233223311322232223322"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x0002000800000600",
+   "rate": "1/16",
+   "index": 13,
+   "md5": "20a91f18c32f454074da9566f200dd1e",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 4,
+   "ebd_differs": 4,
+   "ties": 4,
+   "selected": {
+    "nearest": "0001000100000001301130113000301133213321333333213222322233333222000100010001000130113011301130113321332133213321322232223222322200010001000100010011301130113011002133213321332122223222322232220000000100010001300030113011301133223321332133213222322232223222",
+    "uniform_exits": "0001000100000001301130110000301133213321333333213222322233333222000100010001000130113011301130113321332133213321322232223222322200010001000100010011301130113011012133213321332122223222322232220000000100010001300230113011301133223321332133213322322232223222",
+    "uniform_entries_by_destination": "0001000100000001301130110000301133213321333333213222322233333222000100010001000130113011301130113321332133213321322232223222322200010001000100010011301130113011012133213321332122223222322232220000000100010001300230113011301133223321332133213322322232223222"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x0000230000000001",
+   "rate": "1/16",
+   "index": 14,
+   "md5": "c1d4e7e9f5efe2464a611f7d38112cda",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 4,
+   "ebd_differs": 4,
+   "ties": 4,
+   "selected": {
+    "nearest": "3111000100010001311130113011301133213321332133213222322232223222000100010001000130113011301130113321332133213321322232223222322200010001332200003011301133223000332133213322332232223222322232220001000100010001301130113011301133213321332133213222322232223222",
+    "uniform_exits": "3111000100010001311130113011301133223321332133213222322232223222000100010001000130113011301130113321332133213321322232223222322200010001332200003011301133223002332133213322332232223222332233220001000100010001301130113011301133213321332133213222322232223222",
+    "uniform_entries_by_destination": "3111000100010001311130113011301133223321332133213222322232223222000100010001000130113011301130113321332133213321322232223222322200010001332200003011301133223002332133213322332232223222332233220001000100010001301130113011301133213321332133213222322232223222"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x4000080008000100",
+   "rate": "1/16",
+   "index": 15,
+   "md5": "100e221ef4252f21b9b492f3507ce3a7",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 4,
+   "ebd_differs": 4,
+   "ties": 8,
+   "selected": {
+    "nearest": "0001000131110001301130113111301133213321332133213222322232223222000100010001000130113011001130113321332100213321322232222222322200010001000100013011301100113011332133210021332132223222222232220001000100010001301130113011301133213321332133113222322232223311",
+    "uniform_exits": "0001000131110001301130113111301133213321332233213222322232223222000100010001000130113011001130113321332101213321322232222222322200010001000100013011301100113011332133210121332132223222222232220001000100010000301130113011301133213321332133113222322232223311",
+    "uniform_entries_by_destination": "0001000131110001301130113111301133213321332233213222322232223222000100010001000130113011001130113321332101213321322232222222322200010001000100013011301100113011332133210121332132223222222232220001000100010000301130113011301133213321332133113222322232223311"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x0000000B80000000",
+   "rate": "1/16",
+   "index": 16,
+   "md5": "d3d9d1dff3293a0d947d05e4689f453b",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 1,
+   "ebd_differs": 1,
+   "ties": 2,
+   "selected": {
+    "nearest": "0001000100010001301130113011301133213321332133213222322232223222000100010001000130113011301100113321332133210021322232223222222222220001000100012222301130113011222233213321332122223222322232220001000100010001301130113011301133213321332133213222322232223222",
+    "uniform_exits": "0001000100010001301130113011301133213321332133213222322232223222000100010001000130113011301100113321332133210121322232223222222222220001000100012222301130113011222233213321332122223222322232220001000100010001301130113011301133213321332133213222322232223222",
+    "uniform_entries_by_destination": "0001000100010001301130113011301133213321332133213222322232223222000100010001000130113011301100113321332133210121322232223222222222220001000100012222301130113011222233213321332122223222322232220001000100010001301130113011301133213321332133213222322232223222"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x0170041002000020",
+   "rate": "2/16",
+   "index": 1,
+   "md5": "36df2d82f567d889d7992f619b1f9964",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 7,
+   "ebd_differs": 7,
+   "ties": 10,
+   "selected": {
+    "nearest": "0001000000010001301130003011301133213322332133213222322232223222000100010000000130113011300030113321332133223321322232223222322200013111000100013011311130113011332133213311332132223222331132220001333331110001301133333111301133213333332133213222333332223222",
+    "uniform_exits": "0001000000010001301130023011301133213322332133213222332232223222000100010000000130113011300230113321332133223321322232223322322200013111000000013011311130113011332133223311332132223222331132220001333331110001301133333111301133213333332233213222333332223222",
+    "uniform_entries_by_destination": "0001000000010001301130023011301133213322332133213222332232223222000100010000000130113011300230113321332133223321322232223322322200013111000000013011311130113011332133223311332132223222331132220001333331110001301133333111301133213333332233213222333332223222"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x802900002A000200",
+   "rate": "2/16",
+   "index": 2,
+   "md5": "8d823b64b20c8586b92eece6e16361b8",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 10,
+   "ebd_differs": 10,
+   "ties": 12,
+   "selected": {
+    "nearest": "0001000100000001301130113000301133213321332233213222322232223222000100010000000030113011000030003321332100223322322232222222322200010001000100013011301130113011332133213321332132223222322232221111000000010001111130003011001122213322332100212222322232222222",
+    "uniform_exits": "0001000100000001301130113002301133213321332233213222322233223222000100010000000030113011000030023321332122223322322232222222332200010001000100013011301130113011332133213321332132223222322232221111000000010001111130023011001122223322332101212222332232222222",
+    "uniform_entries_by_destination": "0001000100000001301130113002301133213321332233213222322233223222000100010000000030113011000030023321332122223322322232222222332200010001000100013011301130113011332133213321332132223222322232221111000000010001111130023011001122223322332101212222332232222222"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x4400004082102040",
+   "rate": "2/16",
+   "index": 3,
+   "md5": "4d80d94fe671988a6032ebf65430a654",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 10,
+   "ebd_differs": 10,
+   "ties": 16,
+   "selected": {
+    "nearest": "0001000100010000301130113011300033213311332133223222331132223222000131110000000130113111300000113321332133220021322232223222222200010001000100013011301130113011332133113321332132223311322232220001000100010001301130113011301133213321331133113222322233113311",
+    "uniform_exits": "0001000000010000301130113011300233213311332133223222331132223322000131110000000130113111300200113321332233220121322232223322222200010000000100013011301130113011332133113321332132223311322232220001000100000000301130113011301133213321331133113222322233113311",
+    "uniform_entries_by_destination": "0001000000010000301130113011300233213311332133223222331132223322000131110000000130113111300200113321332233220121322232223322222200010000000100013011301130113011332133113321332132223311322232220001000100000000301130113011301133213321331133113222322233113311"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x0220002000406005",
+   "rate": "2/16",
+   "index": 4,
+   "md5": "5090742fc15d9d950d6a580bd79a2d13",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 10,
+   "ebd_differs": 10,
+   "ties": 12,
+   "selected": {
+    "nearest": "3111000100010000311130113011300033113321332133333311322232223333000100010001000130113011301130113321331133213321322233113222322200010000000100013011300030113011332133223321332132223222322232220001000000000001301130003000301133213322332233213222322232223222",
+    "uniform_exits": "3111000100010000311130113011000033313321332133333331322232223333000100000001000130113011301130113321331133213321322233113222322200010000000100013011300230113011332133223321332132223322322232220001000000000001301130023002301133213322332233213222332233223222",
+    "uniform_entries_by_destination": "3111000100010000311130113011000033313321332133333331322232223333000100000001000130113011301130113321331133213321322233113222322200010000000100013011300230113011332133223321332132223322322232220001000000000001301130023002301133213322332233213222332233223222"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x08010D0080010040",
+   "rate": "2/16",
+   "index": 5,
+   "md5": "6700eb4ac7be955dec72386c04400588",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 5,
+   "ebd_differs": 5,
+   "ties": 10,
+   "selected": {
+    "nearest": "0001000100010001301130113011301133213311332133213222331132223222311100010001000131113011301100113321332133210021322232223222222200010001111100013011301111113011332133211111332132223222111132223111000100010001311130110011301133213321002133213222322222223222",
+    "uniform_exits": "0001000000010001301130113011301133213311332133213222331132223222311100010001000131113011301100113322332133210121322232223222222200010001111100013011301111113011332133211111332132223222111132223111000100010001311130110011301133223321012133213222322222223222",
+    "uniform_entries_by_destination": "0001000000010001301130113011301133213311332133213222331132223222311100010001000131113011301100113322332133210121322232223222222200010001111100013011301111113011332133211111332132223222111132223111000100010001311130110011301133223321012133213222322222223222"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x4628010000001001",
+   "rate": "2/16",
+   "index": 6,
+   "md5": "643c3cde17d6f88bea73dd47d48137c1",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 8,
+   "ebd_differs": 8,
+   "ties": 12,
+   "selected": {
+    "nearest": "3111000100013111311130113011311133213321332133213222322232223222000100010001000130113011301130113321332133213321322232223222322200010001311100013011301131113011332133213321332132223222322232220001000000000001001130003000301100213322333333112222322233333311",
+    "uniform_exits": "3111000100013111311130113011311133223321332133223222322232223222000100010001000130113011301130113321332133213321322232223222322200010001311100013011301131113011332133213322332132223222322232220001000000000000001130020000301101213322333333112222332233333311",
+    "uniform_entries_by_destination": "3111000100013111311130113011311133223321332133223222322232223222000100010001000130113011301130113321332133213321322232223222322200010001311100013011301131113011332133213322332132223222322232220001000000000000001130020000301101213322333333112222332233333311"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x22001000100088C0",
+   "rate": "2/16",
+   "index": 7,
+   "md5": "da39a2139ef065739df079aa25006894",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 9,
+   "ebd_differs": 9,
+   "ties": 12,
+   "selected": {
+    "nearest": "0001000100010001301100110011001133210011002100213222001122222222000100010001311130113011301131113321332133213321322232223222322200010001000131113011301130113111332133213321332132223222322232220001000100000000301130113000300033213321332233223222322232223222",
+    "uniform_exits": "0001000100010001301100110011001133210011012101213222011122222222000100010001311130113011301131113321332133213322322232223222322200010001000131113011301130113111332133213321332232223222322232220001000100000000301130113002300233213321332233223222322233223322",
+    "uniform_entries_by_destination": "0001000100010001301100110011001133210011012101213222011122222222000100010001311130113011301131113321332133213322322232223222322200010001000131113011301130113111332133213321332232223222322232220001000100000000301130113002300233213321332233223222322233223322"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x0011110220800001",
+   "rate": "2/16",
+   "index": 8,
+   "md5": "cd6d31c328579c13e21470a5118c0ae6",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 10,
+   "ebd_differs": 10,
+   "ties": 16,
+   "selected": {
+    "nearest": "3111000100010001311130113011301133213321332133213222322232223222000100010001000030110011301130003321002133213322322222223222322200000001311131113000301131113111332233213321332132223222322232223111311100010001311131113011301133213321332133213222322232223222",
+    "uniform_exits": "3111000100010001311130113011301133223321332133213222322232223222000100010001000030110011301130023321012133213322322222223222332200000001311131113002301131113111332233213322332233223222322232223111311100010001311131113011301133223322332133213222322232223222",
+    "uniform_entries_by_destination": "3111000100010001311130113011301133223321332133213222322232223222000100010001000030110011301130023321012133213322322222223222332200000001311131113002301131113111332233213322332233223222322232223111311100010001311131113011301133223322332133213222322232223222"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x4284002840000002",
+   "rate": "2/16",
+   "index": 9,
+   "md5": "a193c14d3a5bc86e17434485007d5e7f",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 11,
+   "ebd_differs": 11,
+   "ties": 16,
+   "selected": {
+    "nearest": "0000000100010001300030113011301133223321332133213222322232223222000100010001000130113011301130113321332133213311322232223222331100010000000100010011300030113011002133223321332122223222322232220001000100000001301100113000301133110021332233113311222232223311",
+    "uniform_exits": "0000000100010001300230113011301133223321332133213322322232223222000100010001000030113011301130113321332133213311322232223222331100010000000100010011300230113011012133223321332122223322322232220000000100000000301100113002301133110121332233113311222233223311",
+    "uniform_entries_by_destination": "0000000100010001300230113011301133223321332133213322322232223222000100010001000030113011301130113321332133213311322232223222331100010000000100010011300230113011012133223321332122223322322232220000000100000000301100113002301133110121332233113311222233223311"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x4404000140040012",
+   "rate": "2/16",
+   "index": 10,
+   "md5": "a054dc7d3001ead92ebad5612d94ba53",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 9,
+   "ebd_differs": 9,
+   "ties": 16,
+   "selected": {
+    "nearest": "0000311100010001300031113011301133223321332133213222322232223222000100010001000130113011301130113311332133213311331132223222331131110001000100013111301130113011332133213321332132223222322232220001000100010001301130113011301133113321331133113311322233113311",
+    "uniform_exits": "0000311100010001300231113011301133223322332133213322322232223222000000010001000030113011301130113311332133213311331132223222331131110001000100013111301130113011332233213321332132223222322232220000000100000000301130113011301133113321331133113311322233113311",
+    "uniform_entries_by_destination": "0000311100010001300231113011301133223322332133213322322232223222000000010001000030113011301130113311332133213311331132223222331131110001000100013111301130113011332233213321332132223222322232220000000100000000301130113011301133113321331133113311322233113311"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x0208008010112010",
+   "rate": "2/16",
+   "index": 11,
+   "md5": "d069e0be69ccbc279aa6325332bd0434",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 10,
+   "ebd_differs": 10,
+   "ties": 16,
+   "selected": {
+    "nearest": "0001311100010000301131113011300033213321332133223222322232223222311131110001311131113111301131113321332133213321322232223222322200010001000100013011001130113011332100213321332132222222322232220001000100000001001130113000301100213321332233212222322232223222",
+    "uniform_exits": "0001311100010000301131113011300233213322332133223222322232223322311131110001311131113111301131113322332233213322322232223222322200010001000100013011001130113011332101213321332132222222322232220001000100000001001130113002301101213321332233212222322233223222",
+    "uniform_entries_by_destination": "0001311100010000301131113011300233213322332133223222322232223322311131110001311131113111301131113322332233213322322232223222322200010001000100013011001130113011332101213321332132222222322232220001000100000001001130113002301101213321332233212222322233223222"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x0004C08050008080",
+   "rate": "2/16",
+   "index": 12,
+   "md5": "2bfc71499d52a26d43a5b07f8e880c10",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 7,
+   "ebd_differs": 7,
+   "ties": 12,
+   "selected": {
+    "nearest": "0001000100010001301100113011001133210021332100213222222232222222000100010001311130113011301131113321332133213311322232223222331100010001000100013011001130110011332100213321001132222222322200110001000100010001301130113011301133113321332133213311322232223222",
+    "uniform_exits": "0001000100010001301100113011001133210121332101213222222232222222000100010001311130113011301131113321332133213331322232223222333100010001000100013011001130110011332101213321001132222222322201110000000100010001301130113011301133113321332133213311322232223222",
+    "uniform_entries_by_destination": "0001000100010001301100113011001133210121332101213222222232222222000100010001311130113011301131113321332133213331322232223222333100010001000100013011001130110011332101213321001132222222322201110000000100010001301130113011301133113321332133213311322232223222"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x0011C00240800010",
+   "rate": "2/16",
+   "index": 13,
+   "md5": "506428758b24276d1df0c984543e153f",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 8,
+   "ebd_differs": 8,
+   "ties": 12,
+   "selected": {
+    "nearest": "0001311100010001301131113011301133213321332133213222322232223222000100010001000130110011301130113321002133213311322222223222331100000001000100013000301130110011332233213321001132223222322200113111311100010001311131113011301133213321332133213222322232223222",
+    "uniform_exits": "0001311100010001301131113011301133213322332133213222322232223222000100010001000030110011301130113321012133213311322222223222331100000001000100013002301130110011332233213321001133223222322201113111311100010001311131113011301133223322332133213222322232223222",
+    "uniform_entries_by_destination": "0001311100010001301131113011301133213322332133213222322232223222000100010001000030110011301130113321012133213311322222223222331100000001000100013002301130110011332233213321001133223222322201113111311100010001311131113011301133223322332133213222322232223222"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x2283000008000600",
+   "rate": "2/16",
+   "index": 14,
+   "md5": "5c2d974848793956a17448b2a27efe38",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 8,
+   "ebd_differs": 8,
+   "ties": 8,
+   "selected": {
+    "nearest": "0001000100000001301130113000301133213321333333213222322233333222000100010001000130113011001130113321332100213321322232222222322200010001000100013011301130113011332133213321332132223222322232223322000100000000332200113000300033220021332233223222222232223222",
+    "uniform_exits": "0001000100000001301130110000301133213321333333213222322233333222000100010001000130113011001130113321332101213321322232222222322200010001000100013011301130113011332133213321332132223222322232223322000100000000332200113002300233220121332233223322222233223322",
+    "uniform_entries_by_destination": "0001000100000001301130110000301133213321333333213222322233333222000100010001000130113011001130113321332101213321322232222222322200010001000100013011301130113011332133213321332132223222322232223322000100000000332200113002300233220121332233223322222233223322"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x1008000800207001",
+   "rate": "2/16",
+   "index": 15,
+   "md5": "f504057cdf159f9117da0a622a8147ae",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 6,
+   "ebd_differs": 6,
+   "ties": 10,
+   "selected": {
+    "nearest": "3111000100013333311130113011333333213321332133333222322232223333000100000001000130113000301130113321332233213321322232223222322200010001000100010011301130113011002133213321332122223222322232220001000100013111001130113011311100213321332133212222322232223222",
+    "uniform_exits": "3111000100013333311130113011333333223321332133333222322232223333000100000001000130113002301130113321332233213321322233223222322200010001000100010011301130113011012133213321332122223222322232220001000100013111001130113011311101213321332133222222322232223222",
+    "uniform_entries_by_destination": "3111000100013333311130113011333333223321332133333222322232223333000100000001000130113002301130113321332233213321322233223222322200010001000100010011301130113011012133213321332122223222322232220001000100013111001130113011311101213321332133222222322232223222"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x0400002300082208",
+   "rate": "2/16",
+   "index": 16,
+   "md5": "40c9592b5238d7b34ecaab7d37a26d87",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 10,
+   "ebd_differs": 10,
+   "ties": 12,
+   "selected": {
+    "nearest": "0001000100000000001130113000300000213321332233222222322232223222000100010001000100113011301130110021332133213321222232223222322233220000000100013322300030113011332233223321332132223222322232220001000100010001301130113011301133213321331133213222322233113222",
+    "uniform_exits": "0001000100000000001130113002300201213321332233222222322233223322000100010001000100113011301130110121332133213321222232223222322233220000000100013322300230113011332233223321332133223322322232220001000100000001301130113011301133213321331133213222322233113222",
+    "uniform_entries_by_destination": "0001000100000000001130113002300201213321332233222222322233223322000100010001000100113011301130110121332133213321222232223222322233220000000100013322300230113011332233223321332133223322322232220001000100000001301130113011301133213321331133213222322233113222"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x26E020A00402D804",
+   "rate": "4/16",
+   "index": 1,
+   "md5": "9c0248949c952ca8a33cdb860fbc0b24",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 12,
+   "ebd_differs": 12,
+   "ties": 16,
+   "selected": {
+    "nearest": "0001000100011111301130110011111133113321002111113311322222221111000000010001000130003011301130113322332133113321322232223311322200010000000100003011000030113000332100223321332232222222322232220001000000000000301100003000300033210000333333223222000033333222",
+    "uniform_exits": "0000000100011111301130110011111133113321012111113311322222221111000000010000000130023011301130113322332133113321332232223311322200010000000100003011000030113002332122223321332232222222322233220001000000000000301100000000300233210000333333223222000033333322",
+    "uniform_entries_by_destination": "0000000100011111301130110011111133113321012111113311322222221111000000010000000130023011301130113322332133113321332232223311322200010000000100003011000030113002332122223321332232222222322233220001000000000000301100000000300233210000333333223222000033333322"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x0C90902035808310",
+   "rate": "4/16",
+   "index": 2,
+   "md5": "51ad6d1ffd670db56ff96bba71e2c192",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 12,
+   "ebd_differs": 12,
+   "ties": 12,
+   "selected": {
+    "nearest": "0001311133220001301131113322001133213321332200213222322232222222000100013111332230110011311133223321002133113322322222223311322200010000000111113011300030111111332133223321222132223222322222220001111100010001301111110011301133212221001133213222222200113222",
+    "uniform_exits": "0001311133220001301131113322001133213322332201213222322233222222000100013111332230110011311133223321012133313322322222223331332200010000000111113011300230111111332133223321222232223322322222220001111100010001301111110011301133212222001133213222222201113222",
+    "uniform_entries_by_destination": "0001311133220001301131113322001133213322332201213222322233222222000100013111332230110011311133223321012133313322322222223331332200010000000111113011300230111111332133223321222232223322322222220001111100010001301111110011301133212222001133213222222201113222"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x50888142420C0215",
+   "rate": "4/16",
+   "index": 3,
+   "md5": "0a2e3b80c0a27512dc5c4badb225f2fc",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 18,
+   "ebd_differs": 18,
+   "ties": 28,
+   "selected": {
+    "nearest": "3111311100000001311131113000301133113321332233213311322232223222000100010000000100113011300030110011332133223311001132223222331100000001311100013000301131110011332233113321002132223311322222220001000100013111001100113011311100210021332133112222222232223311",
+    "uniform_exits": "3111311100000001311131113002301133313322332233213331322233223222000100010000000000113011300230110011332133223311011132223322331100000000311100013002301131110011332233113322012133223311322222220001000100013111001100113011311101210121332133312222222232223331",
+    "uniform_entries_by_destination": "3111311100000001311131113002301133313322332233213331322233223222000100010000000000113011300230110011332133223311011132223322331100000000311100013002301131110011332233113322012133223311322222220001000100013111001100113011311101210121332133312222222232223331"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x854310E410010260",
+   "rate": "4/16",
+   "index": 4,
+   "md5": "8a4292031838c0e782d32418bcd71eac",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 12,
+   "ebd_differs": 12,
+   "ties": 18,
+   "selected": {
+    "nearest": "0001000000000001301130003000301133213333332233213222333332223222311100010001311131113011301131113321332133213321322232223222322200010000000131113011000030113111331100003321332133110000322232223322000131110001332230113111001133223311331100213222331133112222",
+    "uniform_exits": "0001000000000001301100003002301133213333332233213222333333223222311100010001311131113011301131113322332133213322322232223222322200000000000131113011000030113111331100003321332233110000322232223322000031110001332230113111001133223311333101213322331133312222",
+    "uniform_entries_by_destination": "0001000000000001301100003002301133213333332233213222333333223222311100010001311131113011301131113322332133213322322232223222322200000000000131113011000030113111331100003321332233110000322232223322000031110001332230113111001133223311333101213322331133312222"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x420830A482104941",
+   "rate": "4/16",
+   "index": 5,
+   "md5": "6b4757add70033fc7b18558c5f7bd33f",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 16,
+   "ebd_differs": 16,
+   "ties": 24,
+   "selected": {
+    "nearest": "3111000111110001311130111111301133213311222133113222331122223311000131110000000130113111300000113321332133220021322232223222222200010000000133223011000030113322331100223321332233112222322232220001000100000001001130113000301100213321332233112222322232223311",
+    "uniform_exits": "3111000011110000311130111111301133223311222233113222331122223311000131110000000130113111300200113321332233220121322232223322222200000000000133223011000030113322331122223321332233112222322233220001000100000000001130113002301101213321332233112222322233223311",
+    "uniform_entries_by_destination": "3111000011110000311130111111301133223311222233113222331122223311000131110000000130113111300200113321332233220121322232223322222200000000000133223011000030113322331122223321332233112222322233220001000100000000001130113002301101213321332233112222322233223311"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x1018211222234510",
+   "rate": "4/16",
+   "index": 6,
+   "md5": "e960cf13d32e1ac2a1b94eaf7a03b8c8",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 20,
+   "ebd_differs": 20,
+   "ties": 28,
+   "selected": {
+    "nearest": "0001311131110001301131113111301133213321331133113222322233113311332200000000000033223000300030003322332233223322322232223222322200003111311100003000311131113000332233213321332232223222322232220001311100013111001131113011311100213321332133212222322232223222",
+    "uniform_exits": "0001311131110000301131113111301133213322333133113222322233313311332200000000000033223002300230023322332233223322332233223322332200003111311100003002311131113002332233223322332233223222322233220001311100013111001131113011311101213322332133222222322232223222",
+    "uniform_entries_by_destination": "0001311131110000301131113111301133213322333133113222322233313311332200000000000033223002300230023322332233223322332233223322332200003111311100003002311131113002332233223322332233223222322233220001311100013111001131113011311101213322332133222222322232223222"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x01E8E4860080D000",
+   "rate": "4/16",
+   "index": 7,
+   "md5": "df77e77e06992e57a9c4e9e2481ec152",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 6,
+   "ebd_differs": 6,
+   "ties": 10,
+   "selected": {
+    "nearest": "0001000100011111301130113011111133213321332111113222322232221111000100010001000130110011301130113321002133213321322222223222322200000001000100003000001130110000333300213311000033332222331100000001000031110001001100003111301100210000332133212222000032223222",
+    "uniform_exits": "0001000100011111301130113011111133213321332111113222322232221111000100010001000130110011301130113321012133213321322222223222322200000001000000000000001130110000333301213311000033332222331100000001000031110001001100003111301101210000332233212222000032223222",
+    "uniform_entries_by_destination": "0001000100011111301130113011111133213321332111113222322232221111000100010001000130110011301130113321012133213321322222223222322200000001000000000000001130110000333301213311000033332222331100000001000031110001001100003111301101210000332233212222000032223222"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x0330100471A81014",
+   "rate": "4/16",
+   "index": 8,
+   "md5": "24b27068dc98849396954c094b13703a",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 11,
+   "ebd_differs": 11,
+   "ties": 18,
+   "selected": {
+    "nearest": "0001311100013111301131113011311133113321332133213311322232223222000100003111333300110000311133330021002233213333222222223222333300010001000131113011301130113111331133213321332133113222322232220001332233220001301133223322301133213322332233213222322232223222",
+    "uniform_exits": "0000311100013111301131113011311133113322332133223311322232223222000100003111333300110000311133330121222233223333222222223222333300000001000131113011301130113111331133213321332233113222322232220001332233220001301133223322301133213322332233213222332233223222",
+    "uniform_entries_by_destination": "0000311100013111301131113011311133113322332133223311322232223222000100003111333300110000311133330121222233223333222222223222333300000001000131113011301130113111331133213321332233113222322232220001332233220001301133223322301133213322332233213222332233223222"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x181028A305942001",
+   "rate": "4/16",
+   "index": 9,
+   "md5": "af91c97e114513b9266e2813ac6dc370",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 16,
+   "ebd_differs": 16,
+   "ties": 24,
+   "selected": {
+    "nearest": "3111000100010000311130113011300033213321332133223222322232223222000111113111000130111111311130113311222133113321331122223311322233220000000100003322000000113000332200220021332232222222222232220001311100013111301131110011311133213321002133213222322222223222",
+    "uniform_exits": "3111000100010000311130113011300233223321332133223222322232223322000011113111000130111111311130113311222233313321331122223331322233220000000100003322000000113002332222220121332233222222222233220001311100013111301131110011311133213322012133223222322222223222",
+    "uniform_entries_by_destination": "3111000100010000311130113011300233223321332133223222322232223322000011113111000130111111311130113311222233313321331122223331322233220000000100003322000000113002332222220121332233222222222233220001311100013111301131110011311133213322012133223222322222223222"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x480410412286B110",
+   "rate": "4/16",
+   "index": 10,
+   "md5": "d343fb27796317b5f49e0cd92d0bff93",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 14,
+   "ebd_differs": 14,
+   "ties": 22,
+   "selected": {
+    "nearest": "0001311131112222301131113111222233213321332122223222322232222222000000010000000030000011300030003333002133223322333322223222322231110001000131113111301130113111332133113321332132223311322232220001000100010001301130110011301133113321002133113311322222223311",
+    "uniform_exits": "0001311131112222301131113111222233213322332222223222322232222222000000010000000000000011300230023333012133223322333322223322332231110000000131113111301130113111332233113321332232223311322232220000000100010000301130110011301133113321012133113311322222223311",
+    "uniform_entries_by_destination": "0001311131112222301131113111222233213322332222223222322232222222000000010000000000000011300230023333012133223322333322223322332231110000000131113111301130113111332233113321332232223311322232220000000100010000301130110011301133113321012133113311322222223311"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0xA880208604252046",
+   "rate": "4/16",
+   "index": 11,
+   "md5": "e424f31efb2dced087ffbadddf04f1fa",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 17,
+   "ebd_differs": 17,
+   "ties": 24,
+   "selected": {
+    "nearest": "0000000100010000300030113011300033333311332133223333331132223222311100000001000131113000301130113311332233113321331132223311322200000001000100003000001130113000333300213321332233332222322232220001000100010000301100110011000033210021002100223222222222222222",
+    "uniform_exits": "0000000000010000000030113011300233333311332133223333331132223322311100000000000131113002301130113331332233113321333133223311322200000001000100000000001130113002333301213321332233332222322233220001000100010000301100110011000033210121012122223222222222222222",
+    "uniform_entries_by_destination": "0000000000010000000030113011300233333311332133223333331132223322311100000000000131113002301130113331332233113321333133223311322200000001000100000000001130113002333301213321332233332222322233220001000100010000301100110011000033210121012122223222222222222222"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x084180C9E0485020",
+   "rate": "4/16",
+   "index": 12,
+   "md5": "be5bcd7b80fe75c18b3d8005a2dadf0a",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 12,
+   "ebd_differs": 12,
+   "ties": 18,
+   "selected": {
+    "nearest": "0001000000013111301130003011311133213322332133113222322232223311000100010001000000113011301100000021331133210000222233113222000011110001000100011111001130110011222100113321002122220011322222223111000100010001311130110011301133213311002133213222331122223222",
+    "uniform_exits": "0001000000013111301130023011311133213322332133313222332232223331000100000001000000113011301100000121331133210000222233113222000011110001000100011111001130110011222200113321012122220111322222223111000000010001311130110011301133223311012133213222331122223222",
+    "uniform_entries_by_destination": "0001000000013111301130023011311133213322332133313222332232223331000100000001000000113011301100000121331133210000222233113222000011110001000100011111001130110011222200113321012122220111322222223111000000010001311130110011301133223311012133213222331122223222"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x50202130C2000D85",
+   "rate": "4/16",
+   "index": 13,
+   "md5": "0b747b6fe5bca2c7baa08ca2d299d021",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 14,
+   "ebd_differs": 14,
+   "ties": 18,
+   "selected": {
+    "nearest": "3111000111110001311100111111301133110021111133213311222211113222000100010000000130113011300000113321332133220011322232223222001100013322311100003011332231113000332133223321332232223222322232220001000000013111301130003011311133213322332133113222322232223311",
+    "uniform_exits": "3111000111110001311100111111301133310121111133213331222211113222000100010000000130113011300200113321332133220011322232223322011100013322311100003011332231113002332133223322332232223322322233220001000000013111301130023011311133213322332133313222332232223331",
+    "uniform_entries_by_destination": "3111000111110001311100111111301133310121111133213331222211113222000100010000000130113011300200113321332133220011322232223322011100013322311100003011332231113002332133223322332232223322322233220001000000013111301130023011311133213322332133313222332232223331"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x20040162C6001B05",
+   "rate": "4/16",
+   "index": 14,
+   "md5": "4249cc1aa0109b24e850f7b15d3de594",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 12,
+   "ebd_differs": 12,
+   "ties": 14,
+   "selected": {
+    "nearest": "3111000122223111311130112222311133113321222233213311322222223222000100010000000130113011300000113321332133330011322232223333001100000000311100013000300031113011332233333321332132223333322232220001000100010000301130113011300033113321332133223311322232223222",
+    "uniform_exits": "3111000122223111311130112222311133313321222233223331322222223222000100010000000130113011000000113321332133330011322232223333011100000000311100013002000031113011332233333322332133223333322232220000000100010000301130113011300233113321332133223311322232223322",
+    "uniform_entries_by_destination": "3111000122223111311130112222311133313321222233223331322222223222000100010000000130113011000000113321332133330011322232223333011100000000311100013002000031113011332233333322332133223333322232220000000100010000301130113011300233113321332133223311322232223322"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x01488780A1072200",
+   "rate": "4/16",
+   "index": 15,
+   "md5": "1b8be964e761e12395db8c451412f90a",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 12,
+   "ebd_differs": 12,
+   "ties": 20,
+   "selected": {
+    "nearest": "0001000100000000301130113000300033213321332233223222322232223222333300013111000033333011311100003333332133210022333332223222222200010001333300013011001133330011332100213333002132222222333322220001000131110001001130113111301100213311332133212222331132223222",
+    "uniform_exits": "0001000100000000301130113002300233213321332233223222322233223322333300013111000033333011311100003333332133222222333332223222222200010001333300013011001133330011332101213333012132222222333322220001000031110001001130113111301101213311332233212222331132223222",
+    "uniform_entries_by_destination": "0001000100000000301130113002300233213321332233223222322233223322333300013111000033333011311100003333332133222222333332223222222200010001333300013011001133330011332101213333012132222222333322220001000031110001001130113111301101213311332233212222331132223222"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x62844801442E0300",
+   "rate": "4/16",
+   "index": 16,
+   "md5": "e08ee3721cc808004801e14e0b71f603",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 13,
+   "ebd_differs": 13,
+   "ties": 18,
+   "selected": {
+    "nearest": "0001000133220001301130113322301133213321332233213222322232223222000000000001000100003000301130110000332233113311000032223311331131110001000100013111301100113011332133210021331132223222222233110001000100000000301100113000300033110021332233333311222232223333",
+    "uniform_exits": "0001000133220001301130113322301133213321332233213222322233223222000000000000000000003002301130110000332233113311000033223311331131110001000100003111301100113011332233210121331132223222222233110000000100000000301100113002000033110121332233333311222233223333",
+    "uniform_entries_by_destination": "0001000133220001301130113322301133213321332233213222322233223222000000000000000000003002301130110000332233113311000033223311331131110001000100003111301100113011332233210121331132223222222233110000000100000000301100113002000033110121332233333311222233223333"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x4ECA9A866EBCD116",
+   "rate": "8/16",
+   "index": 1,
+   "md5": "d20141b635607a962c2ca48e0fb5e3b3",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 14,
+   "ebd_differs": 14,
+   "ties": 16,
+   "selected": {
+    "nearest": "0000311131111111300031113111111133333321332111113333322232221111000122220000000000112222000030000011222200003333001122220000333300000001000011113000001100001111333300210022222133332222222222220000000100000001000000110000301100220011000033112222001100003311",
+    "uniform_exits": "0000311131111111000031113111111133333322332211113333322232221111000122220000000000112222000000000011222200003333011122220000333300000001000011110000001100001111333301212222222233332222222222220000000100000000000000110000301122220011000033112222011100003311",
+    "uniform_entries_by_destination": "0000311131111111000031113111111133333322332211113333322232221111000122220000000000112222000000000011222200003333011122220000333300000001000011110000001100001111333301212222222233332222222222220000000100000000000000110000301122220011000033112222011100003311"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0xD40E6A5CC5B8CAAE",
+   "rate": "8/16",
+   "index": 2,
+   "md5": "53a4ed61731061aaf6988149fab95875",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 16,
+   "ebd_differs": 16,
+   "ties": 24,
+   "selected": {
+    "nearest": "0000000000000001000000000000001100000022002200110000222222220011000122223111000100112222311100110021222233110011222222223311001100013111000000000011311100003000001133110022333300113311222233330000000100011111000030113011111100003321331111110000322233111111",
+    "uniform_exits": "0000000000000001000000000000001100002222222200110000222222220111000122223111000100112222311100110121222233310011222222223331011100013111000000000011311100000000001133312222333301113331222233330000000100001111000030113011111100003321331111110000322233111111",
+    "uniform_entries_by_destination": "0000000000000001000000000000001100002222222200110000222222220111000122223111000100112222311100110121222233310011222222223331011100013111000000000011311100000000001133312222333301113331222233330000000100001111000030113011111100003321331111110000322233111111"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x770EA9AD0636C4CE",
+   "rate": "8/16",
+   "index": 3,
+   "md5": "68b7164700910b5d99db4874253b78a2",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 11,
+   "ebd_differs": 11,
+   "ties": 10,
+   "selected": {
+    "nearest": "0000000100010001000000113011001100000011331100110000001133110011000033220000000130003322300030113333332233333321333332223333322211110000111100001111000011110000111100222221002211112222222222220000000133333333000030113333333300003321333333330000322233333333",
+    "uniform_exits": "0000000100000001000000113011001100000011331100110000011133110111000033220000000100003322000030113333332233333321333333223333322211110000111100001111000011110000111122222222222211112222222222220000000133333333000030113333333300003321333333330000322233333333",
+    "uniform_entries_by_destination": "0000000100000001000000113011001100000011331100110000011133110111000033220000000100003322000030113333332233333321333333223333322211110000111100001111000011110000111122222222222211112222222222220000000133333333000030113333333300003321333333330000322233333333"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0xA49AAAC08B8B779D",
+   "rate": "8/16",
+   "index": 4,
+   "md5": "a12f5d25e365831bcac4d475208eb466",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 14,
+   "ebd_differs": 14,
+   "ties": 22,
+   "selected": {
+    "nearest": "1111111133333333111111113333333311112221333333331111222233333333222200012222000122220011222200112222002122220021222222222222222200010001000000003011001100000000332100110022002232220011222222220000111100010000000011113011000000222221331100222222222233112222",
+    "uniform_exits": "1111111133333333111111113333333311112222333333331111222233333333222200012222000122220011222200112222012122220121222222222222222200010001000000003011001100000000332100112222222232220111222222220000111100000000000011113011000022222222331122222222222233112222",
+    "uniform_entries_by_destination": "1111111133333333111111113333333311112222333333331111222233333333222200012222000122220011222200112222012122220121222222222222222200010001000000003011001100000000332100112222222232220111222222220000111100000000000011113011000022222222331122222222222233112222"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x8BA688E6CC49B59D",
+   "rate": "8/16",
+   "index": 5,
+   "md5": "3744affdf30c29419ab9f7b985e31fd8",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 14,
+   "ebd_differs": 14,
+   "ties": 16,
+   "selected": {
+    "nearest": "1111111131112222111111113111222211112221331122221111222233112222111100010001000111113011001100112221331100110011222233110011001100000000000100013000000000110011333300000021002133330000222222220000000022220001300000002222001133330022222200213333222222222222",
+    "uniform_exits": "1111111131112222111111113111222211112222333122221111222233312222111100000001000111113011001100112222331100110011222233110111011100000000000100010000000000110011333300000121012133330000222222220000000022220001000000002222001133332222222201213333222222222222",
+    "uniform_entries_by_destination": "1111111131112222111111113111222211112222333122221111222233312222111100000001000111113011001100112222331100110011222233110111011100000000000100010000000000110011333300000121012133330000222222220000000022220001000000002222001133332222222201213333222222222222"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0xBA5525C453725DC9",
+   "rate": "8/16",
+   "index": 6,
+   "md5": "00d73b8e4908e4e16e1b968e8bec99de",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 21,
+   "ebd_differs": 21,
+   "ties": 30,
+   "selected": {
+    "nearest": "1111000111113111111100111111311122210011111133112222001111113311000033333322311130003333332231113322333333223311322233333222331100010001311100003011001131113000331100113311332233110011331132223111311100002222311131110000222233113311002222223311331122222222",
+    "uniform_exits": "1111000111113111111100111111311122220011111133312222011111113331000033333322311130023333332231113322333333223331332233333322333100000001311100003011001131113002331100113331332233110111333133223111311100002222311131110000222233313331222222223331333122222222",
+    "uniform_entries_by_destination": "1111000111113111111100111111311122220011111133312222011111113331000033333322311130023333332231113322333333223331332233333322333100000001311100003011001131113002331100113331332233110111333133223111311100002222311131110000222233313331222222223331333122222222"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x790D392DE78D09AA",
+   "rate": "8/16",
+   "index": 7,
+   "md5": "de0685f6680af41d9c35ab1ba9bc2386",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 11,
+   "ebd_differs": 11,
+   "ties": 12,
+   "selected": {
+    "nearest": "0000000011110001000000001111301100220022222133212222222222223222111100013333000011110011333300001111002133330000111122223333000011110000111133221111300011113322111133222221332211113222222232221111000111113333111130111111333311113321222133331111322222223333",
+    "uniform_exits": "0000000011110001000000001111301122222222222233212222222222223222111100013333000011110011333300001111012133330000111122223333000011110000111133221111300211113322111133222222332211113322222233221111000111113333111130111111333311113321222233331111322222223333",
+    "uniform_entries_by_destination": "0000000011110001000000001111301122222222222233212222222222223222111100013333000011110011333300001111012133330000111122223333000011110000111133221111300211113322111133222222332211113322222233221111000111113333111130111111333311113321222233331111322222223333"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0xA9545076EDE285BC",
+   "rate": "8/16",
+   "index": 8,
+   "md5": "8cac3ec8f5fad5233b670f73e52d554e",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 15,
+   "ebd_differs": 15,
+   "ties": 22,
+   "selected": {
+    "nearest": "0001222231110001001122223111001100112222331100210011222233112222000000001111000030000000111100003322000011110000322200001111000000003333000131113000333330113111333333333321331133333333322233110001311111110000301131111111000033113311222100223311331122222222",
+    "uniform_exits": "0001222231110001001122223111001100112222333101210111222233312222000000001111000030020000111100003322000011110000332200001111000000003333000131110000333330113111333333333321333133333333322233310000311111110000301131111111000033113331222222223311333122222222",
+    "uniform_entries_by_destination": "0001222231110001001122223111001100112222333101210111222233312222000000001111000030020000111100003322000011110000332200001111000000003333000131110000333330113111333333333321333133333333322233310000311111110000301131111111000033113331222222223311333122222222"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x93713754A7D615A1",
+   "rate": "8/16",
+   "index": 9,
+   "md5": "8d5a8aba72ac294563fc135f389daa97",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 16,
+   "ebd_differs": 16,
+   "ties": 24,
+   "selected": {
+    "nearest": "3111000031113111311100003111311133210022331133213222222233113222000011113333000030001111333300003333111133330022333311113333222200013111333333223011311133333322331133113333332233113311333332223111333333221111311133333322111133213333332222213222333332222222",
+    "uniform_exits": "3111000031113111311100003111311133222222333133223222222233313222000011113333000000001111333300003333111133332222333311113333222200003111333333223011311133333322331133313333332233113331333333223111333333221111311133333322111133223333332222223222333333222222",
+    "uniform_entries_by_destination": "3111000031113111311100003111311133222222333133223222222233313222000011113333000000001111333300003333111133332222333311113333222200003111333333223011311133333322331133313333332233113331333333223111333333221111311133333322111133223333332222223222333333222222"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x29EA885D5E4E2DA6",
+   "rate": "8/16",
+   "index": 10,
+   "md5": "0e2a8906c4df07c7ac5a5f7470028a42",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 17,
+   "ebd_differs": 17,
+   "ties": 26,
+   "selected": {
+    "nearest": "0000000011110000300000001111300033330022111133223333222211113222000000010000311100003011000031110000331100003311000033110000331111113111000100011111311100110011111133110021002111113311222222220000000011110000000000001111300000220000222133222222000022223222",
+    "uniform_exits": "0000000011110000000000001111300233332222111133223333222211113322000000000000311100003011000031110000331100003331000033110000333111113111000100011111311100110011111133310121012111113331222222220000000011110000000000001111300222220000222233222222000022223322",
+    "uniform_entries_by_destination": "0000000011110000000000001111300233332222111133223333222211113322000000000000311100003011000031110000331100003331000033110000333111113111000100011111311100110011111133310121012111113331222222220000000011110000000000001111300222220000222233222222000022223322"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0xC3C5A95D6D90C137",
+   "rate": "8/16",
+   "index": 11,
+   "md5": "5ed7fbee18ad719ab0e50cd4d0b098e2",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 15,
+   "ebd_differs": 15,
+   "ties": 14,
+   "selected": {
+    "nearest": "3333332231110001333333223111001133333322332100113333322232220011000111111111000030111111111130003321222111113333322222221111333311113111111100001111311111110000111133112221002211113311222222223111000133220001311100113322001133110011332200113311001132220011",
+    "uniform_exits": "3333332231110001333333223111001133333322332200113333332232220111000111111111000030111111111100003321222211113333322222221111333311113111111100001111311111110000111133312222222211113331222222223111000133220001311100113322001133310011332200113331011133220111",
+    "uniform_entries_by_destination": "3333332231110001333333223111001133333322332200113333332232220111000111111111000030111111111100003321222211113333322222221111333311113111111100001111311111110000111133312222222211113331222222223111000133220001311100113322001133310011332200113331011133220111"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x5AC1ED5E94282D9B",
+   "rate": "8/16",
+   "index": 12,
+   "md5": "6f52620b98fe43cc468668b4afcca162",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 16,
+   "ebd_differs": 16,
+   "ties": 22,
+   "selected": {
+    "nearest": "2222111111110000222211111111300022222221111133222222222211113222000100000001111100113000301111110021332233112221222232223311222200003111111100000000311111110000000033111111000000003311111100003111000100003111311100110000311133210011002233113222001122223311",
+    "uniform_exits": "2222111111110000222211111111300222222222111133222222222211113322000100000000111100113002301111110121332233112222222233223311222200003111111100000000311111110000000033311111000000003331111100003111000100003111311100110000311133220011222233313222011122223331",
+    "uniform_entries_by_destination": "2222111111110000222211111111300222222222111133222222222211113322000100000000111100113002301111110121332233112222222233223311222200003111111100000000311111110000000033311111000000003331111100003111000100003111311100110000311133220011222233313222011122223331"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0xE3CAD6D097372624",
+   "rate": "8/16",
+   "index": 13,
+   "md5": "f02c87dde2c36e595caf7da3de937064",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 13,
+   "ebd_differs": 13,
+   "ties": 10,
+   "selected": {
+    "nearest": "0001000000000000301130003000300033113322333333223311322233333222333333223333111133333322333311113333332233332221333332223333222200011111000011113011111130001111332111113333111132221111333311110000000133220000000000113322000000220011332200002222001132220000",
+    "uniform_exits": "0000000000000000301130020000300233113322333333223311332233333322333333223333111133333322333311113333332233332222333333223333222200011111000011113011111100001111332111113333111132221111333311110000000133220000000000113322000022220011332200002222011133220000",
+    "uniform_entries_by_destination": "0000000000000000301130020000300233113322333333223311332233333322333333223333111133333322333311113333332233332222333333223333222200011111000011113011111100001111332111113333111132221111333311110000000133220000000000113322000022220011332200002222011133220000"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x6EDC8AE4E8D0B14D",
+   "rate": "8/16",
+   "index": 14,
+   "md5": "70fa17ef774b5603aede2a7591e315d6",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 9,
+   "ebd_differs": 9,
+   "ties": 14,
+   "selected": {
+    "nearest": "1111000131112222111130113111222211113311332122221111331132222222000111110001000030111111001100003321111100210000322211112222000000010000000000013011000000000011331100000022002133110000222222220001111100000000001111110000300000111111000033330011111100003333",
+    "uniform_exits": "1111000031112222111130113111222211113311332222221111331132222222000111110001000030111111001100003321111101210000322211112222000000000000000000013011000000000011331100002222012133110000222222220001111100000000001111110000000000111111000033330111111100003333",
+    "uniform_entries_by_destination": "1111000031112222111130113111222211113311332222221111331132222222000111110001000030111111001100003321111101210000322211112222000000000000000000013011000000000011331100002222012133110000222222220001111100000000001111110000000000111111000033330111111100003333"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x726A7CC0AA6CCE65",
+   "rate": "8/16",
+   "index": 15,
+   "md5": "7e5ed600a6ddfebe252aa6dc474a1885",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 17,
+   "ebd_differs": 17,
+   "ties": 18,
+   "selected": {
+    "nearest": "3111000000000001311130000000001133113333000000113311333300000011000100000000000000113000000000000011333300220022001133332222222200010001000133333011001100113333332100110011333332220011001133330000000000003333000030003000333300223333332233332222333332223333",
+    "uniform_exits": "3111000000000001311100000000001133313333000000113331333300000111000100000000000000110000000000000011333322222222011133332222222200010001000133333011001100113333332100110011333332220111011133330000000000003333000000003002333322223333332233332222333333223333",
+    "uniform_entries_by_destination": "3111000000000001311100000000001133313333000000113331333300000111000100000000000000110000000000000011333322222222011133332222222200010001000133333011001100113333332100110011333332220111011133330000000000003333000000003002333322223333332233332222333333223333"
+   }
+  },
+  {
+   "size": "4x4",
+   "kind": "pattern",
+   "mask": "0x17C7030ADC13EC7B",
+   "rate": "8/16",
+   "index": 16,
+   "md5": "02612c8aafe003363e0e5a5a4664a14d",
+   "keys_checked": 7936,
+   "keys_wrong": 0,
+   "routers": 256,
+   "exit_differs": 9,
+   "ebd_differs": 9,
+   "ties": 8,
+   "selected": {
+    "nearest": "2222333300010000222233330011000022223333001100002222333300110000332231110001111133223111001111113322332100111111322232220011111100000001332200010000301133223011002233213322332122223222322232223333000133333111333300113333311133330011333333213333001133333222",
+    "uniform_exits": "2222333300010000222233330011000022223333001100002222333301110000332231110001111133223111001111113322332200111111332232220111111100000001332200010000301133223011222233213322332122223222332232223333000133333111333300113333311133330011333333223333011133333222",
+    "uniform_entries_by_destination": "2222333300010000222233330011000022223333001100002222333301110000332231110001111133223111001111113322332200111111332232220111111100000001332200010000301133223011222233213322332122223222332232223333000133333111333300113333311133330011333333223333011133333222"
+   }
+  }
+ ]
+}

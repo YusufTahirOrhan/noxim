@@ -1,0 +1,6 @@
+# the tables are made by `python3 experiments_v32.py near_tables` and `a2` and checked against ../near_tables_v32.json and ../tables_v32.json
+# one table cannot be made again by the plain generator call (../DECISIONS.md, gate A2): unpack ../lut_limit_4x4_hotspot_0x0330100471A81014.yaml.gz
+# to lut_4x4_hotspot_0x0330100471A81014.yaml in this folder before `a2`
+*.yaml
+*.tmp
+gen_seconds.json
