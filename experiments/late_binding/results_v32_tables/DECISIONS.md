@@ -287,3 +287,13 @@ rounding to one decimal. Where a statement has no number, the reading was fixed 
 
 That makes 94 ranges and yes-or-no statements. "The latency limit may be the one that decides" is not counted; the table says which
 limit decided. The script was tried on the three stand-in folders and on the per-run files of 14:22.
+
+**A fourth report script, written at 16:05** (the same state: the north-mask runs of n1 looked at, no run on a fault pattern looked
+at). What prompted it is a result, so it is said here: with the north VLs faulty under uniform traffic `LaBFAR_N` has 0.7 to 1.0 %
+less throughput than `LaBFAR` and a latency at 1.0 x Lsat that is 5.9 to 18.2 % higher. The design rule reads the latency at that one
+load. `report_v32_extra.py` -> `report/extra.md` gives, for `LaBFAR_N` against `LaBFAR`, the mean latency and the accepted throughput
+at each of the nine loads of the ladder (the 192 patterns per size, unit = pattern; the north masks, unit = seed), the number of
+patterns in which the latency is more than 2 % higher at each load, and three counters of the two rows at 0.5 and 1.0 x Lsat (hops per
+packet in the chiplets and on the interposer, and the load of the busiest functional VL relative to the mean). It is descriptive and
+unadjusted and changes nothing in the rule: the verdict of the rule is that of `summary.md`, section 1, with the thresholds and the
+load of `PREREGISTRATION.md`.
