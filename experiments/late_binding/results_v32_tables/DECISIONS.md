@@ -239,3 +239,19 @@ under the new names (`DeFT_P_T` := `DeFT_Dis`, `DeFT_B_T` := `DeFT_Ran`, `LaBFAR
 with `LaBFAR_N` := the main row with a made-up change of at most half a per cent, which passes it. In both, the 6 values of the rule
 and the 27 tests agree between the two scripts within 0.005 percentage points, the three values that `PROMPT.md` quotes from rounds 30
 and 31 come out, and the family of round 30 under the fault patterns is reproduced in 24 of 24 tests.
+
+## While the chain runs
+
+**The chain (13:11).** `chain_v32.sh all` was started at 13:11:06, after the commit of the pre-registration (`787450f`, pushed at
+13:10): the timing runs, then the parts. A loop on the Windows side pushes each commit of the chain (git under WSL has no credentials).
+
+**Two additions to the report, announced at 13:15** (the timing runs had started; no result of a run of a part had been read; the
+script is `report_v32_more.py`, its output `report/more.md`). Both are descriptive and outside Family 32.
+
+1. *The pattern whose table is not the proven optimum* (gate A2): the two tests of Family 32 on 4x4 at 1/4 are given again without
+   the pattern `0x0330100471A81014`, the Holm adjustment over the 27 tests is repeated with these two replaced, and the rows are shown
+   on the pattern itself under hotspot.
+2. *Where `LaBFAR_N` loses*: per size, the rank correlation over the 64 patterns between the number of routers whose nearest
+   functional VL is not the exit VL of the table for uniform traffic (`near_tables_v32.json`) and the log ratio `LaBFAR_N` / `LaBFAR`
+   of the pattern, in THR and in LAT, and the effect in the patterns with at most the median number of such routers and in those with
+   more. If the loss of `LaBFAR_N` comes from the routers that the rule moves, it grows with their number.
