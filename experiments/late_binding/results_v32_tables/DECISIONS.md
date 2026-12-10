@@ -255,3 +255,35 @@ script is `report_v32_more.py`, its output `report/more.md`). Both are descripti
    functional VL is not the exit VL of the table for uniform traffic (`near_tables_v32.json`) and the log ratio `LaBFAR_N` / `LaBFAR`
    of the pattern, in THR and in LAT, and the effect in the patterns with at most the median number of such routers and in those with
    more. If the loss of `LaBFAR_N` comes from the routers that the rule moves, it grows with their number.
+
+**The timing runs and the estimate (13:48).** The timing runs took from 13:11 to 13:47 (`runtime_estimate.md`): 20.6 hours for the
+19,102 runs with 12 processes, so the chain is expected to end at about 10:00 on 11 December. Nothing is dropped.
+
+**Part n1 (14:22).** 540 of 540 runs, no dead-end event; the chain committed the per-run file (`0082218`). At 14:22 the report scripts
+were run on the per-run files as they were then, in a scratch folder outside the repository, to see that they read real runs, and the
+table of `LaBFAR_N` with the north VLs faulty (section 3.2 of the summary) was read. Nothing was decided from it: the design rule
+reads the 192 patterns, and every part runs whatever the rule gives.
+
+**A third report script, written at 16:00** (part n2 was running; the north-mask runs of n1 had been looked at; no run on a fault
+pattern and no run of Parts E, C, D and B had been looked at, and most did not exist). `report_v32_expect.py` -> `report/expect.md`
+sets the statements of `PREREGISTRATION.md`, "What I expect", next to the measured values and counts how many are met, as
+`report_v31_more.py` did in round 31. The statements are transcribed and none is changed; a value is compared with its range after
+rounding to one decimal. Where a statement has no number, the reading was fixed when the script was written:
+
+* "THR between -0.3 and -2.5 % under uniform traffic", "within 1 % under hotspot": per size, over the 64 patterns of the size.
+* "The larger losses on 2x2": the THR effect is the lowest on 2x2 under uniform traffic and with both traffic models together (one
+  statement, met only if both hold).
+* "2x2 and 3x3 close to the 1.0 % limit": the pooled THR effect of the rule lies between -1.5 and -0.5 %.
+* "LAT at the Lsat load: +1 to +5 %": the pooled value of the rule, per size.
+* "A gain under tornado on 2x2": THR above zero after rounding. "Within 1 % in the other seven cells": THR.
+* "4x4 near zero": within 1.0 of zero.
+* `DeFT_P_T` "gains 10 to 30 %", `DeFT_B_T` "changes by less than 2 %", `LaBFAR_T` "within 1 %": THR under hotspot per size, over the
+  64 patterns (the 12 cells of share and size are given as a note and are not counted).
+* "The lead of the design in the 24 tests shrinks by up to 2 points, most on 2x2": per test, the effect against the best variant of
+  four minus the effect against the best of six for the same row (for LAT the other way round), between 0 and 2.0 points; "most on
+  2x2" is the mean over the four shares, counted once for THR and once for LAT.
+* "The comparisons move by less than 1.5 points": THR of the design against `DeFT_P_T` and against the best of seven, for the six
+  traffic models and for the three further ones, per size, with ten and with eleven loads against nine (24 values).
+
+That makes 94 ranges and yes-or-no statements. "The latency limit may be the one that decides" is not counted; the table says which
+limit decided. The script was tried on the three stand-in folders and on the per-run files of 14:22.
