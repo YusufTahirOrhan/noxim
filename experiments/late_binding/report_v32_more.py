@@ -29,6 +29,17 @@ LIMIT = ('4x4', '4/16', '0x0330100471A81014')
 ROWS = []
 
 
+def eff(t):
+    """report_v26.eff with the rounding of summary.md: the effect and its interval are rounded to two decimals (the values of the CSV
+    files) and printed with one, so that a value here and the same value in summary.md are the same number."""
+    m, lo, hi, p, n = t
+    if n == 0:
+        return 'n/a'
+    if R.isnan(lo):
+        return '%+.1f (one mask)' % round(R.pct(m), 2)
+    return '%+.1f [%+.1f, %+.1f]' % tuple(round(R.pct(x), 2) for x in (m, lo, hi))
+
+
 def rec(section, size, group, traffic, row, ref, metric, t, extra=''):
     """A line of paper_data/more_v32.csv from a tuple (mean log ratio, low, high, p, n)."""
     m, lo, hi, p, k = t
@@ -111,7 +122,7 @@ def sec_limit(F, G, design, L):
         changed += v != x['verdict']
         if hit:
             n = hit[0]
-            L.append('| %s | 16 / 15 | %s | %s | **%s** | %s | %s | **%s** |' % (n, R.eci(x), V26.pv(x['p_holm']), x['verdict'], V26.eff(new[n]), V26.pv(q), v))
+            L.append('| %s | 16 / 15 | %s | %s | **%s** | %s | %s | **%s** |' % (n, R.eci(x), V26.pv(x['p_holm']), x['verdict'], eff(new[n]), V26.pv(q), v))
             rec('1 limit table', z, rate, 'uniform+hotspot', 'design', R.BEST6, n, F6.group(R.DES, 'best', es, n), 'p_holm %.4g; verdict %s' % (x['p_holm'], x['verdict']))
             rec('1 limit table', z, rate + ' without the pattern', 'uniform+hotspot', 'design', R.BEST6, n, new[n], 'p_holm %.4g; verdict %s' % (q, v))
     L += ['', 'Verdicts of the 27 tests that change when the pattern is left out: **%d**.' % changed, '',
@@ -123,7 +134,7 @@ def sec_limit(F, G, design, L):
         L.append('| %s%s | %s | %s | %s | %s |' % (R.show(row), ' (the design)' if row == design else '', '-' if a is None else '%.5f' % a, '-' if b is None else '%.1f' % b,
                                                  'yes' if row == bt else '', 'yes' if row == bl else ''))
     t = [F4.group(R.BO, 'DeFT_B', g, n, ['hotspot']) for n in ('THR', 'LAT') for g in (es, wo)]
-    L += ['', '`DeFT_B_T` against `DeFT_B` under hotspot on %s at 1/4, with and without the pattern: THR %s and %s, LAT %s and %s.' % ((z,) + tuple(V26.eff(x) for x in t)), '']
+    L += ['', '`DeFT_B_T` against `DeFT_B` under hotspot on %s at 1/4, with and without the pattern: THR %s and %s, LAT %s and %s.' % ((z,) + tuple(eff(x) for x in t)), '']
     for (n, g), x in zip([(n, g) for n in ('THR', 'LAT') for g in ('4/16', '4/16 without the pattern')], t):
         rec('1 limit table', z, g, 'hotspot', 'DeFT_B_T', 'DeFT_B', n, x)
 
@@ -158,7 +169,7 @@ def sec_near(F, L):
             for n in ('THR', 'LAT'):
                 for g, label in ((lo, 'at most the median (%s)' % md), (hi, 'above the median (%s)' % md)):
                     t = D.group(R.LN, R.MAIN, g, n, pats) if g else (R.NAN, R.NAN, R.NAN, R.NAN, 0)
-                    cells.append('%s (n = %d)' % (V26.eff(t), t[4]) if t[4] else '-')
+                    cells.append('%s (n = %d)' % (eff(t), t[4]) if t[4] else '-')
                     rec('2 routers moved', z, label, name, 'LaBFAR_N', 'LaBFAR', n, t)
             L.append('| %s | %s (%d-%d) | %s | %s |' % (z, ('%g' % md), min(x), max(x), name, ' | '.join(cells)))
     L.append('')

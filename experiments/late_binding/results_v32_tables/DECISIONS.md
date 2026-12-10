@@ -297,3 +297,23 @@ patterns in which the latency is more than 2 % higher at each load, and three co
 packet in the chiplets and on the interposer, and the load of the busiest functional VL relative to the mean). It is descriptive and
 unadjusted and changes nothing in the rule: the verdict of the rule is that of `summary.md`, section 1, with the thresholds and the
 load of `PREREGISTRATION.md`.
+
+**Part n2 and the design rule (21:45).** 6,912 of 6,912 runs, no dead-end event (14:21 to 21:44; the estimate was 7.47 h, the part
+took 7.37 h); the chain committed the per-run file (`2a06fec`). With this part the test of the design rule is complete, because it
+sets `LaBFAR_N` against stored runs of the main row. The report scripts were run in the scratch folder and section 1 was read: THR
+-0.4 / -0.3 / -0.1 % (2x2 / 3x3 / 4x4), inside the limit of 1.0 % on every size; LAT at the Lsat load +12.6 / +4.5 / +2.6 %, above the
+limit of 2.0 % on every size. **`LaBFAR_N` does not pass, so by the rule of `PREREGISTRATION.md` the design is `LaBFAR_T` where that
+row has runs and the stored main row elsewhere, and `LaBFAR_N` is an ablation.** Nothing in the order of the parts depends on the
+verdict; every part runs.
+
+**The rounding of the three later scripts, changed at 21:50, after that result had been read.** `report_v32.py` rounds an effect to
+two decimals, the value that it writes into its CSV files, and prints that value with one decimal (`report_v25.eci`, as the reports
+since round 25 do for comparisons over seeds). `report_v32_more.py`, `report_v32_expect.py` and `report_v32_extra.py` printed the
+unrounded effect with one decimal. The two ways differ by 0.1 in about one value of twenty, and they differed in the first number
+that was read: the LAT of the rule on 2x2 is 12.55 to two decimals and a little less unrounded, so `summary.md` has +12.6 where the
+other files had +12.5. The three scripts now round as `report_v32.py` does (a function `eff` in two of them; in
+`report_v32_expect.py` the two-decimal effect is the value that is rounded to one decimal and compared with its range, and a
+difference of two effects is taken between two-decimal values). What it changed: in `expect.md` on the runs of that moment one
+printed value (+12.5 to +12.6) and no verdict (7 of the 13 statements that could be evaluated are met, before and after); on the
+stand-in folders the counts are the same before and after (53 of 94, and 25 of 63 without the last part). The test of the design
+rule is not touched: it compares the unrounded values with the limits.

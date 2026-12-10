@@ -43,6 +43,17 @@ class FDL(R30.FD):
         return x if x > 0 else None
 
 
+def eff(t):
+    """report_v26.eff with the rounding of summary.md: the effect and its interval are rounded to two decimals (the values of the CSV
+    files) and printed with one, so that the column of 1.0 x Lsat here and section 1 of summary.md show the same numbers."""
+    m, lo, hi, p, n = t
+    if n == 0:
+        return 'n/a'
+    if R.isnan(lo):
+        return '%+.1f (one mask)' % round(R.pct(m), 2)
+    return '%+.1f [%+.1f, %+.1f]' % tuple(round(R.pct(x), 2) for x in (m, lo, hi))
+
+
 def seeds_effect(Dx, a, b, z, scs, i, field):
     """Over the ten seeds: the mean over the scenarios of ln(a / b) of a field at ladder index i (report_v29.Design)."""
     out = []
@@ -99,7 +110,7 @@ def main():
         es = [e for e in E if e['size'] == z]
         for pats, name in ((None, 'uniform+hotspot'), (['uniform'], 'uniform'), (['hotspot'], 'hotspot')):
             for what, label in (('LAT', 'mean latency'), ('ACC', 'accepted throughput')):
-                L.append('| %s | %s | %s | %s |' % (z, name, label, ' | '.join(V26.eff(D.group(R.LN, R.MAIN, es, '%s@%d' % (what, i), pats)) for i in range(9))))
+                L.append('| %s | %s | %s | %s |' % (z, name, label, ' | '.join(eff(D.group(R.LN, R.MAIN, es, '%s@%d' % (what, i), pats)) for i in range(9))))
     L += ['', 'Patterns of 64 in which the mean latency of `LaBFAR_N` is higher than that of `LaBFAR` by more than 2 % (uniform and hotspot together, the value of the pattern):', '',
           '| size | ' + ' | '.join('%s x Lsat' % m for m in MULT) + ' |', '|---|' + '---|' * 9]
     for z in SIZES:
@@ -118,7 +129,7 @@ def main():
         for z in SIZES:
             scs = [R.sc(z, p, 'north')]
             for field, label in (('latency', 'mean latency'), ('accepted', 'accepted throughput')):
-                L.append('| %s+f | %s | %s | %s |' % (p, z, label, ' | '.join(V26.eff(seeds_effect(Do, R.LN, R.MAIN, z, scs, i, field)) for i in range(9))))
+                L.append('| %s+f | %s | %s | %s |' % (p, z, label, ' | '.join(eff(seeds_effect(Do, R.LN, R.MAIN, z, scs, i, field)) for i in range(9))))
 
     # 2. counters
     C = counters()
