@@ -1782,3 +1782,252 @@ Start with `results_v31_review/FINDINGS.md` (the answer in short, the eight answ
 table of the report is in `results_v31_review/report/summary.md`; what was stated in advance next to the results is in
 `report/more.md`, the latency at every load in `report/extra.md`, and the tables for the paper are in `results_v31_review/paper_data/`
 (`tables_effects.csv`, `tables_per_cell.csv`).
+
+## Round 32 (results_v32_tables/): tables for the traffic where round 31 left them out, and LaBFAR without a table
+Round 31 gave `DeFT_P` and `DeFT_B` the table for the traffic under test in the fault-free scenarios. Four comparisons of the paper
+still used tables for uniform traffic: the 192 random fault patterns under hotspot traffic, the references with 7-flit interposer
+buffers (equal router area), the loads of 3 and 4 x Lsat, and the main row itself, which reads DeFT's table. This round runs them with
+tables for the traffic, and it measures what the table is worth to the main row: `LaBFAR_N` is the main row with `-deft_lb exit near`,
+which needs no table, no offline optimization and no assumption about the traffic. Six rows are new, each an existing row with another
+table file; 19,102 runs on the stored load ladders and with the seeds of rounds 25, 26 and 29, so that every new run is paired with the
+existing runs of its seed. The round takes no side: the values are reported whichever way they moved. Nothing is retuned, no row is
+changed, no simulator option is added and no source file of the simulator is touched (`results_v32_tables/regression.md`: `bin/noxim`
+is the binary of round 31). No file of an earlier round is modified. Rows, the design rule, the tested family (Family 32, 27 tests) and
+what was expected are fixed in `results_v32_tables/PREREGISTRATION.md`, committed before any run of a part.
+
+**The answer.** `LaBFAR_N` does not pass the design rule. Under the 192 fault patterns it keeps the throughput of the main row (THR
+-0.4 / -0.3 / -0.1 % for 2x2 / 3x3 / 4x4; the limit is -1.0 %) and loses latency at the Lsat load (LAT +12.6 / +4.5 / +2.6 %; the limit is
++2.0 %), almost all of it under uniform traffic at the knee (+24.7 / +9.0 / +5.1 % at 1.0 x Lsat and +2.6 / +1.1 / +0.7 % at 0.8 x Lsat;
+under hotspot traffic +1.6 / +0.2 / +0.2 %). So the design of the round is `LaBFAR_T`, the main row with the table for the traffic,
+and `LaBFAR_N` is an ablation; without faults the two are the same runs (gate A5). Without a table the main row is still ahead of the
+best DeFT variant of six in THR (+1.0 / +3.1 / +5.4 %), and in LAT on 3x3 and 4x4. The table for the traffic changes the main row
+little: by more than 1 % in THR in two of the eight cells of Part E (tornado on 2x2 -2.3 %, randperm on 2x2 +2.9 %) and by +0.6 / +0.1 /
++0.1 % on the fault patterns under hotspot traffic. Family 32: 22 of 27 tests supported, 2 against, 3 not significant. Under
+faults the design is ahead of the best DeFT variant of six, each with its own table, in 22 of the 24 comparisons after Holm and by
+the point estimate in 24 (THR +2.7 / +5.4 / +8.5 % at 1/16 of the VLs faulty and +0.1 / +1.0 / +2.2 % at 1/2; the two tests
+that are not significant are those at 1/2 on 2x2, as in round 30). The table for hotspot traffic gives `DeFT_P` 16.9 / 10.9 / 6.3 % more
+throughput on the fault patterns and `DeFT_B` 0.6 / 0.2 / 0.1 %; the design stays ahead of `DeFT_P_T` there (THR +2.0 / +6.7 / +10.8 %,
+LAT -4.2 / -17.4 / -22.9 %) and of the best variant of six (THR +1.0 / +2.0 / +2.6 %, LAT -3.2 / -5.6 / -6.5 %).
+At equal router area the result goes against the design: THR -3.6 / -4.2 / -0.2 % against the best of the six references with 7-flit
+interposer buffers (with tables for uniform traffic: -3.5 / +3.2 / +1.3 %), because `DeFT_B_T_i7` is the best reference under the
+chiplet patterns. The traffic models without faults stay where round 31 left them (the six: THR +4.9 / +12.6 / +11.2 % against
+`DeFT_P` with its own tables and -0.8 / -1.1 / +3.9 % against the best reference of seven), and with loads up to 4 x Lsat the six move
+by at most 0.8 points, while tornado, neighbour and randperm fall to -9.9 / -1.9 / +2.3 % against the best of seven (nine loads: -7.7 /
++0.1 / +3.7 %).
+
+* **Rows.** No row is changed. Six rows are new, each an existing row with another table file after `-deft_vl_lut`
+  (`experiments_v32.job_new`): `DeFT_P_T` and `DeFT_B_T` (round 31) under the fault patterns, `LaBFAR_T` (the main row with the table
+  for the traffic of the cell), `LaBFAR_N` (the main row with `-deft_lb exit near` in place of `exit lut`), and `DeFT_P_T_i7` and
+  `DeFT_B_T_i7` (`DeFT_P_i7` and `DeFT_B_i7` with the table for the traffic of the cell). The main row reads two selections of a table:
+  `exits` at injection on every size, and `entries_by_destination` in the bias term of the selection on 2x2 only (`DECISIONS.md`, with
+  file and line). `near` takes the functional VL of the router's own chiplet with the smallest Manhattan distance, ties to the lowest
+  VL id. No option sets the default VL of the bias term on 2x2, so `LaBFAR_N` reads a table file that is written from that rule and
+  checked key by key by a second implementation (`near_diff.md`: 714,912 keys, 0 differ). A `_T` row is run only where a selection that
+  its base row reads differs from the table for uniform traffic in a key with demand; in every other cell it is the existing row.
+  Every run: `-pipe_all 2`, `-traffic_rng 1`, the VN options of round 25, 10,000 cycles with 2,000 of warm-up, the stored loads, no new
+  seed (151 and 152 on the fault patterns, 121 to 130 and 181 to 190 in the scenarios).
+* **Per-run files** (19,102 runs of the parts and the 72 of gate A5, none missing, no dead-end event):
+
+  | file | runs | stands next to |
+  |---|---|---|
+  | `tm_nolut_runs.csv` | 7,524 (`LaBFAR_N`: north VLs faulty 540, the 192 patterns under uniform and hotspot 6,912, gate A5 and its addition 72) | `results_v25_confirm/eval_runs.csv`, `results_v26_faults/fault_rate_runs.csv`, `results_v30_grid/fault_grid_runs.csv`, `results_v30_grid/beyond_runs.csv` |
+  | `tm_main_runs.csv` | 990 (`LaBFAR_T` in 8 cells 720; `DeFT_B_T` under hotspot with the north VLs faulty 270) | `eval_runs.csv`, `results_v29_review/heldout_runs.csv`, `results_v31_review/tm_eval_runs.csv`, `tm_heldout_runs.csv` |
+  | `tm_ipos7_runs.csv` | 990 (`DeFT_P_T_i7` 270, `DeFT_B_T_i7` 720) | `results_v29_review/ipos7_runs.csv`, `results_v30_grid/ipos7_grid_runs.csv` |
+  | `tm_beyond_runs.csv` | 580 (`DeFT_P_T` 140, `DeFT_B_T` 340, `LaBFAR_T` 100, at 3.0 and 4.0 x Lsat) | `results_v30_grid/beyond_runs.csv` |
+  | `tm_fault_runs.csv` | 9,090 (the patterns under hotspot: `DeFT_P_T` 3,456, `LaBFAR_T` 2,394, `DeFT_B_T` 3,240) | `fault_rate_runs.csv`, `fault_grid_runs.csv` |
+
+* **Drivers.** `experiments_v32.py` (every stage; a run of a new row is the run of its base row as the round of the base row built it,
+  with the other table file), `experiments_v32_more.py` (the addition to gate A5), `gen_limit_v32.py` (the one table on which the
+  generator's integer programme reaches its time limit), `gates_v32.sh` (the gates unattended), `chain_v32.sh timing|run|all` (the
+  timing runs, then the parts in the order of `PROMPT.md`; stops at the first failed check and commits the per-run file at the end of
+  every part), `report_v32.py` (`report/summary.md`, `report/design_rule.csv`, `report/primary.csv`, `paper_data/`),
+  `check_v32_family.py` (the design rule and Family 32 a second time without the report's code, `report/family_check.md`),
+  `report_v32_more.py` (`report/more.md`: two additions announced before their runs), `report_v32_expect.py` (`report/expect.md`: what
+  was stated in advance next to the results), `report_v32_extra.py` (`report/extra.md`: `LaBFAR_N` against `LaBFAR` at every load of the
+  ladder).
+```
+bash detach.sh v32g bash gates_v32.sh           # a0, near_tables, a5, a1, a2, a3; nothing is built in bin/
+bash detach.sh v32 bash chain_v32.sh all        # the timing runs, then n1 n2 e c d b1 b2a b2b
+python3 report_v32.py && python3 check_v32_family.py && python3 report_v32_more.py && python3 report_v32_expect.py && python3 report_v32_extra.py
+```
+(The tables are written to `results_v32_tables/luts_v32/`, not in the repository; `near_tables` and `a2` make them again and check them
+against `near_tables_v32.json` and `tables_v32.json`. One table cannot be made again by the plain generator call and is in the
+repository, packed: unpack `lut_limit_4x4_hotspot_0x0330100471A81014.yaml.gz` into `luts_v32/` before `a2`. The raw outputs stay under
+`~/lbraw/v32` until the stage that writes the CSV.)
+
+### Gates
+* **A0** (`regression.md`): no source file of the simulator differs from 1bc919f, and `bin/noxim` has the md5 of round 31. Nothing
+  was built.
+* **A1, reuse check** (`reuse_check.md`): 12 stored runs of each of the six per-run files that a new row stands next to, made again:
+  72 / 72 identical in every column.
+* **A2, tables** (`lut_diff.md`, `tables_v32.json`): one table for hotspot traffic per fault pattern, by the generator call of round
+  31. The control (the same call with the uniform traffic table on 12 patterns) gives the table of round 23 in every key. Under hotspot
+  the part of the table that a row reads differs on 192 patterns for `DeFT_P`, 180 for `DeFT_B` (52 / 64 / 64) and 133 for the main row
+  (64 / 37 / 32). On one pattern (4x4, 1/4 of the VLs faulty, mask `0x0330100471A81014`) one of the 16 integer programmes of the table
+  stopped at the generator's limit of 3,600 s; the table carries the best assignment found, 0.023 % above the solver's bound
+  (`tables_limit_v32.json`, `DECISIONS.md`). Only `DeFT_B_T` reads that selection.
+* **A3, drain tests** (`drain_v32.csv`): the six new rows in 8 cells per size, with the traffic of the cell and with the all-pairs
+  burst: 288 / 288 pass, 4,578,990 of 4,578,990 packets delivered, no dead-end event.
+* **A4** (`runtime_estimate.md`): the timing runs estimated the parts at 20.6 h with 12 processes; the chain took 20.6 h.
+  `PROMPT.md` sets no budget of hours, and nothing was dropped.
+* **A5** (`a5_nolut.md`, `a5b_beyond.md`): without faults `LaBFAR_N` makes the runs of the main row: 36 / 36 identical in every column
+  under uniform, hotspot and chipperm at 1.0 and 2.4 x Lsat, and 36 / 36 at 3.0 and 4.0 x Lsat. So `LaBFAR_N` is run with fault masks
+  only, and in every fault-free cell the stored runs of the main row are its runs.
+
+### The design rule and `LaBFAR_N` (`report/summary.md`, sections 1 and 3; `report/extra.md`; `report/more.md`; 7,452 runs)
+* **The rule** (per size the 64 patterns of the four shares, uniform and hotspot traffic together; the limits are compared with the
+  unrounded point estimates). `LaBFAR_N` against `LaBFAR`: THR -0.4 [-0.6, -0.2] / -0.3 [-0.4, -0.1] / -0.1 [-0.2, +0.1] %, where the
+  limit is -1.0 %, and LAT at the Lsat load +12.6 [+10.2, +15.0] / +4.5 [+3.1, +5.9] / +2.6 [+1.9, +3.4] %, where the limit is +2.0 %.
+  The throughput is inside its limit on every size and the latency is outside it on every size. `LaBFAR_N` does not pass: the design
+  is `LaBFAR_T` where that row was run and `LaBFAR` elsewhere, and `LaBFAR_N` is an ablation.
+* **Where the loss is.** Under uniform traffic at the Lsat load LAT is +24.7 / +9.0 / +5.1 % and P99 +115.5 / +45.4 / +24.0 %; under
+  hotspot traffic LAT is +1.6 / +0.2 / +0.2 %. At 0.8 x Lsat under uniform traffic LAT is +2.6 / +1.1 / +0.7 %, and from 1.4 x Lsat on
+  the two rows are within a few per cent of each other again (`report/extra.md`). `LaBFAR_N` saturates slightly earlier, and the rule
+  reads the latency at the load where that shows most.
+* **Per share of faulty VLs** (16 patterns each): THR is between -0.9 and 0.0 % in the twelve cells of share and size. LAT at 1/16,
+  1/8, 1/4 and 1/2 of the VLs faulty: +16.7, +16.9, +12.1 and +4.9 % on 2x2; +7.2, +5.6, +3.2 and +2.0 % on 3x3; +2.6, +2.7, +2.9 and
+  +2.4 % on 4x4.
+* **With the north VL of every chiplet faulty** (ten seeds): under uniform traffic THR -1.0 / -0.8 / -0.7 % and LAT +18.2 / +5.9 /
+  +9.0 %; under hotspot traffic THR +0.1 / -0.3 / +0.1 % and LAT +0.6 / -0.1 / -0.3 %.
+* **Where the two rows differ.** Without faults the nearest VL is the exit VL of the table in every router (gate A5). On the fault
+  patterns it is another VL in 1.2 to 4.0 / 2.3 to 8.2 / 4.2 to 14.2 routers (the means of the four shares; `near_diff.md`): the table
+  has moved these routers to a farther VL to even out the loads of the VLs. With `near` a packet has 0.02 to 0.03 fewer hops in the
+  chiplets, and the busiest functional VL carries more against the mean of the functional VLs. The loss does not grow with the number
+  of routers that the rule moves: the rank correlation of that number with the latency effect of a pattern is -0.31 / -0.19 / +0.11
+  (`report/more.md`, section 2).
+* **Against the best DeFT variant of six** (the 64 patterns of a size, uniform and hotspot traffic together; each DeFT variant with
+  its own table). `LaBFAR_N`: THR +1.0 [+0.6, +1.4] / +3.1 [+2.6, +3.7] / +5.4 [+4.5, +6.3] %, LAT -1.1 [-3.1, +1.1] / -10.0 [-11.6,
+  -8.5] / -15.2 [-17.0, -13.3] %, P99 +19.9 / -12.3 / -26.1 %. The design: THR +1.7 / +3.5 / +5.6 %, LAT -12.2 / -14.0 / -17.4 %. Without
+  the table the main row keeps most of its throughput lead and, on 3x3 and 4x4, most of its latency lead; on 2x2 its latency is
+  level with that of the best variant and its P99 is higher. Under hotspot traffic alone THR is +0.0 [-0.5, +0.6] / +1.6 / +2.4 %.
+
+### Family 32 (`report/summary.md`, section 2; Holm over 27 two-sided tests)
+22 of 27 supported, 2 against, 3 not significant. A script that shares no code with the report computes the design rule and the
+family again from the per-run files and agrees in every value (`report/family_check.md`). Tests 1 to 24: the design against the best
+DeFT variant of six (`DeFT_P`, `DeFT_B`, `DeFT_Dis`, `DeFT_Ran`, `DeFT_P_T`, `DeFT_B_T`; chosen per pattern, traffic model and metric),
+uniform and hotspot traffic together, 16 patterns per share and size. Tests 25 to 27: Part C. A verdict is named where it is not
+"supported".
+
+| test | 2x2 | 3x3 | 4x4 |
+|---|---|---|---|
+| faults, 1/16 of the VLs faulty, the design against the best variant of six, THR | +2.7 [+2.2, +3.2] | +5.4 [+5.0, +5.9] | +8.5 [+7.0, +9.9] |
+| faults, 1/16 of the VLs faulty, the design against the best variant of six, LAT | -15.9 [-18.6, -13.0] | -17.8 [-20.0, -15.7] | -19.5 [-22.8, -16.0] |
+| faults, 1/8 of the VLs faulty, the design against the best variant of six, THR | +2.5 [+1.9, +3.1] | +4.4 [+3.2, +5.6] | +6.7 [+4.8, +8.6] |
+| faults, 1/8 of the VLs faulty, the design against the best variant of six, LAT | -14.7 [-17.4, -11.8] | -16.4 [-20.2, -12.4] | -19.5 [-23.6, -15.3] |
+| faults, 1/4 of the VLs faulty, the design against the best variant of six, THR | +1.6 [+0.8, +2.5] | +3.1 [+2.1, +4.0] | +5.1 [+3.8, +6.5] |
+| faults, 1/4 of the VLs faulty, the design against the best variant of six, LAT | -13.9 [-17.4, -10.4] | -15.1 [-19.2, -10.7] | -17.7 [-21.8, -13.4] |
+| faults, 1/2 of the VLs faulty, the design against the best variant of six, THR | +0.1 [-0.6, +0.8] (n.s.) | +1.0 [+0.3, +1.7] | +2.2 [+1.3, +3.0] |
+| faults, 1/2 of the VLs faulty, the design against the best variant of six, LAT | -3.7 [-8.3, +1.1] (n.s.) | -6.1 [-9.0, -3.1] | -12.6 [-16.2, -8.9] |
+| equal router area, the design against the best of six references with 7-flit buffers, six traffic models, THR | -3.6 [-3.8, -3.4] (against) | -4.2 [-4.8, -3.7] (against) | -0.2 [-0.5, +0.1] (n.s.) |
+
+* Round 30 had the same 24 comparisons for `LaBFAR` against the best of four, with 22 supported and the same two not significant.
+  With `DeFT_P_T` and `DeFT_B_T` among the references the lead of the design is smaller than against the best of four by 0.1 to 1.4
+  points in THR and by 0.1 to 3.3 points in LAT; the three largest steps are in LAT on 2x2 (`report/expect.md`, statement 15).
+* The design is ahead by the point estimate in 24 of the 24 fault comparisons. In THR it is behind the best variant of six in 44 of
+  the 384 pairs of pattern and traffic model (30 of them on 2x2), by at most 1.7 % (2x2 at 1/2, pattern 1 `0x64CE`, hotspot traffic,
+  best variant `DeFT_B_T`); in LAT in 24 pairs, by at most 9.4 % (2x2 at 1/2, pattern 12 `0xD474`, uniform traffic, best variant
+  `DeFT_P`).
+* One of the 192 tables for hotspot traffic is not the proven optimum of the generator (4x4 at 1/4, mask `0x0330100471A81014`; gate
+  A2). Without that pattern the two tests of its cell have the same effects to one decimal (THR +5.1 %, LAT -17.7 %) and no verdict
+  of the 27 changes (`report/more.md`, section 1).
+
+### Part E: the main row with the table for the traffic (`report/summary.md`, section 4; 720 runs)
+* **Where `LaBFAR_T` is another row than `LaBFAR`.** The main row reads `exits` on every size and `entries_by_destination` on 2x2
+  only (`DECISIONS.md`, with file and line). With the tables of round 31 these differ from the table for uniform traffic, in a key
+  with demand, in eight cells: hotspot, tornado and randperm on 2x2, randperm on 3x3 and 4x4, and hotspot with the north VL of every
+  chiplet faulty on the three sizes.
+* **`LaBFAR_T` against `LaBFAR`.** Tornado on 2x2: THR -2.3 [-2.6, -1.9] %, LAT -23.4 [-26.6, -20.0] %, P99 -47.1 %. Randperm on 2x2: THR
+  +2.9 [+2.4, +3.4] %, LAT -7.0 [-8.3, -5.6] %. Hotspot on 2x2: THR -0.2 [-0.7, +0.4] %, LAT -1.2 [-1.8, -0.6] %. In the other five
+  cells THR moves by at most 0.6 % and LAT by at most 0.4 %.
+* **The design against `DeFT_P_T` in the eight cells:** ahead in THR in six, by 1.5 to 17.0 %; behind under tornado on 2x2 (-12.3 %)
+  and under randperm on 2x2 (-1.1 [-1.6, -0.5] %). LAT is lower in seven cells (by 3.5 to 44.2 %) and 2.1 [+0.2, +4.1] % higher under
+  tornado on 2x2.
+* **Against `DeFT_B_T`:** THR +2.7 % under hotspot on 2x2, -18.6 % under tornado on 2x2 and +7.4 / +18.7 / +12.2 % under randperm;
+  LAT -14.9 %, +23.1 % and -30.8 / -46.2 / -43.7 %. With the north VLs faulty under hotspot traffic (`DeFT_B_T` from part B2): THR
+  +3.7 / +3.3 / +3.5 %, LAT -7.8 / -5.2 / -4.2 %.
+* **Against the best reference** (of seven without faults, of the six DeFT variants with the north VLs faulty): THR +2.7 % under
+  hotspot on 2x2, -18.6 % under tornado on 2x2 (`DeFT_B_T`) and -8.2 / +11.6 / +12.2 % under randperm (`RC`, `RC`, `DeFT_B_T`).
+  With the north VLs faulty under hotspot traffic: THR +1.5 / +2.8 / +2.3 % and LAT -3.5 / -5.2 / -4.2 %. So the design is behind the
+  best reference in THR in two of the eight cells, both on 2x2 (tornado and randperm), and ahead in six.
+
+### The traffic models without faults, with the design (`report/summary.md`, section 5)
+* **The six traffic models of round 25:** THR +4.9 [+4.6, +5.2] / +12.6 [+12.1, +13.1] / +11.2 [+10.7, +11.7] % against `DeFT_P` with its
+  own tables and -0.8 [-1.0, -0.5] / -1.1 [-1.3, -0.8] / +3.9 [+3.6, +4.2] % against the best reference of seven (round 31, with
+  `LaBFAR`: +4.9 / +12.6 / +11.2 and -0.7 / -1.1 / +3.9); LAT -22.9 / -28.0 / -29.5 % and -8.4 / -4.2 / -11.0 %.
+* **Tornado, neighbour and randperm:** THR -1.2 [-1.4, -1.0] / +11.7 [+11.4, +12.0] / +11.1 [+10.6, +11.7] % against `DeFT_P_T` and -7.7
+  [-8.0, -7.5] / +0.1 [-0.1, +0.3] / +3.7 [+3.5, +3.9] % against the best of seven (with `LaBFAR`: -1.4 / +11.6 / +11.0 and -7.9 / +0.1 /
+  +3.6); LAT -21.3 / -35.7 / -31.6 % and -1.4 / -12.6 / -14.4 % (with `LaBFAR` the last was +10.4 / -12.6 / -14.3: the table for tornado
+  traffic takes 23.4 % off the latency of the main row on 2x2).
+* **Per traffic model** the design is behind the best of seven in THR in 9 of the 27 cells, the same nine as `LaBFAR`: on 2x2 under
+  uniform (-1.4 %), localized (-7.6 %), movinghot (-3.5 %), tornado (-18.6 %) and randperm (-8.2 %), on 3x3 under chipperm (-17.1 %),
+  movinghot (-1.8 %) and tornado (-11.6 %), on 4x4 under tornado (-5.7 %).
+
+### Part C: equal router area (`report/summary.md`, section 6; 990 runs; tests 25 to 27 of Family 32)
+* **The six traffic models, the design against the best of the six references with 7-flit interposer buffers:** THR -3.6 [-3.8,
+  -3.4] / -4.2 [-4.8, -3.7] / -0.2 [-0.5, +0.1] % (against the best of the four of round 30, which have tables for uniform traffic:
+  -3.5 / +3.2 / +1.3); LAT +0.8 [-1.5, +3.2] / +2.5 [+1.6, +3.3] / -0.1 [-0.9, +0.8] % (-0.7 / -1.6 / -2.4). The lead that the main row
+  had on 3x3 and 4x4 at equal router area is gone.
+* **What changes it is `DeFT_B_T_i7` under the chiplet patterns.** The table for the traffic gives `DeFT_B_i7` 68.5 / 52.9 / 109.6 %
+  more throughput under chipperm and 14.5 / 37.1 / 54.6 % under chiptrans; it is the best of the six in all six cells. `DeFT_P_T_i7`
+  gains 14.1 / 8.4 / 5.2 % under hotspot and does not become the best of the six there.
+* **Per traffic model** the design is ahead in 9 of the 18 cells and behind in 9. Ahead: hotspot +1.8 / +1.4 / +1.5 %, chiptrans
+  +1.0 / +0.2 / +0.2 %, uniform on 3x3 and 4x4 (+2.8 and +4.5 %), chipperm on 2x2 (+2.2 %). Behind: localized -12.7 / -5.5 / -2.1 %,
+  movinghot -6.1 / -5.0 / -3.4 %, uniform on 2x2 (-6.9 %), chipperm on 3x3 and 4x4 (-17.6 and -1.6 %).
+
+### Part D: loads up to 4 x Lsat (`report/summary.md`, section 7; 580 runs)
+* **The six traffic models:** THR against `DeFT_P` with its own tables +4.9 / +12.6 / +11.2 % with nine loads (up to 2.4 x Lsat), +4.6 /
+  +12.5 / +10.8 % with ten (3.0 x) and +4.6 / +12.0 / +10.4 % with eleven (4.0 x); against the best of seven -0.8 / -1.1 / +3.9, -1.1 /
+  -1.0 / +3.9 and -1.4 / -0.8 / +3.9 %.
+* **Tornado, neighbour and randperm:** against `DeFT_P_T` -1.2 / +11.7 / +11.1, -1.1 / +11.6 / +10.8 and -0.4 / +11.2 / +10.4 %; against
+  the best of seven -7.7 / +0.1 / +3.7, -9.0 / -0.9 / +3.2 and -9.9 / -1.9 / +2.3 %. The move comes mostly from randperm (-8.2 / +11.6 /
+  +12.2 % with nine loads, -12.9 / +5.1 / +7.8 % with eleven): the best reference gains more beyond 2.4 x Lsat than the design does.
+* The best reference is chosen again for each highest load; no cell of a `_T` row is without its two loads.
+
+### Parts B1 and B2: the fault patterns under hotspot traffic (`report/summary.md`, section 8; 9,360 runs: 9,090 on the patterns with seeds 151 and 152, 270 with the north VLs faulty and ten seeds)
+* **What the table for hotspot traffic gives each row** (the 64 patterns of a size). `DeFT_P_T` against `DeFT_P`: THR +16.9 [+14.8,
+  +19.2] / +10.9 [+9.2, +12.7] / +6.3 [+5.1, +7.4] %, LAT -50.7 / -48.7 / -41.5 %; the gain is smallest with half of the VLs faulty
+  (+5.7 / +9.4 / +3.4 %). `DeFT_B_T` against `DeFT_B`: THR +0.6 [+0.2, +0.9] / +0.2 [-0.0, +0.5] / +0.1 [-0.1, +0.3] %, LAT -0.9 / -0.1 /
+  +0.2 %; its table differs in a key that it reads in 52 / 64 / 64 of the 64 patterns. `LaBFAR_T` against `LaBFAR`: THR +0.6 [+0.2,
+  +1.1] / +0.1 [-0.1, +0.3] / +0.1 [+0.1, +0.3] %, LAT -0.2 / -0.2 / -0.0 %; run in 64 / 37 / 32 patterns.
+* **The design against `DeFT_P_T` under hotspot traffic:** THR +2.0 [+1.5, +2.5] / +6.7 [+5.7, +7.8] / +10.8 [+9.2, +12.4] %, LAT -4.2
+  [-4.9, -3.5] / -17.4 [-20.4, -14.4] / -22.9 [-27.4, -18.2] %. It is ahead in THR by the point estimate in all twelve cells of share
+  and size (+0.1 to +16.8 %; the interval includes zero in one, 2x2 at 1/2), and the lead grows with the size and falls with the
+  share of faulty VLs.
+* **Against the best variant of six under hotspot traffic:** THR +1.0 [+0.7, +1.4] / +2.0 [+1.6, +2.4] / +2.6 [+2.2, +3.0] %, LAT -3.2
+  [-3.9, -2.5] / -5.6 [-6.5, -4.8] / -6.5 [-7.8, -5.2] % (against the best of the four with tables for uniform traffic: THR +2.7 / +2.6 /
+  +3.0 %, LAT -9.3 / -7.2 / -7.2 %). Ahead in THR by the point estimate in eleven of the twelve cells (+1.2 to +3.3 %) and behind in
+  one, 2x2 at 1/2: -0.3 [-0.8, +0.1] %. LAT is lower in all twelve (by 0.8 to 9.1 %).
+* **With the north VL of every chiplet faulty under hotspot traffic** (ten seeds; Part E and part b2a): the design against
+  `DeFT_P_T` THR +1.5 / +9.2 / +11.9 %, against `DeFT_B_T` +3.7 / +3.3 / +3.5 %, against the best of the six variants +1.5 / +2.8 / +2.3 %.
+
+### What was stated in advance (`report/expect.md`; `FINDINGS.md`, "Compared with what was stated in advance")
+Of the 94 ranges and statements of `PREREGISTRATION.md`, 80 are met and 14 are not. Not met: six on `LaBFAR_N` (the rule fails on
+the latency on every size, where the throughput limit was expected to be the close one and 4x4 was expected inside both limits);
+two on `LaBFAR_T` in Part E (tornado on 2x2 loses THR where a gain was stated; randperm on 2x2 gains 2.9 %); four on the fault
+patterns under hotspot traffic (`DeFT_P_T` gains 6.3 % on 4x4 where 10 to 30 % was stated; the lead of the design shrinks by more
+than 2 points in three of the 24 comparisons, LAT on 2x2); two on the loads up to 4 x Lsat (tornado, neighbour and randperm against
+the best of seven move by 2.2 and 2.0 points on 2x2 and 3x3). The equal-router-area result came out as stated.
+
+### Limits (`FINDINGS.md`, "Limits")
+* The design rule reads the latency at one load, the Lsat of `DeFT_P` with the table for uniform traffic, which is not measured
+  again for a new row. `LaBFAR_N` loses most at that load: pooled as in the rule LAT is +1.5 / +0.6 / +0.3 % at 0.8 x Lsat and +12.6 /
+  +4.5 / +2.6 % at 1.0 x Lsat.
+* Under the fault patterns there are two seeds and two traffic models (uniform and hotspot); the unit of a test is the pattern, 16 per
+  share and size. A table for the traffic under faults exists for hotspot only.
+* `LaBFAR_N` on 2x2 reads a table file that is written from the rule: the bias term of that configuration has no other source, and
+  no option was added. `near` is one rule (ties to the lowest VL id, no balancing); no other rule was tried.
+* One of the 192 tables is the best assignment at the generator's time limit, within 0.023 % of the bound; only `DeFT_B_T` reads the
+  part concerned.
+* A `_T` row exists only where its table differs in a key with demand that the row reads; elsewhere it is the existing row by
+  construction. "Its own table" is the table of DeFT's generator for the traffic of the cell, not the best table there is, and the
+  `_T` rows are given the traffic matrix under test.
+* The best reference is chosen after the results, per pattern or scenario, traffic model and metric, in favour of the references.
+* Not examined: why the table for tornado traffic costs the main row throughput on 2x2, why `LaBFAR_N` loses more where the rule
+  moves fewer routers, and (from round 31) why the main row is behind `DeFT_B_T` under tornado and under chipperm on 3x3.
+* Only Family 32 is tested; everything else is descriptive and unadjusted. `report/expect.md` and `report/extra.md` were written
+  after the runs with the north VLs faulty had been looked at (`DECISIONS.md`). The paper is not changed in this round.
+
+Start with `results_v32_tables/FINDINGS.md` (the answer in short, the ten answers, what was stated in advance, the limits). Every
+table of the report is in `results_v32_tables/report/summary.md`; Family 32 a second time in `report/family_check.md`, what was
+stated in advance next to the results in `report/expect.md`, the two additions in `report/more.md`, the latency at every load in
+`report/extra.md`, and the tables for the paper in `results_v32_tables/paper_data/` (`paper_data/README.md` lists them).

@@ -1,0 +1,1298 @@
+domain,size,group,traffic,row,reference,metric,loads,unit,n,effect_pct,ci_low,ci_high,p,units_behind,family,p_holm,verdict,design_is
+fault patterns,2x2,all shares,uniform+hotspot,LaBFAR_N,LaBFAR,THR,9,pattern,64,-0.4,-0.63,-0.17,0.0008028,43,,,,
+fault patterns,2x2,all shares,uniform+hotspot,LaBFAR_N,LaBFAR,LAT,9,pattern,64,12.55,10.16,14.99,2.572e-16,61,,,,
+fault patterns,3x3,all shares,uniform+hotspot,LaBFAR_N,LaBFAR,THR,9,pattern,64,-0.26,-0.41,-0.11,0.0009815,43,,,,
+fault patterns,3x3,all shares,uniform+hotspot,LaBFAR_N,LaBFAR,LAT,9,pattern,64,4.48,3.1,5.89,1.174e-08,56,,,,
+fault patterns,4x4,all shares,uniform+hotspot,LaBFAR_N,LaBFAR,THR,9,pattern,64,-0.07,-0.21,0.07,0.3174,31,,,,
+fault patterns,4x4,all shares,uniform+hotspot,LaBFAR_N,LaBFAR,LAT,9,pattern,64,2.65,1.87,3.43,3.87e-09,55,,,,
+fault patterns,2x2,all shares,uniform,LaBFAR_N,LaBFAR,THR,9,pattern,64,-0.45,-0.66,-0.25,3.701e-05,45,,,,
+fault patterns,2x2,all shares,hotspot,LaBFAR_N,LaBFAR,THR,9,pattern,64,-0.35,-0.73,0.04,0.07624,35,,,,
+fault patterns,2x2,all shares,uniform,LaBFAR_N,LaBFAR,LAT,9,pattern,64,24.71,19.65,29.98,9.694e-16,58,,,,
+fault patterns,2x2,all shares,hotspot,LaBFAR_N,LaBFAR,LAT,9,pattern,64,1.58,0.79,2.36,0.0001483,48,,,,
+fault patterns,2x2,all shares,uniform+hotspot,LaBFAR_N,LaBFAR,P99,9,pattern,64,50.57,40.36,61.52,2.362e-17,59,,,,
+fault patterns,2x2,all shares,uniform,LaBFAR_N,LaBFAR,P99,9,pattern,64,115.51,88.17,146.82,8.239e-17,57,,,,
+fault patterns,2x2,all shares,hotspot,LaBFAR_N,LaBFAR,P99,9,pattern,64,5.2,2.05,8.44,0.001447,41,,,,
+fault patterns,3x3,all shares,uniform,LaBFAR_N,LaBFAR,THR,9,pattern,64,-0.21,-0.46,0.03,0.0873,37,,,,
+fault patterns,3x3,all shares,hotspot,LaBFAR_N,LaBFAR,THR,9,pattern,64,-0.31,-0.55,-0.07,0.01376,42,,,,
+fault patterns,3x3,all shares,uniform,LaBFAR_N,LaBFAR,LAT,9,pattern,64,8.97,6.24,11.77,4.973e-09,54,,,,
+fault patterns,3x3,all shares,hotspot,LaBFAR_N,LaBFAR,LAT,9,pattern,64,0.18,-0.53,0.9,0.6131,37,,,,
+fault patterns,3x3,all shares,uniform+hotspot,LaBFAR_N,LaBFAR,P99,9,pattern,64,20.7,14.22,27.56,4.365e-09,51,,,,
+fault patterns,3x3,all shares,uniform,LaBFAR_N,LaBFAR,P99,9,pattern,64,45.43,30.77,61.74,1.678e-09,52,,,,
+fault patterns,3x3,all shares,hotspot,LaBFAR_N,LaBFAR,P99,9,pattern,64,0.18,-1.86,2.26,0.8605,37,,,,
+fault patterns,4x4,all shares,uniform,LaBFAR_N,LaBFAR,THR,9,pattern,64,-0.08,-0.29,0.14,0.4908,33,,,,
+fault patterns,4x4,all shares,hotspot,LaBFAR_N,LaBFAR,THR,9,pattern,64,-0.07,-0.25,0.12,0.4634,31,,,,
+fault patterns,4x4,all shares,uniform,LaBFAR_N,LaBFAR,LAT,9,pattern,64,5.13,3.56,6.72,7.812e-09,54,,,,
+fault patterns,4x4,all shares,hotspot,LaBFAR_N,LaBFAR,LAT,9,pattern,64,0.22,-0.2,0.65,0.2975,36,,,,
+fault patterns,4x4,all shares,uniform+hotspot,LaBFAR_N,LaBFAR,P99,9,pattern,64,11.79,7.65,16.1,1.61e-07,51,,,,
+fault patterns,4x4,all shares,uniform,LaBFAR_N,LaBFAR,P99,9,pattern,64,24.0,14.96,33.75,3.678e-07,50,,,,
+fault patterns,4x4,all shares,hotspot,LaBFAR_N,LaBFAR,P99,9,pattern,64,0.79,-0.56,2.15,0.2474,35,,,,
+fault patterns,2x2,1/16,uniform+hotspot,design,best of six DeFT variants,THR,9,pattern,16,2.71,2.17,3.25,1.623e-08,0,32,3.408e-07,supported,LaBFAR_T
+fault patterns,2x2,1/16,uniform+hotspot,design,best of six DeFT variants,LAT,9,pattern,16,-15.87,-18.64,-13.0,1.433e-08,0,32,3.296e-07,supported,LaBFAR_T
+fault patterns,2x2,2/16,uniform+hotspot,design,best of six DeFT variants,THR,9,pattern,16,2.49,1.9,3.08,1.673e-07,0,32,3.012e-06,supported,LaBFAR_T
+fault patterns,2x2,2/16,uniform+hotspot,design,best of six DeFT variants,LAT,9,pattern,16,-14.65,-17.42,-11.79,3.67e-08,0,32,6.973e-07,supported,LaBFAR_T
+fault patterns,2x2,4/16,uniform+hotspot,design,best of six DeFT variants,THR,9,pattern,16,1.64,0.75,2.54,0.001273,3,32,0.006364,supported,LaBFAR_T
+fault patterns,2x2,4/16,uniform+hotspot,design,best of six DeFT variants,LAT,9,pattern,16,-13.95,-17.38,-10.37,1.076e-06,0,32,1.291e-05,supported,LaBFAR_T
+fault patterns,2x2,8/16,uniform+hotspot,design,best of six DeFT variants,THR,9,pattern,16,0.12,-0.61,0.85,0.7322,9,32,0.7322,n.s.,LaBFAR_T
+fault patterns,2x2,8/16,uniform+hotspot,design,best of six DeFT variants,LAT,9,pattern,16,-3.71,-8.29,1.1,0.1189,7,32,0.3566,n.s.,LaBFAR_T
+fault patterns,3x3,1/16,uniform+hotspot,design,best of six DeFT variants,THR,9,pattern,16,5.41,4.96,5.86,5.95e-14,0,32,1.606e-12,supported,LaBFAR_T
+fault patterns,3x3,1/16,uniform+hotspot,design,best of six DeFT variants,LAT,9,pattern,16,-17.83,-19.96,-15.65,8.023e-11,0,32,2.006e-09,supported,LaBFAR_T
+fault patterns,3x3,2/16,uniform+hotspot,design,best of six DeFT variants,THR,9,pattern,16,4.39,3.22,5.58,7.544e-07,0,32,9.807e-06,supported,LaBFAR_T
+fault patterns,3x3,2/16,uniform+hotspot,design,best of six DeFT variants,LAT,9,pattern,16,-16.41,-20.22,-12.41,6.462e-07,0,32,9.693e-06,supported,LaBFAR_T
+fault patterns,3x3,4/16,uniform+hotspot,design,best of six DeFT variants,THR,9,pattern,16,3.09,2.13,4.05,4.602e-06,0,32,4.602e-05,supported,LaBFAR_T
+fault patterns,3x3,4/16,uniform+hotspot,design,best of six DeFT variants,LAT,9,pattern,16,-15.09,-19.24,-10.72,4.625e-06,1,32,4.602e-05,supported,LaBFAR_T
+fault patterns,3x3,8/16,uniform+hotspot,design,best of six DeFT variants,THR,9,pattern,16,0.98,0.28,1.68,0.009239,2,32,0.03696,supported,LaBFAR_T
+fault patterns,3x3,8/16,uniform+hotspot,design,best of six DeFT variants,LAT,9,pattern,16,-6.09,-8.97,-3.13,0.0006107,2,32,0.003664,supported,LaBFAR_T
+fault patterns,4x4,1/16,uniform+hotspot,design,best of six DeFT variants,THR,9,pattern,16,8.46,7.04,9.89,1.205e-09,0,32,2.893e-08,supported,LaBFAR_T
+fault patterns,4x4,1/16,uniform+hotspot,design,best of six DeFT variants,LAT,9,pattern,16,-19.47,-22.8,-16.0,1.521e-08,0,32,3.346e-07,supported,LaBFAR_T
+fault patterns,4x4,2/16,uniform+hotspot,design,best of six DeFT variants,THR,9,pattern,16,6.65,4.75,8.58,1.514e-06,0,32,1.666e-05,supported,LaBFAR_T
+fault patterns,4x4,2/16,uniform+hotspot,design,best of six DeFT variants,LAT,9,pattern,16,-19.53,-23.58,-15.26,2.058e-07,0,32,3.498e-06,supported,LaBFAR_T
+fault patterns,4x4,4/16,uniform+hotspot,design,best of six DeFT variants,THR,9,pattern,16,5.12,3.77,6.48,6.023e-07,0,32,9.637e-06,supported,LaBFAR_T
+fault patterns,4x4,4/16,uniform+hotspot,design,best of six DeFT variants,LAT,9,pattern,16,-17.73,-21.81,-13.43,6.668e-07,0,32,9.693e-06,supported,LaBFAR_T
+fault patterns,4x4,8/16,uniform+hotspot,design,best of six DeFT variants,THR,9,pattern,16,2.16,1.33,2.99,5.21e-05,1,32,0.0003647,supported,LaBFAR_T
+fault patterns,4x4,8/16,uniform+hotspot,design,best of six DeFT variants,LAT,9,pattern,16,-12.61,-16.22,-8.86,5.711e-06,0,32,4.602e-05,supported,LaBFAR_T
+scenarios,2x2,equal router area,uniform+localized+hotspot+chipperm+chiptrans+movinghot,design,best of six references with 7-flit interposer buffers,THR,9,seed,10,-3.62,-3.82,-3.42,1.628e-11,,32,4.232e-10,against,LaBFAR_T
+scenarios,3x3,equal router area,uniform+localized+hotspot+chipperm+chiptrans+movinghot,design,best of six references with 7-flit interposer buffers,THR,9,seed,10,-4.24,-4.76,-3.71,2.425e-08,,32,4.851e-07,against,LaBFAR_T
+scenarios,4x4,equal router area,uniform+localized+hotspot+chipperm+chiptrans+movinghot,design,best of six references with 7-flit interposer buffers,THR,9,seed,10,-0.2,-0.49,0.08,0.1389,,32,0.3566,n.s.,LaBFAR_T
+fault patterns,2x2,1/16,uniform+hotspot,LaBFAR_N,LaBFAR,THR,9,pattern,16,-0.26,-0.6,0.09,0.1335,12,,,,
+fault patterns,2x2,1/16,uniform+hotspot,LaBFAR_N,LaBFAR,LAT,9,pattern,16,16.71,12.8,20.75,7.75e-08,16,,,,
+fault patterns,2x2,1/16,uniform+hotspot,LaBFAR_N,LaBFAR,P99,9,pattern,16,85.38,67.04,105.73,2.138e-09,16,,,,
+fault patterns,2x2,1/16,uniform,LaBFAR_N,LaBFAR,THR,9,pattern,16,-0.43,-0.96,0.1,0.1019,11,,,,
+fault patterns,2x2,1/16,hotspot,LaBFAR_N,LaBFAR,THR,9,pattern,16,-0.08,-0.44,0.29,0.6466,10,,,,
+fault patterns,2x2,1/16,uniform,LaBFAR_N,LaBFAR,LAT,9,pattern,16,35.65,26.89,45.01,7.055e-08,16,,,,
+fault patterns,2x2,1/16,hotspot,LaBFAR_N,LaBFAR,LAT,9,pattern,16,0.41,-0.11,0.94,0.1132,12,,,,
+fault patterns,2x2,2/16,uniform+hotspot,LaBFAR_N,LaBFAR,THR,9,pattern,16,-0.87,-1.5,-0.24,0.01031,13,,,,
+fault patterns,2x2,2/16,uniform+hotspot,LaBFAR_N,LaBFAR,LAT,9,pattern,16,16.86,11.6,22.37,3.004e-06,16,,,,
+fault patterns,2x2,2/16,uniform+hotspot,LaBFAR_N,LaBFAR,P99,9,pattern,16,67.96,51.78,85.86,1.563e-08,16,,,,
+fault patterns,2x2,2/16,uniform,LaBFAR_N,LaBFAR,THR,9,pattern,16,-0.82,-1.14,-0.5,7.118e-05,14,,,,
+fault patterns,2x2,2/16,hotspot,LaBFAR_N,LaBFAR,THR,9,pattern,16,-0.92,-2.1,0.28,0.1213,9,,,,
+fault patterns,2x2,2/16,uniform,LaBFAR_N,LaBFAR,LAT,9,pattern,16,34.73,23.46,47.04,2.746e-06,16,,,,
+fault patterns,2x2,2/16,hotspot,LaBFAR_N,LaBFAR,LAT,9,pattern,16,1.36,0.62,2.11,0.001386,13,,,,
+fault patterns,2x2,4/16,uniform+hotspot,LaBFAR_N,LaBFAR,THR,9,pattern,16,-0.22,-0.73,0.29,0.3692,9,,,,
+fault patterns,2x2,4/16,uniform+hotspot,LaBFAR_N,LaBFAR,LAT,9,pattern,16,12.14,7.51,16.97,3.577e-05,16,,,,
+fault patterns,2x2,4/16,uniform+hotspot,LaBFAR_N,LaBFAR,P99,9,pattern,16,44.32,26.4,64.79,2.932e-05,16,,,,
+fault patterns,2x2,4/16,uniform,LaBFAR_N,LaBFAR,THR,9,pattern,16,-0.3,-0.79,0.18,0.2011,10,,,,
+fault patterns,2x2,4/16,hotspot,LaBFAR_N,LaBFAR,THR,9,pattern,16,-0.14,-1.03,0.75,0.7377,7,,,,
+fault patterns,2x2,4/16,uniform,LaBFAR_N,LaBFAR,LAT,9,pattern,16,23.17,14.37,32.64,2.471e-05,16,,,,
+fault patterns,2x2,4/16,hotspot,LaBFAR_N,LaBFAR,LAT,9,pattern,16,2.1,0.4,3.83,0.01878,13,,,,
+fault patterns,2x2,8/16,uniform+hotspot,LaBFAR_N,LaBFAR,THR,9,pattern,16,-0.25,-0.59,0.09,0.1336,9,,,,
+fault patterns,2x2,8/16,uniform+hotspot,LaBFAR_N,LaBFAR,LAT,9,pattern,16,4.92,1.04,8.95,0.01593,13,,,,
+fault patterns,2x2,8/16,uniform+hotspot,LaBFAR_N,LaBFAR,P99,9,pattern,16,14.38,1.02,29.5,0.03586,11,,,,
+fault patterns,2x2,8/16,uniform,LaBFAR_N,LaBFAR,THR,9,pattern,16,-0.26,-0.6,0.09,0.1352,10,,,,
+fault patterns,2x2,8/16,hotspot,LaBFAR_N,LaBFAR,THR,9,pattern,16,-0.25,-0.84,0.35,0.3892,9,,,,
+fault patterns,2x2,8/16,uniform,LaBFAR_N,LaBFAR,LAT,9,pattern,16,7.46,0.53,14.86,0.03622,10,,,,
+fault patterns,2x2,8/16,hotspot,LaBFAR_N,LaBFAR,LAT,9,pattern,16,2.44,-0.25,5.21,0.07218,10,,,,
+fault patterns,3x3,1/16,uniform+hotspot,LaBFAR_N,LaBFAR,THR,9,pattern,16,-0.25,-0.52,0.03,0.0733,12,,,,
+fault patterns,3x3,1/16,uniform+hotspot,LaBFAR_N,LaBFAR,LAT,9,pattern,16,7.22,4.29,10.23,7.926e-05,16,,,,
+fault patterns,3x3,1/16,uniform+hotspot,LaBFAR_N,LaBFAR,P99,9,pattern,16,40.63,26.88,55.87,3.845e-06,16,,,,
+fault patterns,3x3,1/16,uniform,LaBFAR_N,LaBFAR,THR,9,pattern,16,-0.33,-0.83,0.18,0.185,10,,,,
+fault patterns,3x3,1/16,hotspot,LaBFAR_N,LaBFAR,THR,9,pattern,16,-0.17,-0.54,0.21,0.3648,11,,,,
+fault patterns,3x3,1/16,uniform,LaBFAR_N,LaBFAR,LAT,9,pattern,16,15.14,9.05,21.57,5.747e-05,16,,,,
+fault patterns,3x3,1/16,hotspot,LaBFAR_N,LaBFAR,LAT,9,pattern,16,-0.16,-0.69,0.37,0.5257,7,,,,
+fault patterns,3x3,2/16,uniform+hotspot,LaBFAR_N,LaBFAR,THR,9,pattern,16,-0.26,-0.64,0.11,0.1539,11,,,,
+fault patterns,3x3,2/16,uniform+hotspot,LaBFAR_N,LaBFAR,LAT,9,pattern,16,5.59,2.49,8.79,0.001448,15,,,,
+fault patterns,3x3,2/16,uniform+hotspot,LaBFAR_N,LaBFAR,P99,9,pattern,16,30.32,14.68,48.1,0.0005024,14,,,,
+fault patterns,3x3,2/16,uniform,LaBFAR_N,LaBFAR,THR,9,pattern,16,-0.34,-0.83,0.14,0.1546,9,,,,
+fault patterns,3x3,2/16,hotspot,LaBFAR_N,LaBFAR,THR,9,pattern,16,-0.19,-0.79,0.42,0.52,8,,,,
+fault patterns,3x3,2/16,uniform,LaBFAR_N,LaBFAR,LAT,9,pattern,16,11.22,4.83,18.0,0.001634,15,,,,
+fault patterns,3x3,2/16,hotspot,LaBFAR_N,LaBFAR,LAT,9,pattern,16,0.25,-0.15,0.64,0.2026,9,,,,
+fault patterns,3x3,4/16,uniform+hotspot,LaBFAR_N,LaBFAR,THR,9,pattern,16,-0.41,-0.73,-0.08,0.01687,11,,,,
+fault patterns,3x3,4/16,uniform+hotspot,LaBFAR_N,LaBFAR,LAT,9,pattern,16,3.22,0.41,6.11,0.02731,13,,,,
+fault patterns,3x3,4/16,uniform+hotspot,LaBFAR_N,LaBFAR,P99,9,pattern,16,12.72,2.47,24.0,0.01725,12,,,,
+fault patterns,3x3,4/16,uniform,LaBFAR_N,LaBFAR,THR,9,pattern,16,-0.35,-0.88,0.19,0.1889,10,,,,
+fault patterns,3x3,4/16,hotspot,LaBFAR_N,LaBFAR,THR,9,pattern,16,-0.46,-0.78,-0.15,0.006565,12,,,,
+fault patterns,3x3,4/16,uniform,LaBFAR_N,LaBFAR,LAT,9,pattern,16,6.04,0.37,12.03,0.03813,11,,,,
+fault patterns,3x3,4/16,hotspot,LaBFAR_N,LaBFAR,LAT,9,pattern,16,0.48,-1.37,2.36,0.5928,12,,,,
+fault patterns,3x3,8/16,uniform+hotspot,LaBFAR_N,LaBFAR,THR,9,pattern,16,-0.13,-0.46,0.2,0.4111,9,,,,
+fault patterns,3x3,8/16,uniform+hotspot,LaBFAR_N,LaBFAR,LAT,9,pattern,16,1.99,-0.35,4.39,0.09089,12,,,,
+fault patterns,3x3,8/16,uniform+hotspot,LaBFAR_N,LaBFAR,P99,9,pattern,16,2.75,-3.7,9.62,0.3867,9,,,,
+fault patterns,3x3,8/16,uniform,LaBFAR_N,LaBFAR,THR,9,pattern,16,0.16,-0.41,0.73,0.5543,8,,,,
+fault patterns,3x3,8/16,hotspot,LaBFAR_N,LaBFAR,THR,9,pattern,16,-0.42,-1.13,0.29,0.2289,11,,,,
+fault patterns,3x3,8/16,uniform,LaBFAR_N,LaBFAR,LAT,9,pattern,16,3.84,0.88,6.9,0.01418,12,,,,
+fault patterns,3x3,8/16,hotspot,LaBFAR_N,LaBFAR,LAT,9,pattern,16,0.17,-2.23,2.63,0.8845,9,,,,
+fault patterns,4x4,1/16,uniform+hotspot,LaBFAR_N,LaBFAR,THR,9,pattern,16,-0.03,-0.36,0.3,0.8604,6,,,,
+fault patterns,4x4,1/16,uniform+hotspot,LaBFAR_N,LaBFAR,LAT,9,pattern,16,2.6,1.25,3.96,0.0008977,14,,,,
+fault patterns,4x4,1/16,uniform+hotspot,LaBFAR_N,LaBFAR,P99,9,pattern,16,14.11,6.58,22.17,0.0009044,14,,,,
+fault patterns,4x4,1/16,uniform,LaBFAR_N,LaBFAR,THR,9,pattern,16,-0.09,-0.61,0.43,0.7149,6,,,,
+fault patterns,4x4,1/16,hotspot,LaBFAR_N,LaBFAR,THR,9,pattern,16,0.04,-0.28,0.35,0.8123,7,,,,
+fault patterns,4x4,1/16,uniform,LaBFAR_N,LaBFAR,LAT,9,pattern,16,5.44,2.67,8.29,0.0007193,15,,,,
+fault patterns,4x4,1/16,hotspot,LaBFAR_N,LaBFAR,LAT,9,pattern,16,-0.17,-0.31,-0.02,0.02484,6,,,,
+fault patterns,4x4,2/16,uniform+hotspot,LaBFAR_N,LaBFAR,THR,9,pattern,16,-0.01,-0.23,0.21,0.9298,7,,,,
+fault patterns,4x4,2/16,uniform+hotspot,LaBFAR_N,LaBFAR,LAT,9,pattern,16,2.71,1.03,4.41,0.003442,14,,,,
+fault patterns,4x4,2/16,uniform+hotspot,LaBFAR_N,LaBFAR,P99,9,pattern,16,17.28,7.06,28.47,0.002027,15,,,,
+fault patterns,4x4,2/16,uniform,LaBFAR_N,LaBFAR,THR,9,pattern,16,0.05,-0.37,0.47,0.8058,9,,,,
+fault patterns,4x4,2/16,hotspot,LaBFAR_N,LaBFAR,THR,9,pattern,16,-0.07,-0.36,0.23,0.6364,8,,,,
+fault patterns,4x4,2/16,uniform,LaBFAR_N,LaBFAR,LAT,9,pattern,16,5.36,1.98,8.85,0.003873,14,,,,
+fault patterns,4x4,2/16,hotspot,LaBFAR_N,LaBFAR,LAT,9,pattern,16,0.12,-0.06,0.3,0.1755,10,,,,
+fault patterns,4x4,4/16,uniform+hotspot,LaBFAR_N,LaBFAR,THR,9,pattern,16,-0.04,-0.34,0.26,0.7832,8,,,,
+fault patterns,4x4,4/16,uniform+hotspot,LaBFAR_N,LaBFAR,LAT,9,pattern,16,2.9,1.08,4.75,0.003848,14,,,,
+fault patterns,4x4,4/16,uniform+hotspot,LaBFAR_N,LaBFAR,P99,9,pattern,16,10.92,1.63,21.06,0.02334,13,,,,
+fault patterns,4x4,4/16,uniform,LaBFAR_N,LaBFAR,THR,9,pattern,16,-0.04,-0.5,0.41,0.8383,8,,,,
+fault patterns,4x4,4/16,hotspot,LaBFAR_N,LaBFAR,THR,9,pattern,16,-0.03,-0.52,0.45,0.8824,7,,,,
+fault patterns,4x4,4/16,uniform,LaBFAR_N,LaBFAR,LAT,9,pattern,16,5.08,1.03,9.3,0.01685,12,,,,
+fault patterns,4x4,4/16,hotspot,LaBFAR_N,LaBFAR,LAT,9,pattern,16,0.76,-0.68,2.22,0.282,9,,,,
+fault patterns,4x4,8/16,uniform+hotspot,LaBFAR_N,LaBFAR,THR,9,pattern,16,-0.21,-0.57,0.15,0.2335,10,,,,
+fault patterns,4x4,8/16,uniform+hotspot,LaBFAR_N,LaBFAR,LAT,9,pattern,16,2.38,0.49,4.31,0.01666,13,,,,
+fault patterns,4x4,8/16,uniform+hotspot,LaBFAR_N,LaBFAR,P99,9,pattern,16,5.23,-1.78,12.74,0.1356,9,,,,
+fault patterns,4x4,8/16,uniform,LaBFAR_N,LaBFAR,THR,9,pattern,16,-0.21,-0.69,0.27,0.3604,10,,,,
+fault patterns,4x4,8/16,hotspot,LaBFAR_N,LaBFAR,THR,9,pattern,16,-0.21,-0.67,0.26,0.3611,9,,,,
+fault patterns,4x4,8/16,uniform,LaBFAR_N,LaBFAR,LAT,9,pattern,16,4.63,1.42,7.95,0.007403,13,,,,
+fault patterns,4x4,8/16,hotspot,LaBFAR_N,LaBFAR,LAT,9,pattern,16,0.18,-0.88,1.26,0.7213,11,,,,
+scenarios,2x2,north,uniform+f,LaBFAR_N,LaBFAR,THR,9,seed,10,-1.04,-1.53,-0.55,0.001026,,,,,
+scenarios,2x2,north,uniform+f,LaBFAR_N,best of six DeFT variants,THR,9,seed,10,7.83,7.12,8.55,9.388e-10,,,,,
+scenarios,2x2,north,uniform+f,LaBFAR,best of six DeFT variants,THR,9,seed,10,8.96,8.25,9.68,2.884e-10,,,,,
+scenarios,2x2,north,uniform+f,LaBFAR_T,best of six DeFT variants,THR,9,seed,10,8.96,8.25,9.68,2.884e-10,,,,,
+scenarios,2x2,north,uniform+f,LaBFAR_N,LaBFAR,LAT,9,seed,10,18.24,12.48,24.31,3.39e-05,,,,,
+scenarios,2x2,north,uniform+f,LaBFAR_N,best of six DeFT variants,LAT,9,seed,10,-15.46,-20.51,-10.1,0.0001641,,,,,
+scenarios,2x2,north,uniform+f,LaBFAR,best of six DeFT variants,LAT,9,seed,10,-28.51,-32.74,-24.02,5.604e-07,,,,,
+scenarios,2x2,north,uniform+f,LaBFAR_T,best of six DeFT variants,LAT,9,seed,10,-28.51,-32.74,-24.02,5.604e-07,,,,,
+scenarios,2x2,north,uniform+f,LaBFAR_N,LaBFAR,P99,9,seed,10,68.85,42.66,99.85,6.117e-05,,,,,
+scenarios,2x2,north,uniform+f,LaBFAR_N,best of six DeFT variants,P99,9,seed,10,-18.5,-29.8,-5.38,0.01273,,,,,
+scenarios,2x2,north,uniform+f,LaBFAR,best of six DeFT variants,P99,9,seed,10,-51.73,-58.41,-43.98,1.538e-06,,,,,
+scenarios,2x2,north,uniform+f,LaBFAR_T,best of six DeFT variants,P99,9,seed,10,-51.73,-58.41,-43.98,1.538e-06,,,,,
+scenarios,3x3,north,uniform+f,LaBFAR_N,LaBFAR,THR,9,seed,10,-0.81,-1.31,-0.31,0.005074,,,,,
+scenarios,3x3,north,uniform+f,LaBFAR_N,best of six DeFT variants,THR,9,seed,10,9.49,8.53,10.47,2.459e-09,,,,,
+scenarios,3x3,north,uniform+f,LaBFAR,best of six DeFT variants,THR,9,seed,10,10.39,9.53,11.25,3.687e-10,,,,,
+scenarios,3x3,north,uniform+f,LaBFAR_T,best of six DeFT variants,THR,9,seed,10,10.39,9.53,11.25,3.687e-10,,,,,
+scenarios,3x3,north,uniform+f,LaBFAR_N,LaBFAR,LAT,9,seed,10,5.91,4.88,6.95,3.222e-07,,,,,
+scenarios,3x3,north,uniform+f,LaBFAR_N,best of six DeFT variants,LAT,9,seed,10,-15.31,-20.24,-10.07,0.0001469,,,,,
+scenarios,3x3,north,uniform+f,LaBFAR,best of six DeFT variants,LAT,9,seed,10,-20.03,-24.93,-14.82,2.211e-05,,,,,
+scenarios,3x3,north,uniform+f,LaBFAR_T,best of six DeFT variants,LAT,9,seed,10,-20.03,-24.93,-14.82,2.211e-05,,,,,
+scenarios,3x3,north,uniform+f,LaBFAR_N,LaBFAR,P99,9,seed,10,23.71,17.58,30.17,5.614e-06,,,,,
+scenarios,3x3,north,uniform+f,LaBFAR_N,best of six DeFT variants,P99,9,seed,10,-32.28,-44.61,-17.22,0.001744,,,,,
+scenarios,3x3,north,uniform+f,LaBFAR,best of six DeFT variants,P99,9,seed,10,-45.26,-55.28,-33.0,8.418e-05,,,,,
+scenarios,3x3,north,uniform+f,LaBFAR_T,best of six DeFT variants,P99,9,seed,10,-45.26,-55.28,-33.0,8.418e-05,,,,,
+scenarios,4x4,north,uniform+f,LaBFAR_N,LaBFAR,THR,9,seed,10,-0.66,-1.3,-0.01,0.04705,,,,,
+scenarios,4x4,north,uniform+f,LaBFAR_N,best of six DeFT variants,THR,9,seed,10,14.78,14.1,15.46,1.667e-12,,,,,
+scenarios,4x4,north,uniform+f,LaBFAR,best of six DeFT variants,THR,9,seed,10,15.54,15.06,16.01,3.879e-14,,,,,
+scenarios,4x4,north,uniform+f,LaBFAR_T,best of six DeFT variants,THR,9,seed,10,15.54,15.06,16.01,3.879e-14,,,,,
+scenarios,4x4,north,uniform+f,LaBFAR_N,LaBFAR,LAT,9,seed,10,8.97,7.18,10.8,9.576e-07,,,,,
+scenarios,4x4,north,uniform+f,LaBFAR_N,best of six DeFT variants,LAT,9,seed,10,-27.97,-32.48,-23.16,1.126e-06,,,,,
+scenarios,4x4,north,uniform+f,LaBFAR,best of six DeFT variants,LAT,9,seed,10,-33.9,-38.01,-29.51,1.449e-07,,,,,
+scenarios,4x4,north,uniform+f,LaBFAR_T,best of six DeFT variants,LAT,9,seed,10,-33.9,-38.01,-29.51,1.449e-07,,,,,
+scenarios,4x4,north,uniform+f,LaBFAR_N,LaBFAR,P99,9,seed,10,36.32,25.5,48.06,1.385e-05,,,,,
+scenarios,4x4,north,uniform+f,LaBFAR_N,best of six DeFT variants,P99,9,seed,10,-57.54,-65.94,-47.08,1.026e-05,,,,,
+scenarios,4x4,north,uniform+f,LaBFAR,best of six DeFT variants,P99,9,seed,10,-68.85,-74.57,-61.85,3.874e-07,,,,,
+scenarios,4x4,north,uniform+f,LaBFAR_T,best of six DeFT variants,P99,9,seed,10,-68.85,-74.57,-61.85,3.874e-07,,,,,
+scenarios,2x2,north,hotspot+f,LaBFAR_N,LaBFAR,THR,9,seed,10,0.1,-0.53,0.73,0.7313,,,,,
+scenarios,2x2,north,hotspot+f,LaBFAR_N,best of six DeFT variants,THR,9,seed,10,2.22,1.54,2.91,4.193e-05,,,,,
+scenarios,2x2,north,hotspot+f,LaBFAR,best of six DeFT variants,THR,9,seed,10,2.12,1.41,2.84,7.848e-05,,,,,
+scenarios,2x2,north,hotspot+f,LaBFAR_T,best of six DeFT variants,THR,9,seed,10,1.49,0.67,2.31,0.002578,,,,,
+scenarios,2x2,north,hotspot+f,LaBFAR_N,LaBFAR,LAT,9,seed,10,0.61,-0.26,1.49,0.148,,,,,
+scenarios,2x2,north,hotspot+f,LaBFAR_N,best of six DeFT variants,LAT,9,seed,10,-3.38,-4.24,-2.51,1.16e-05,,,,,
+scenarios,2x2,north,hotspot+f,LaBFAR,best of six DeFT variants,LAT,9,seed,10,-3.96,-4.91,-3.01,6.837e-06,,,,,
+scenarios,2x2,north,hotspot+f,LaBFAR_T,best of six DeFT variants,LAT,9,seed,10,-3.54,-4.14,-2.93,4.093e-07,,,,,
+scenarios,2x2,north,hotspot+f,LaBFAR_N,LaBFAR,P99,9,seed,10,3.72,-1.03,8.69,0.1122,,,,,
+scenarios,2x2,north,hotspot+f,LaBFAR_N,best of six DeFT variants,P99,9,seed,10,-3.23,-7.96,1.73,0.1714,,,,,
+scenarios,2x2,north,hotspot+f,LaBFAR,best of six DeFT variants,P99,9,seed,10,-6.7,-10.12,-3.15,0.00231,,,,,
+scenarios,2x2,north,hotspot+f,LaBFAR_T,best of six DeFT variants,P99,9,seed,10,-5.76,-11.75,0.64,0.07151,,,,,
+scenarios,3x3,north,hotspot+f,LaBFAR_N,LaBFAR,THR,9,seed,10,-0.33,-0.9,0.25,0.2294,,,,,
+scenarios,3x3,north,hotspot+f,LaBFAR_N,best of six DeFT variants,THR,9,seed,10,2.89,1.99,3.8,4.335e-05,,,,,
+scenarios,3x3,north,hotspot+f,LaBFAR,best of six DeFT variants,THR,9,seed,10,3.23,2.27,4.2,2.928e-05,,,,,
+scenarios,3x3,north,hotspot+f,LaBFAR_T,best of six DeFT variants,THR,9,seed,10,2.81,1.61,4.01,0.0004593,,,,,
+scenarios,3x3,north,hotspot+f,LaBFAR_N,LaBFAR,LAT,9,seed,10,-0.14,-0.6,0.31,0.4921,,,,,
+scenarios,3x3,north,hotspot+f,LaBFAR_N,best of six DeFT variants,LAT,9,seed,10,-5.0,-5.51,-4.49,4.756e-09,,,,,
+scenarios,3x3,north,hotspot+f,LaBFAR,best of six DeFT variants,LAT,9,seed,10,-4.87,-5.37,-4.35,5.769e-09,,,,,
+scenarios,3x3,north,hotspot+f,LaBFAR_T,best of six DeFT variants,LAT,9,seed,10,-5.16,-5.63,-4.69,1.667e-09,,,,,
+scenarios,3x3,north,hotspot+f,LaBFAR_N,LaBFAR,P99,9,seed,10,-0.59,-2.9,1.78,0.5838,,,,,
+scenarios,3x3,north,hotspot+f,LaBFAR_N,best of six DeFT variants,P99,9,seed,10,-6.11,-9.64,-2.44,0.004764,,,,,
+scenarios,3x3,north,hotspot+f,LaBFAR,best of six DeFT variants,P99,9,seed,10,-5.56,-8.69,-2.31,0.004028,,,,,
+scenarios,3x3,north,hotspot+f,LaBFAR_T,best of six DeFT variants,P99,9,seed,10,-6.23,-10.09,-2.2,0.007141,,,,,
+scenarios,4x4,north,hotspot+f,LaBFAR_N,LaBFAR,THR,9,seed,10,0.09,-0.39,0.58,0.6756,,,,,
+scenarios,4x4,north,hotspot+f,LaBFAR_N,best of six DeFT variants,THR,9,seed,10,1.99,0.61,3.4,0.009591,,,,,
+scenarios,4x4,north,hotspot+f,LaBFAR,best of six DeFT variants,THR,9,seed,10,1.9,0.4,3.43,0.01867,,,,,
+scenarios,4x4,north,hotspot+f,LaBFAR_T,best of six DeFT variants,THR,9,seed,10,2.26,0.54,4.01,0.01531,,,,,
+scenarios,4x4,north,hotspot+f,LaBFAR_N,LaBFAR,LAT,9,seed,10,-0.28,-0.54,-0.03,0.0337,,,,,
+scenarios,4x4,north,hotspot+f,LaBFAR_N,best of six DeFT variants,LAT,9,seed,10,-4.38,-4.84,-3.91,6.312e-09,,,,,
+scenarios,4x4,north,hotspot+f,LaBFAR,best of six DeFT variants,LAT,9,seed,10,-4.11,-4.37,-3.85,6.284e-11,,,,,
+scenarios,4x4,north,hotspot+f,LaBFAR_T,best of six DeFT variants,LAT,9,seed,10,-4.16,-4.51,-3.8,9.722e-10,,,,,
+scenarios,4x4,north,hotspot+f,LaBFAR_N,LaBFAR,P99,9,seed,10,-1.28,-3.36,0.84,0.2024,,,,,
+scenarios,4x4,north,hotspot+f,LaBFAR_N,best of six DeFT variants,P99,9,seed,10,-7.81,-9.66,-5.92,8.019e-06,,,,,
+scenarios,4x4,north,hotspot+f,LaBFAR,best of six DeFT variants,P99,9,seed,10,-6.61,-8.95,-4.2,0.0001827,,,,,
+scenarios,4x4,north,hotspot+f,LaBFAR_T,best of six DeFT variants,P99,9,seed,10,-7.1,-8.76,-5.4,7.074e-06,,,,,
+scenarios,2x2,north,uniform+f+hotspot+f,LaBFAR_N,LaBFAR,THR,9,seed,10,-0.47,-0.96,0.02,0.05863,,,,,
+scenarios,2x2,north,uniform+f+hotspot+f,LaBFAR_N,best of six DeFT variants,THR,9,seed,10,4.99,4.51,5.47,1.645e-09,,,,,
+scenarios,2x2,north,uniform+f+hotspot+f,LaBFAR,best of six DeFT variants,THR,9,seed,10,5.49,5.05,5.92,3.123e-10,,,,,
+scenarios,2x2,north,uniform+f+hotspot+f,LaBFAR_T,best of six DeFT variants,THR,9,seed,10,5.16,4.53,5.79,1.346e-08,,,,,
+scenarios,2x2,north,uniform+f+hotspot+f,LaBFAR_N,LaBFAR,LAT,9,seed,10,9.07,6.37,11.84,2.627e-05,,,,,
+scenarios,2x2,north,uniform+f+hotspot+f,LaBFAR_N,best of six DeFT variants,LAT,9,seed,10,-9.62,-12.49,-6.67,5.614e-05,,,,,
+scenarios,2x2,north,uniform+f+hotspot+f,LaBFAR,best of six DeFT variants,LAT,9,seed,10,-17.14,-19.53,-14.67,1.509e-07,,,,,
+scenarios,2x2,north,uniform+f+hotspot+f,LaBFAR_T,best of six DeFT variants,LAT,9,seed,10,-16.96,-19.5,-14.33,2.774e-07,,,,,
+scenarios,2x2,north,uniform+f+hotspot+f,LaBFAR_N,LaBFAR,P99,9,seed,10,32.33,21.0,44.73,5.817e-05,,,,,
+scenarios,2x2,north,uniform+f+hotspot+f,LaBFAR_N,best of six DeFT variants,P99,9,seed,10,-11.19,-18.2,-3.59,0.00973,,,,,
+scenarios,2x2,north,uniform+f+hotspot+f,LaBFAR,best of six DeFT variants,P99,9,seed,10,-32.89,-37.02,-28.5,1.793e-07,,,,,
+scenarios,2x2,north,uniform+f+hotspot+f,LaBFAR_T,best of six DeFT variants,P99,9,seed,10,-32.55,-36.92,-27.89,3.14e-07,,,,,
+scenarios,3x3,north,uniform+f+hotspot+f,LaBFAR_N,LaBFAR,THR,9,seed,10,-0.57,-0.93,-0.21,0.006242,,,,,
+scenarios,3x3,north,uniform+f+hotspot+f,LaBFAR_N,best of six DeFT variants,THR,9,seed,10,6.14,5.59,6.7,9.837e-10,,,,,
+scenarios,3x3,north,uniform+f+hotspot+f,LaBFAR,best of six DeFT variants,THR,9,seed,10,6.75,6.19,7.31,4.307e-10,,,,,
+scenarios,3x3,north,uniform+f+hotspot+f,LaBFAR_T,best of six DeFT variants,THR,9,seed,10,6.53,5.89,7.18,2.083e-09,,,,,
+scenarios,3x3,north,uniform+f+hotspot+f,LaBFAR_N,LaBFAR,LAT,9,seed,10,2.84,2.43,3.25,7.244e-08,,,,,
+scenarios,3x3,north,uniform+f+hotspot+f,LaBFAR_N,best of six DeFT variants,LAT,9,seed,10,-10.3,-13.0,-7.52,2.074e-05,,,,,
+scenarios,3x3,north,uniform+f+hotspot+f,LaBFAR,best of six DeFT variants,LAT,9,seed,10,-12.78,-15.46,-10.01,3.892e-06,,,,,
+scenarios,3x3,north,uniform+f+hotspot+f,LaBFAR_T,best of six DeFT variants,LAT,9,seed,10,-12.91,-15.7,-10.04,4.941e-06,,,,,
+scenarios,3x3,north,uniform+f+hotspot+f,LaBFAR_N,LaBFAR,P99,9,seed,10,10.9,7.7,14.19,2.196e-05,,,,,
+scenarios,3x3,north,uniform+f+hotspot+f,LaBFAR_N,best of six DeFT variants,P99,9,seed,10,-20.26,-28.24,-11.41,0.0008925,,,,,
+scenarios,3x3,north,uniform+f+hotspot+f,LaBFAR,best of six DeFT variants,P99,9,seed,10,-28.1,-34.96,-20.52,3.906e-05,,,,,
+scenarios,3x3,north,uniform+f+hotspot+f,LaBFAR_T,best of six DeFT variants,P99,9,seed,10,-28.36,-35.4,-20.54,4.63e-05,,,,,
+scenarios,4x4,north,uniform+f+hotspot+f,LaBFAR_N,LaBFAR,THR,9,seed,10,-0.28,-0.64,0.08,0.1104,,,,,
+scenarios,4x4,north,uniform+f+hotspot+f,LaBFAR_N,best of six DeFT variants,THR,9,seed,10,8.2,7.3,9.1,5.164e-09,,,,,
+scenarios,4x4,north,uniform+f+hotspot+f,LaBFAR,best of six DeFT variants,THR,9,seed,10,8.5,7.64,9.38,2.669e-09,,,,,
+scenarios,4x4,north,uniform+f+hotspot+f,LaBFAR_T,best of six DeFT variants,THR,9,seed,10,8.7,7.71,9.69,6.746e-09,,,,,
+scenarios,4x4,north,uniform+f+hotspot+f,LaBFAR_N,LaBFAR,LAT,9,seed,10,4.24,3.37,5.12,1.437e-06,,,,,
+scenarios,4x4,north,uniform+f+hotspot+f,LaBFAR_N,best of six DeFT variants,LAT,9,seed,10,-17.01,-19.64,-14.29,3.682e-07,,,,,
+scenarios,4x4,north,uniform+f+hotspot+f,LaBFAR,best of six DeFT variants,LAT,9,seed,10,-20.39,-22.89,-17.8,5.929e-08,,,,,
+scenarios,4x4,north,uniform+f+hotspot+f,LaBFAR_T,best of six DeFT variants,LAT,9,seed,10,-20.41,-22.88,-17.85,5.43e-08,,,,,
+scenarios,4x4,north,uniform+f+hotspot+f,LaBFAR_N,LaBFAR,P99,9,seed,10,16.0,10.89,21.35,3.901e-05,,,,,
+scenarios,4x4,north,uniform+f+hotspot+f,LaBFAR_N,best of six DeFT variants,P99,9,seed,10,-37.44,-44.0,-30.1,5.161e-06,,,,,
+scenarios,4x4,north,uniform+f+hotspot+f,LaBFAR,best of six DeFT variants,P99,9,seed,10,-46.07,-51.28,-40.29,2.417e-07,,,,,
+scenarios,4x4,north,uniform+f+hotspot+f,LaBFAR_T,best of six DeFT variants,P99,9,seed,10,-46.21,-51.11,-40.81,1.363e-07,,,,,
+fault patterns,2x2,1/16,uniform+hotspot,LaBFAR_N,best of six DeFT variants,THR,9,pattern,16,2.17,1.5,2.84,4.671e-06,2,,,,
+fault patterns,2x2,1/16,uniform,LaBFAR_N,best of six DeFT variants,THR,9,pattern,16,3.46,2.47,4.47,1.859e-06,0,,,,
+fault patterns,2x2,1/16,hotspot,LaBFAR_N,best of six DeFT variants,THR,9,pattern,16,0.89,0.01,1.78,0.04715,2,,,,
+fault patterns,2x2,1/16,uniform+hotspot,LaBFAR,best of six DeFT variants,THR,9,pattern,16,2.43,1.85,3.01,1.837e-07,1,,,,
+fault patterns,2x2,1/16,uniform+hotspot,LaBFAR_T,best of six DeFT variants,THR,9,pattern,16,2.71,2.17,3.25,1.623e-08,0,,,,
+fault patterns,2x2,1/16,uniform+hotspot,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,16,-1.45,-4.73,1.94,0.3725,7,,,,
+fault patterns,2x2,1/16,uniform,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,16,0.82,-5.49,7.55,0.7907,9,,,,
+fault patterns,2x2,1/16,hotspot,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,16,-3.67,-4.85,-2.47,1.09e-05,1,,,,
+fault patterns,2x2,1/16,uniform+hotspot,LaBFAR,best of six DeFT variants,LAT,9,pattern,16,-15.56,-18.35,-12.67,2.019e-08,0,,,,
+fault patterns,2x2,1/16,uniform+hotspot,LaBFAR_T,best of six DeFT variants,LAT,9,pattern,16,-15.87,-18.64,-13.0,1.433e-08,0,,,,
+fault patterns,2x2,1/16,uniform+hotspot,LaBFAR_N,best of six DeFT variants,P99,9,pattern,16,35.47,22.03,50.4,1.724e-05,14,,,,
+fault patterns,2x2,1/16,uniform,LaBFAR_N,best of six DeFT variants,P99,9,pattern,16,101.13,66.73,142.64,9.456e-07,15,,,,
+fault patterns,2x2,1/16,hotspot,LaBFAR_N,best of six DeFT variants,P99,9,pattern,16,-8.75,-13.38,-3.88,0.001913,3,,,,
+fault patterns,2x2,1/16,uniform+hotspot,LaBFAR,best of six DeFT variants,P99,9,pattern,16,-26.92,-30.54,-23.12,1.19e-09,0,,,,
+fault patterns,2x2,1/16,uniform+hotspot,LaBFAR_T,best of six DeFT variants,P99,9,pattern,16,-28.81,-32.36,-25.07,4.392e-10,0,,,,
+fault patterns,2x2,2/16,uniform+hotspot,LaBFAR_N,best of six DeFT variants,THR,9,pattern,16,1.09,0.01,2.19,0.0486,5,,,,
+fault patterns,2x2,2/16,uniform,LaBFAR_N,best of six DeFT variants,THR,9,pattern,16,2.46,1.22,3.71,0.0006863,3,,,,
+fault patterns,2x2,2/16,hotspot,LaBFAR_N,best of six DeFT variants,THR,9,pattern,16,-0.25,-1.67,1.18,0.7086,9,,,,
+fault patterns,2x2,2/16,uniform+hotspot,LaBFAR,best of six DeFT variants,THR,9,pattern,16,1.98,1.13,2.84,0.0001589,2,,,,
+fault patterns,2x2,2/16,uniform+hotspot,LaBFAR_T,best of six DeFT variants,THR,9,pattern,16,2.49,1.9,3.08,1.673e-07,0,,,,
+fault patterns,2x2,2/16,uniform+hotspot,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,16,-0.09,-5.32,5.42,0.9717,8,,,,
+fault patterns,2x2,2/16,uniform,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,16,2.12,-7.83,13.15,0.6689,8,,,,
+fault patterns,2x2,2/16,hotspot,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,16,-2.25,-3.69,-0.8,0.00497,1,,,,
+fault patterns,2x2,2/16,uniform+hotspot,LaBFAR,best of six DeFT variants,LAT,9,pattern,16,-14.51,-17.3,-11.62,4.651e-08,0,,,,
+fault patterns,2x2,2/16,uniform+hotspot,LaBFAR_T,best of six DeFT variants,LAT,9,pattern,16,-14.65,-17.42,-11.79,3.67e-08,0,,,,
+fault patterns,2x2,2/16,uniform+hotspot,LaBFAR_N,best of six DeFT variants,P99,9,pattern,16,25.4,10.77,41.96,0.001455,14,,,,
+fault patterns,2x2,2/16,uniform,LaBFAR_N,best of six DeFT variants,P99,9,pattern,16,62.54,29.97,103.27,0.000327,15,,,,
+fault patterns,2x2,2/16,hotspot,LaBFAR_N,best of six DeFT variants,P99,9,pattern,16,-3.25,-8.04,1.79,0.1853,8,,,,
+fault patterns,2x2,2/16,uniform+hotspot,LaBFAR,best of six DeFT variants,P99,9,pattern,16,-25.34,-30.84,-19.4,7e-07,0,,,,
+fault patterns,2x2,2/16,uniform+hotspot,LaBFAR_T,best of six DeFT variants,P99,9,pattern,16,-25.84,-31.42,-19.81,6.791e-07,0,,,,
+fault patterns,2x2,4/16,uniform+hotspot,LaBFAR_N,best of six DeFT variants,THR,9,pattern,16,0.86,-0.07,1.81,0.06756,4,,,,
+fault patterns,2x2,4/16,uniform,LaBFAR_N,best of six DeFT variants,THR,9,pattern,16,1.75,0.36,3.17,0.01705,4,,,,
+fault patterns,2x2,4/16,hotspot,LaBFAR_N,best of six DeFT variants,THR,9,pattern,16,-0.02,-1.26,1.24,0.9731,7,,,,
+fault patterns,2x2,4/16,uniform+hotspot,LaBFAR,best of six DeFT variants,THR,9,pattern,16,1.09,0.35,1.84,0.006843,3,,,,
+fault patterns,2x2,4/16,uniform+hotspot,LaBFAR_T,best of six DeFT variants,THR,9,pattern,16,1.64,0.75,2.54,0.001273,3,,,,
+fault patterns,2x2,4/16,uniform+hotspot,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,16,-3.3,-8.53,2.23,0.2174,6,,,,
+fault patterns,2x2,4/16,uniform,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,16,-5.77,-14.51,3.88,0.2134,5,,,,
+fault patterns,2x2,4/16,hotspot,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,16,-0.77,-2.92,1.42,0.4612,4,,,,
+fault patterns,2x2,4/16,uniform+hotspot,LaBFAR,best of six DeFT variants,LAT,9,pattern,16,-13.77,-17.19,-10.2,1.194e-06,0,,,,
+fault patterns,2x2,4/16,uniform+hotspot,LaBFAR_T,best of six DeFT variants,LAT,9,pattern,16,-13.95,-17.38,-10.37,1.076e-06,0,,,,
+fault patterns,2x2,4/16,uniform+hotspot,LaBFAR_N,best of six DeFT variants,P99,9,pattern,16,12.07,-2.79,29.21,0.1083,9,,,,
+fault patterns,2x2,4/16,uniform,LaBFAR_N,best of six DeFT variants,P99,9,pattern,16,20.1,-4.04,50.31,0.1023,9,,,,
+fault patterns,2x2,4/16,hotspot,LaBFAR_N,best of six DeFT variants,P99,9,pattern,16,4.58,-5.47,15.7,0.3599,7,,,,
+fault patterns,2x2,4/16,uniform+hotspot,LaBFAR,best of six DeFT variants,P99,9,pattern,16,-22.35,-26.76,-17.66,1.48e-07,0,,,,
+fault patterns,2x2,4/16,uniform+hotspot,LaBFAR_T,best of six DeFT variants,P99,9,pattern,16,-22.77,-27.11,-18.16,9.692e-08,0,,,,
+fault patterns,2x2,8/16,uniform+hotspot,LaBFAR_N,best of six DeFT variants,THR,9,pattern,16,-0.07,-0.72,0.59,0.8275,9,,,,
+fault patterns,2x2,8/16,uniform,LaBFAR_N,best of six DeFT variants,THR,9,pattern,16,0.32,-0.62,1.27,0.4791,12,,,,
+fault patterns,2x2,8/16,hotspot,LaBFAR_N,best of six DeFT variants,THR,9,pattern,16,-0.46,-1.11,0.2,0.1574,11,,,,
+fault patterns,2x2,8/16,uniform+hotspot,LaBFAR,best of six DeFT variants,THR,9,pattern,16,0.18,-0.58,0.95,0.6153,9,,,,
+fault patterns,2x2,8/16,uniform+hotspot,LaBFAR_T,best of six DeFT variants,THR,9,pattern,16,0.12,-0.61,0.85,0.7322,9,,,,
+fault patterns,2x2,8/16,uniform+hotspot,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,16,0.67,-2.78,4.25,0.6884,12,,,,
+fault patterns,2x2,8/16,uniform,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,16,0.48,-5.18,6.48,0.8629,10,,,,
+fault patterns,2x2,8/16,hotspot,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,16,0.87,-1.57,3.36,0.4635,8,,,,
+fault patterns,2x2,8/16,uniform+hotspot,LaBFAR,best of six DeFT variants,LAT,9,pattern,16,-4.05,-8.49,0.61,0.08285,5,,,,
+fault patterns,2x2,8/16,uniform+hotspot,LaBFAR_T,best of six DeFT variants,LAT,9,pattern,16,-3.71,-8.29,1.1,0.1189,7,,,,
+fault patterns,2x2,8/16,uniform+hotspot,LaBFAR_N,best of six DeFT variants,P99,9,pattern,16,8.63,0.64,17.25,0.03557,12,,,,
+fault patterns,2x2,8/16,uniform,LaBFAR_N,best of six DeFT variants,P99,9,pattern,16,9.19,-0.91,20.31,0.07268,10,,,,
+fault patterns,2x2,8/16,hotspot,LaBFAR_N,best of six DeFT variants,P99,9,pattern,16,8.08,-0.76,17.7,0.07139,10,,,,
+fault patterns,2x2,8/16,uniform+hotspot,LaBFAR,best of six DeFT variants,P99,9,pattern,16,-5.03,-14.77,5.84,0.3264,9,,,,
+fault patterns,2x2,8/16,uniform+hotspot,LaBFAR_T,best of six DeFT variants,P99,9,pattern,16,-4.05,-14.24,7.35,0.4444,9,,,,
+fault patterns,2x2,all shares,uniform+hotspot,LaBFAR_N,best of six DeFT variants,THR,9,pattern,64,1.01,0.57,1.45,2.077e-05,20,,,,
+fault patterns,2x2,all shares,uniform,LaBFAR_N,best of six DeFT variants,THR,9,pattern,64,1.99,1.39,2.6,8.395e-09,19,,,,
+fault patterns,2x2,all shares,hotspot,LaBFAR_N,best of six DeFT variants,THR,9,pattern,64,0.04,-0.48,0.56,0.8834,29,,,,
+fault patterns,2x2,all shares,uniform+hotspot,LaBFAR,best of six DeFT variants,THR,9,pattern,64,1.42,1.01,1.82,1.512e-09,15,,,,
+fault patterns,2x2,all shares,uniform+hotspot,LaBFAR_T,best of six DeFT variants,THR,9,pattern,64,1.73,1.32,2.15,4.818e-12,12,,,,
+fault patterns,2x2,all shares,uniform+hotspot,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,64,-1.05,-3.13,1.07,0.3227,33,,,,
+fault patterns,2x2,all shares,uniform,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,64,-0.63,-4.41,3.29,0.7441,32,,,,
+fault patterns,2x2,all shares,hotspot,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,64,-1.47,-2.42,-0.51,0.003322,14,,,,
+fault patterns,2x2,all shares,uniform+hotspot,LaBFAR,best of six DeFT variants,LAT,9,pattern,64,-12.09,-14.0,-10.13,2.078e-17,5,,,,
+fault patterns,2x2,all shares,uniform+hotspot,LaBFAR_T,best of six DeFT variants,LAT,9,pattern,64,-12.17,-14.13,-10.17,4.225e-17,7,,,,
+fault patterns,2x2,all shares,uniform+hotspot,LaBFAR_N,best of six DeFT variants,P99,9,pattern,64,19.92,13.29,26.94,2.354e-08,49,,,,
+fault patterns,2x2,all shares,uniform,LaBFAR_N,best of six DeFT variants,P99,9,pattern,64,43.89,29.37,60.05,3.884e-09,49,,,,
+fault patterns,2x2,all shares,hotspot,LaBFAR_N,best of six DeFT variants,P99,9,pattern,64,-0.06,-3.81,3.85,0.977,28,,,,
+fault patterns,2x2,all shares,uniform+hotspot,LaBFAR,best of six DeFT variants,P99,9,pattern,64,-20.35,-23.77,-16.79,2.861e-15,9,,,,
+fault patterns,2x2,all shares,uniform+hotspot,LaBFAR_T,best of six DeFT variants,P99,9,pattern,64,-20.91,-24.48,-17.17,6.958e-15,9,,,,
+fault patterns,3x3,1/16,uniform+hotspot,LaBFAR_N,best of six DeFT variants,THR,9,pattern,16,5.1,4.73,5.46,5.62e-15,0,,,,
+fault patterns,3x3,1/16,uniform,LaBFAR_N,best of six DeFT variants,THR,9,pattern,16,8.45,7.35,9.56,3.416e-11,0,,,,
+fault patterns,3x3,1/16,hotspot,LaBFAR_N,best of six DeFT variants,THR,9,pattern,16,1.85,1.1,2.6,8.393e-05,2,,,,
+fault patterns,3x3,1/16,uniform+hotspot,LaBFAR,best of six DeFT variants,THR,9,pattern,16,5.36,4.92,5.79,4.122e-14,0,,,,
+fault patterns,3x3,1/16,uniform+hotspot,LaBFAR_T,best of six DeFT variants,THR,9,pattern,16,5.41,4.96,5.86,5.95e-14,0,,,,
+fault patterns,3x3,1/16,uniform+hotspot,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,16,-11.86,-13.79,-9.88,3.621e-09,0,,,,
+fault patterns,3x3,1/16,uniform,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,16,-17.01,-20.79,-13.04,4.016e-07,0,,,,
+fault patterns,3x3,1/16,hotspot,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,16,-6.39,-7.09,-5.68,8.983e-12,0,,,,
+fault patterns,3x3,1/16,uniform+hotspot,LaBFAR,best of six DeFT variants,LAT,9,pattern,16,-17.79,-19.93,-15.6,8.905e-11,0,,,,
+fault patterns,3x3,1/16,uniform+hotspot,LaBFAR_T,best of six DeFT variants,LAT,9,pattern,16,-17.83,-19.96,-15.65,8.023e-11,0,,,,
+fault patterns,3x3,1/16,uniform+hotspot,LaBFAR_N,best of six DeFT variants,P99,9,pattern,16,-8.71,-16.24,-0.51,0.03929,5,,,,
+fault patterns,3x3,1/16,uniform,LaBFAR_N,best of six DeFT variants,P99,9,pattern,16,-8.09,-22.83,9.47,0.3202,8,,,,
+fault patterns,3x3,1/16,hotspot,LaBFAR_N,best of six DeFT variants,P99,9,pattern,16,-9.34,-11.93,-6.66,3.138e-06,0,,,,
+fault patterns,3x3,1/16,uniform+hotspot,LaBFAR,best of six DeFT variants,P99,9,pattern,16,-35.09,-38.5,-31.49,3.102e-11,0,,,,
+fault patterns,3x3,1/16,uniform+hotspot,LaBFAR_T,best of six DeFT variants,P99,9,pattern,16,-35.06,-38.42,-31.51,2.547e-11,0,,,,
+fault patterns,3x3,2/16,uniform+hotspot,LaBFAR_N,best of six DeFT variants,THR,9,pattern,16,4.13,2.94,5.33,1.922e-06,0,,,,
+fault patterns,3x3,2/16,uniform,LaBFAR_N,best of six DeFT variants,THR,9,pattern,16,6.21,3.72,8.76,7.13e-05,2,,,,
+fault patterns,3x3,2/16,hotspot,LaBFAR_N,best of six DeFT variants,THR,9,pattern,16,2.08,1.63,2.54,5.877e-08,0,,,,
+fault patterns,3x3,2/16,uniform+hotspot,LaBFAR,best of six DeFT variants,THR,9,pattern,16,4.4,3.2,5.62,9.838e-07,0,,,,
+fault patterns,3x3,2/16,uniform+hotspot,LaBFAR_T,best of six DeFT variants,THR,9,pattern,16,4.39,3.22,5.58,7.544e-07,0,,,,
+fault patterns,3x3,2/16,uniform+hotspot,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,16,-11.7,-14.74,-8.55,1.713e-06,0,,,,
+fault patterns,3x3,2/16,uniform,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,16,-17.29,-22.98,-11.18,4.402e-05,1,,,,
+fault patterns,3x3,2/16,hotspot,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,16,-5.74,-6.23,-5.24,2.376e-13,0,,,,
+fault patterns,3x3,2/16,uniform+hotspot,LaBFAR,best of six DeFT variants,LAT,9,pattern,16,-16.38,-20.18,-12.39,6.486e-07,0,,,,
+fault patterns,3x3,2/16,uniform+hotspot,LaBFAR_T,best of six DeFT variants,LAT,9,pattern,16,-16.41,-20.22,-12.41,6.462e-07,0,,,,
+fault patterns,3x3,2/16,uniform+hotspot,LaBFAR_N,best of six DeFT variants,P99,9,pattern,16,-11.01,-21.0,0.24,0.05417,4,,,,
+fault patterns,3x3,2/16,uniform,LaBFAR_N,best of six DeFT variants,P99,9,pattern,16,-14.14,-32.69,9.51,0.2016,5,,,,
+fault patterns,3x3,2/16,hotspot,LaBFAR_N,best of six DeFT variants,P99,9,pattern,16,-7.77,-10.52,-4.93,4.322e-05,0,,,,
+fault patterns,3x3,2/16,uniform+hotspot,LaBFAR,best of six DeFT variants,P99,9,pattern,16,-31.72,-38.71,-23.93,1.794e-06,0,,,,
+fault patterns,3x3,2/16,uniform+hotspot,LaBFAR_T,best of six DeFT variants,P99,9,pattern,16,-31.72,-38.8,-23.83,2.091e-06,0,,,,
+fault patterns,3x3,4/16,uniform+hotspot,LaBFAR_N,best of six DeFT variants,THR,9,pattern,16,2.57,1.53,3.62,8.762e-05,1,,,,
+fault patterns,3x3,4/16,uniform,LaBFAR_N,best of six DeFT variants,THR,9,pattern,16,3.66,1.83,5.52,0.0006304,1,,,,
+fault patterns,3x3,4/16,hotspot,LaBFAR_N,best of six DeFT variants,THR,9,pattern,16,1.48,0.57,2.41,0.00344,4,,,,
+fault patterns,3x3,4/16,uniform+hotspot,LaBFAR,best of six DeFT variants,THR,9,pattern,16,2.98,1.99,3.99,1.116e-05,0,,,,
+fault patterns,3x3,4/16,uniform+hotspot,LaBFAR_T,best of six DeFT variants,THR,9,pattern,16,3.09,2.13,4.05,4.602e-06,0,,,,
+fault patterns,3x3,4/16,uniform+hotspot,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,16,-12.31,-15.69,-8.8,3.479e-06,0,,,,
+fault patterns,3x3,4/16,uniform,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,16,-18.5,-24.27,-12.3,2.7e-05,0,,,,
+fault patterns,3x3,4/16,hotspot,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,16,-5.65,-7.16,-4.12,1.341e-06,0,,,,
+fault patterns,3x3,4/16,uniform+hotspot,LaBFAR,best of six DeFT variants,LAT,9,pattern,16,-15.05,-19.18,-10.71,4.462e-06,0,,,,
+fault patterns,3x3,4/16,uniform+hotspot,LaBFAR_T,best of six DeFT variants,LAT,9,pattern,16,-15.09,-19.24,-10.72,4.625e-06,1,,,,
+fault patterns,3x3,4/16,uniform+hotspot,LaBFAR_N,best of six DeFT variants,P99,9,pattern,16,-21.91,-30.63,-12.09,0.0004657,1,,,,
+fault patterns,3x3,4/16,uniform,LaBFAR_N,best of six DeFT variants,P99,9,pattern,16,-32.54,-46.0,-15.73,0.001849,1,,,,
+fault patterns,3x3,4/16,hotspot,LaBFAR_N,best of six DeFT variants,P99,9,pattern,16,-9.61,-14.15,-4.82,0.0008161,1,,,,
+fault patterns,3x3,4/16,uniform+hotspot,LaBFAR,best of six DeFT variants,P99,9,pattern,16,-30.72,-40.26,-19.67,9.149e-05,2,,,,
+fault patterns,3x3,4/16,uniform+hotspot,LaBFAR_T,best of six DeFT variants,P99,9,pattern,16,-30.66,-40.27,-19.52,0.0001004,1,,,,
+fault patterns,3x3,8/16,uniform+hotspot,LaBFAR_N,best of six DeFT variants,THR,9,pattern,16,0.77,0.24,1.29,0.006913,4,,,,
+fault patterns,3x3,8/16,uniform,LaBFAR_N,best of six DeFT variants,THR,9,pattern,16,0.69,0.15,1.23,0.01587,4,,,,
+fault patterns,3x3,8/16,hotspot,LaBFAR_N,best of six DeFT variants,THR,9,pattern,16,0.85,-0.08,1.78,0.0693,5,,,,
+fault patterns,3x3,8/16,uniform+hotspot,LaBFAR,best of six DeFT variants,THR,9,pattern,16,0.9,0.24,1.56,0.01074,3,,,,
+fault patterns,3x3,8/16,uniform+hotspot,LaBFAR_T,best of six DeFT variants,THR,9,pattern,16,0.98,0.28,1.68,0.009239,2,,,,
+fault patterns,3x3,8/16,uniform+hotspot,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,16,-4.05,-6.27,-1.78,0.001861,3,,,,
+fault patterns,3x3,8/16,uniform,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,16,-4.72,-7.52,-1.83,0.003542,3,,,,
+fault patterns,3x3,8/16,hotspot,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,16,-3.38,-6.13,-0.55,0.02273,4,,,,
+fault patterns,3x3,8/16,uniform+hotspot,LaBFAR,best of six DeFT variants,LAT,9,pattern,16,-5.92,-8.86,-2.89,0.0009424,2,,,,
+fault patterns,3x3,8/16,uniform+hotspot,LaBFAR_T,best of six DeFT variants,LAT,9,pattern,16,-6.09,-8.97,-3.13,0.0006107,2,,,,
+fault patterns,3x3,8/16,uniform+hotspot,LaBFAR_N,best of six DeFT variants,P99,9,pattern,16,-6.72,-12.92,-0.07,0.04788,6,,,,
+fault patterns,3x3,8/16,uniform,LaBFAR_N,best of six DeFT variants,P99,9,pattern,16,-4.5,-14.18,6.26,0.3725,6,,,,
+fault patterns,3x3,8/16,hotspot,LaBFAR_N,best of six DeFT variants,P99,9,pattern,16,-8.89,-16.98,-0.0,0.04992,4,,,,
+fault patterns,3x3,8/16,uniform+hotspot,LaBFAR,best of six DeFT variants,P99,9,pattern,16,-9.21,-16.06,-1.82,0.01894,3,,,,
+fault patterns,3x3,8/16,uniform+hotspot,LaBFAR_T,best of six DeFT variants,P99,9,pattern,16,-10.19,-16.82,-3.03,0.009241,2,,,,
+fault patterns,3x3,all shares,uniform+hotspot,LaBFAR_N,best of six DeFT variants,THR,9,pattern,64,3.13,2.56,3.7,1.567e-16,5,,,,
+fault patterns,3x3,all shares,uniform,LaBFAR_N,best of six DeFT variants,THR,9,pattern,64,4.71,3.66,5.77,3.908e-13,7,,,,
+fault patterns,3x3,all shares,hotspot,LaBFAR_N,best of six DeFT variants,THR,9,pattern,64,1.56,1.19,1.94,9.728e-12,11,,,,
+fault patterns,3x3,all shares,uniform+hotspot,LaBFAR,best of six DeFT variants,THR,9,pattern,64,3.4,2.81,3.98,1.279e-17,3,,,,
+fault patterns,3x3,all shares,uniform+hotspot,LaBFAR_T,best of six DeFT variants,THR,9,pattern,64,3.45,2.88,4.03,3.425e-18,2,,,,
+fault patterns,3x3,all shares,uniform+hotspot,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,64,-10.04,-11.56,-8.5,1.152e-18,3,,,,
+fault patterns,3x3,all shares,uniform,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,64,-14.55,-17.16,-11.86,7.472e-15,4,,,,
+fault patterns,3x3,all shares,hotspot,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,64,-5.3,-6.09,-4.5,2.11e-19,4,,,,
+fault patterns,3x3,all shares,uniform+hotspot,LaBFAR,best of six DeFT variants,LAT,9,pattern,64,-13.9,-15.82,-11.94,6.221e-20,2,,,,
+fault patterns,3x3,all shares,uniform+hotspot,LaBFAR_T,best of six DeFT variants,LAT,9,pattern,64,-13.97,-15.88,-12.02,3.945e-20,3,,,,
+fault patterns,3x3,all shares,uniform+hotspot,LaBFAR_N,best of six DeFT variants,P99,9,pattern,64,-12.29,-16.5,-7.88,1.374e-06,16,,,,
+fault patterns,3x3,all shares,uniform,LaBFAR_N,best of six DeFT variants,P99,9,pattern,64,-15.56,-23.22,-7.14,0.0007248,20,,,,
+fault patterns,3x3,all shares,hotspot,LaBFAR_N,best of six DeFT variants,P99,9,pattern,64,-8.9,-11.26,-6.48,1.321e-09,5,,,,
+fault patterns,3x3,all shares,uniform+hotspot,LaBFAR,best of six DeFT variants,P99,9,pattern,64,-27.34,-31.4,-23.03,1.932e-16,5,,,,
+fault patterns,3x3,all shares,uniform+hotspot,LaBFAR_T,best of six DeFT variants,P99,9,pattern,64,-27.51,-31.53,-23.26,9.41e-17,3,,,,
+fault patterns,4x4,1/16,uniform+hotspot,LaBFAR_N,best of six DeFT variants,THR,9,pattern,16,8.44,7.04,9.86,1.05e-09,0,,,,
+fault patterns,4x4,1/16,uniform,LaBFAR_N,best of six DeFT variants,THR,9,pattern,16,14.0,11.27,16.79,7.505e-09,0,,,,
+fault patterns,4x4,1/16,hotspot,LaBFAR_N,best of six DeFT variants,THR,9,pattern,16,3.15,2.68,3.63,3.648e-10,0,,,,
+fault patterns,4x4,1/16,uniform+hotspot,LaBFAR,best of six DeFT variants,THR,9,pattern,16,8.47,7.05,9.91,1.255e-09,0,,,,
+fault patterns,4x4,1/16,uniform+hotspot,LaBFAR_T,best of six DeFT variants,THR,9,pattern,16,8.46,7.04,9.89,1.205e-09,0,,,,
+fault patterns,4x4,1/16,uniform+hotspot,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,16,-17.35,-20.34,-14.24,1.41e-08,0,,,,
+fault patterns,4x4,1/16,uniform,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,16,-28.37,-33.36,-23.01,6.116e-08,0,,,,
+fault patterns,4x4,1/16,hotspot,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,16,-4.63,-5.33,-3.92,6.541e-10,0,,,,
+fault patterns,4x4,1/16,uniform+hotspot,LaBFAR,best of six DeFT variants,LAT,9,pattern,16,-19.44,-22.76,-15.97,1.52e-08,0,,,,
+fault patterns,4x4,1/16,uniform+hotspot,LaBFAR_T,best of six DeFT variants,LAT,9,pattern,16,-19.47,-22.8,-16.0,1.521e-08,0,,,,
+fault patterns,4x4,1/16,uniform+hotspot,LaBFAR_N,best of six DeFT variants,P99,9,pattern,16,-32.29,-38.66,-25.25,4.625e-07,0,,,,
+fault patterns,4x4,1/16,uniform,LaBFAR_N,best of six DeFT variants,P99,9,pattern,16,-52.51,-60.36,-43.1,2.687e-07,0,,,,
+fault patterns,4x4,1/16,hotspot,LaBFAR_N,best of six DeFT variants,P99,9,pattern,16,-3.46,-7.13,0.36,0.07255,3,,,,
+fault patterns,4x4,1/16,uniform+hotspot,LaBFAR,best of six DeFT variants,P99,9,pattern,16,-40.66,-46.98,-33.58,5.955e-08,0,,,,
+fault patterns,4x4,1/16,uniform+hotspot,LaBFAR_T,best of six DeFT variants,P99,9,pattern,16,-40.77,-47.07,-33.72,5.474e-08,0,,,,
+fault patterns,4x4,2/16,uniform+hotspot,LaBFAR_N,best of six DeFT variants,THR,9,pattern,16,6.5,4.7,8.33,1.035e-06,0,,,,
+fault patterns,4x4,2/16,uniform,LaBFAR_N,best of six DeFT variants,THR,9,pattern,16,10.99,7.24,14.88,1.061e-05,0,,,,
+fault patterns,4x4,2/16,hotspot,LaBFAR_N,best of six DeFT variants,THR,9,pattern,16,2.19,1.75,2.64,2.01e-08,0,,,,
+fault patterns,4x4,2/16,uniform+hotspot,LaBFAR,best of six DeFT variants,THR,9,pattern,16,6.51,4.67,8.39,1.338e-06,0,,,,
+fault patterns,4x4,2/16,uniform+hotspot,LaBFAR_T,best of six DeFT variants,THR,9,pattern,16,6.65,4.75,8.58,1.514e-06,0,,,,
+fault patterns,4x4,2/16,uniform+hotspot,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,16,-17.32,-20.65,-13.85,6.09e-08,0,,,,
+fault patterns,4x4,2/16,uniform,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,16,-27.04,-33.02,-20.53,1.065e-06,0,,,,
+fault patterns,4x4,2/16,hotspot,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,16,-6.3,-7.94,-4.64,1.056e-06,0,,,,
+fault patterns,4x4,2/16,uniform+hotspot,LaBFAR,best of six DeFT variants,LAT,9,pattern,16,-19.5,-23.56,-15.23,2.126e-07,0,,,,
+fault patterns,4x4,2/16,uniform+hotspot,LaBFAR_T,best of six DeFT variants,LAT,9,pattern,16,-19.53,-23.58,-15.26,2.058e-07,0,,,,
+fault patterns,4x4,2/16,uniform+hotspot,LaBFAR_N,best of six DeFT variants,P99,9,pattern,16,-32.33,-38.7,-25.29,4.567e-07,0,,,,
+fault patterns,4x4,2/16,uniform,LaBFAR_N,best of six DeFT variants,P99,9,pattern,16,-49.0,-58.75,-36.95,6.36e-06,0,,,,
+fault patterns,4x4,2/16,hotspot,LaBFAR_N,best of six DeFT variants,P99,9,pattern,16,-10.2,-16.52,-3.39,0.006786,3,,,,
+fault patterns,4x4,2/16,uniform+hotspot,LaBFAR,best of six DeFT variants,P99,9,pattern,16,-42.29,-49.72,-33.77,4.006e-07,0,,,,
+fault patterns,4x4,2/16,uniform+hotspot,LaBFAR_T,best of six DeFT variants,P99,9,pattern,16,-42.33,-49.72,-33.85,3.753e-07,0,,,,
+fault patterns,4x4,4/16,uniform+hotspot,LaBFAR_N,best of six DeFT variants,THR,9,pattern,16,4.92,3.57,6.28,9.513e-07,0,,,,
+fault patterns,4x4,4/16,uniform,LaBFAR_N,best of six DeFT variants,THR,9,pattern,16,6.87,4.05,9.77,8.942e-05,1,,,,
+fault patterns,4x4,4/16,hotspot,LaBFAR_N,best of six DeFT variants,THR,9,pattern,16,3.0,2.24,3.76,3.977e-07,0,,,,
+fault patterns,4x4,4/16,uniform+hotspot,LaBFAR,best of six DeFT variants,THR,9,pattern,16,4.96,3.62,6.31,8.008e-07,0,,,,
+fault patterns,4x4,4/16,uniform+hotspot,LaBFAR_T,best of six DeFT variants,THR,9,pattern,16,5.12,3.77,6.48,6.023e-07,0,,,,
+fault patterns,4x4,4/16,uniform+hotspot,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,16,-15.28,-18.99,-11.4,1.025e-06,0,,,,
+fault patterns,4x4,4/16,uniform,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,16,-21.77,-28.17,-14.8,1.914e-05,0,,,,
+fault patterns,4x4,4/16,hotspot,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,16,-8.25,-11.13,-5.28,3.789e-05,0,,,,
+fault patterns,4x4,4/16,uniform+hotspot,LaBFAR,best of six DeFT variants,LAT,9,pattern,16,-17.66,-21.74,-13.37,6.796e-07,0,,,,
+fault patterns,4x4,4/16,uniform+hotspot,LaBFAR_T,best of six DeFT variants,LAT,9,pattern,16,-17.73,-21.81,-13.43,6.668e-07,0,,,,
+fault patterns,4x4,4/16,uniform+hotspot,LaBFAR_N,best of six DeFT variants,P99,9,pattern,16,-25.52,-32.79,-17.45,1.999e-05,0,,,,
+fault patterns,4x4,4/16,uniform,LaBFAR_N,best of six DeFT variants,P99,9,pattern,16,-33.65,-44.56,-20.58,0.0002064,1,,,,
+fault patterns,4x4,4/16,hotspot,LaBFAR_N,best of six DeFT variants,P99,9,pattern,16,-16.39,-25.04,-6.73,0.003281,2,,,,
+fault patterns,4x4,4/16,uniform+hotspot,LaBFAR,best of six DeFT variants,P99,9,pattern,16,-32.85,-42.59,-21.46,7.134e-05,0,,,,
+fault patterns,4x4,4/16,uniform+hotspot,LaBFAR_T,best of six DeFT variants,P99,9,pattern,16,-33.12,-42.95,-21.59,7.477e-05,0,,,,
+fault patterns,4x4,8/16,uniform+hotspot,LaBFAR_N,best of six DeFT variants,THR,9,pattern,16,1.9,1.01,2.8,0.0003753,3,,,,
+fault patterns,4x4,8/16,uniform,LaBFAR_N,best of six DeFT variants,THR,9,pattern,16,2.68,1.63,3.74,6.24e-05,0,,,,
+fault patterns,4x4,8/16,hotspot,LaBFAR_N,best of six DeFT variants,THR,9,pattern,16,1.12,-0.01,2.27,0.05168,4,,,,
+fault patterns,4x4,8/16,uniform+hotspot,LaBFAR,best of six DeFT variants,THR,9,pattern,16,2.11,1.28,2.96,7.203e-05,1,,,,
+fault patterns,4x4,8/16,uniform+hotspot,LaBFAR_T,best of six DeFT variants,THR,9,pattern,16,2.16,1.33,2.99,5.21e-05,1,,,,
+fault patterns,4x4,8/16,uniform+hotspot,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,16,-10.6,-15.36,-5.57,0.0005581,1,,,,
+fault patterns,4x4,8/16,uniform,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,16,-15.04,-22.0,-7.47,0.00101,2,,,,
+fault patterns,4x4,8/16,hotspot,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,16,-5.92,-10.03,-1.62,0.01073,4,,,,
+fault patterns,4x4,8/16,uniform+hotspot,LaBFAR,best of six DeFT variants,LAT,9,pattern,16,-12.68,-16.33,-8.87,6.323e-06,0,,,,
+fault patterns,4x4,8/16,uniform+hotspot,LaBFAR_T,best of six DeFT variants,LAT,9,pattern,16,-12.61,-16.22,-8.86,5.711e-06,0,,,,
+fault patterns,4x4,8/16,uniform+hotspot,LaBFAR_N,best of six DeFT variants,P99,9,pattern,16,-12.53,-20.4,-3.88,0.008488,3,,,,
+fault patterns,4x4,8/16,uniform,LaBFAR_N,best of six DeFT variants,P99,9,pattern,16,-18.25,-30.71,-3.55,0.02022,3,,,,
+fault patterns,4x4,8/16,hotspot,LaBFAR_N,best of six DeFT variants,P99,9,pattern,16,-6.41,-14.88,2.9,0.1572,9,,,,
+fault patterns,4x4,8/16,uniform+hotspot,LaBFAR,best of six DeFT variants,P99,9,pattern,16,-16.88,-22.35,-11.03,3.555e-05,1,,,,
+fault patterns,4x4,8/16,uniform+hotspot,LaBFAR_T,best of six DeFT variants,P99,9,pattern,16,-16.61,-22.07,-10.77,4.079e-05,1,,,,
+fault patterns,4x4,all shares,uniform+hotspot,LaBFAR_N,best of six DeFT variants,THR,9,pattern,64,5.41,4.54,6.3,6.733e-19,3,,,,
+fault patterns,4x4,all shares,uniform,LaBFAR_N,best of six DeFT variants,THR,9,pattern,64,8.55,6.9,10.23,7.844e-16,1,,,,
+fault patterns,4x4,all shares,hotspot,LaBFAR_N,best of six DeFT variants,THR,9,pattern,64,2.36,1.96,2.77,1.112e-17,4,,,,
+fault patterns,4x4,all shares,uniform+hotspot,LaBFAR,best of six DeFT variants,THR,9,pattern,64,5.49,4.62,6.36,2.135e-19,1,,,,
+fault patterns,4x4,all shares,uniform+hotspot,LaBFAR_T,best of six DeFT variants,THR,9,pattern,64,5.57,4.7,6.45,1.351e-19,1,,,,
+fault patterns,4x4,all shares,uniform+hotspot,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,64,-15.18,-17.03,-13.29,2.423e-22,1,,,,
+fault patterns,4x4,all shares,uniform,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,64,-23.23,-26.34,-20.0,3.478e-19,2,,,,
+fault patterns,4x4,all shares,hotspot,LaBFAR_N,best of six DeFT variants,LAT,9,pattern,64,-6.28,-7.56,-4.99,1.141e-13,4,,,,
+fault patterns,4x4,all shares,uniform+hotspot,LaBFAR,best of six DeFT variants,LAT,9,pattern,64,-17.37,-19.25,-15.44,1.415e-24,0,,,,
+fault patterns,4x4,all shares,uniform+hotspot,LaBFAR_T,best of six DeFT variants,LAT,9,pattern,64,-17.38,-19.27,-15.45,1.347e-24,0,,,,
+fault patterns,4x4,all shares,uniform+hotspot,LaBFAR_N,best of six DeFT variants,P99,9,pattern,64,-26.08,-29.85,-22.11,3.388e-17,3,,,,
+fault patterns,4x4,all shares,uniform,LaBFAR_N,best of six DeFT variants,P99,9,pattern,64,-39.79,-45.56,-33.41,9.676e-15,4,,,,
+fault patterns,4x4,all shares,hotspot,LaBFAR_N,best of six DeFT variants,P99,9,pattern,64,-9.24,-12.84,-5.5,1.053e-05,17,,,,
+fault patterns,4x4,all shares,uniform+hotspot,LaBFAR,best of six DeFT variants,P99,9,pattern,64,-33.88,-38.17,-29.29,1.915e-18,1,,,,
+fault patterns,4x4,all shares,uniform+hotspot,LaBFAR_T,best of six DeFT variants,P99,9,pattern,64,-33.94,-38.25,-29.32,2.3e-18,1,,,,
+scenarios,2x2,part E,hotspot,LaBFAR_T,LaBFAR,THR,9,seed,10,-0.17,-0.74,0.42,0.5357,,,,,
+scenarios,2x2,part E,hotspot,LaBFAR_N,LaBFAR,THR,9,seed,10,0.0,0.0,0.0,1,,,,,
+scenarios,2x2,part E,hotspot,design,DeFT_P_T,THR,9,seed,10,5.61,4.12,7.13,1.162e-05,,,,,LaBFAR_T
+scenarios,2x2,part E,hotspot,design,DeFT_B_T,THR,9,seed,10,2.73,1.65,3.82,0.0002689,,,,,LaBFAR_T
+scenarios,2x2,part E,hotspot,design,best of seven references,THR,9,seed,10,2.73,1.65,3.82,0.0002689,,,,,LaBFAR_T
+scenarios,2x2,part E,hotspot,LaBFAR_T,LaBFAR,LAT,9,seed,10,-1.21,-1.8,-0.61,0.001322,,,,,
+scenarios,2x2,part E,hotspot,LaBFAR_N,LaBFAR,LAT,9,seed,10,0.0,0.0,0.0,1,,,,,
+scenarios,2x2,part E,hotspot,design,DeFT_P_T,LAT,9,seed,10,-6.59,-8.15,-5.0,7.479e-06,,,,,LaBFAR_T
+scenarios,2x2,part E,hotspot,design,DeFT_B_T,LAT,9,seed,10,-14.9,-16.58,-13.19,1.989e-08,,,,,LaBFAR_T
+scenarios,2x2,part E,hotspot,design,best of seven references,LAT,9,seed,10,-6.59,-8.15,-5.0,7.479e-06,,,,,LaBFAR_T
+scenarios,2x2,part E,hotspot,LaBFAR_T,LaBFAR,P99,9,seed,10,-5.33,-9.43,-1.03,0.02101,,,,,
+scenarios,2x2,part E,hotspot,LaBFAR_N,LaBFAR,P99,9,seed,10,0.0,0.0,0.0,1,,,,,
+scenarios,2x2,part E,hotspot,design,DeFT_P_T,P99,9,seed,10,-19.11,-24.77,-13.03,9.681e-05,,,,,LaBFAR_T
+scenarios,2x2,part E,hotspot,design,DeFT_B_T,P99,9,seed,10,-24.29,-29.14,-19.12,5.363e-06,,,,,LaBFAR_T
+scenarios,2x2,part E,hotspot,design,best of seven references,P99,9,seed,10,-19.11,-24.77,-13.03,9.681e-05,,,,,LaBFAR_T
+scenarios,2x2,part E,tornado,LaBFAR_T,LaBFAR,THR,9,seed,10,-2.26,-2.6,-1.91,1.422e-07,,,,,
+scenarios,2x2,part E,tornado,LaBFAR_N,LaBFAR,THR,9,seed,10,0.0,0.0,0.0,1,,,,,
+scenarios,2x2,part E,tornado,design,DeFT_P_T,THR,9,seed,10,-12.32,-12.66,-11.98,5.507e-14,,,,,LaBFAR_T
+scenarios,2x2,part E,tornado,design,DeFT_B_T,THR,9,seed,10,-18.61,-18.94,-18.27,1.891e-15,,,,,LaBFAR_T
+scenarios,2x2,part E,tornado,design,best of seven references,THR,9,seed,10,-18.61,-18.94,-18.27,1.891e-15,,,,,LaBFAR_T
+scenarios,2x2,part E,tornado,LaBFAR_T,LaBFAR,LAT,9,seed,10,-23.39,-26.62,-20.01,2.058e-07,,,,,
+scenarios,2x2,part E,tornado,LaBFAR_N,LaBFAR,LAT,9,seed,10,0.0,0.0,0.0,1,,,,,
+scenarios,2x2,part E,tornado,design,DeFT_P_T,LAT,9,seed,10,2.12,0.22,4.06,0.03261,,,,,LaBFAR_T
+scenarios,2x2,part E,tornado,design,DeFT_B_T,LAT,9,seed,10,23.13,21.8,24.47,9.048e-12,,,,,LaBFAR_T
+scenarios,2x2,part E,tornado,design,best of seven references,LAT,9,seed,10,23.13,21.8,24.47,9.048e-12,,,,,LaBFAR_T
+scenarios,2x2,part E,tornado,LaBFAR_T,LaBFAR,P99,9,seed,10,-47.11,-55.89,-36.59,2.348e-05,,,,,
+scenarios,2x2,part E,tornado,LaBFAR_N,LaBFAR,P99,9,seed,10,0.0,0.0,0.0,1,,,,,
+scenarios,2x2,part E,tornado,design,DeFT_P_T,P99,9,seed,10,-7.64,-12.62,-2.36,0.01022,,,,,LaBFAR_T
+scenarios,2x2,part E,tornado,design,DeFT_B_T,P99,9,seed,10,24.6,18.51,31.01,3.831e-06,,,,,LaBFAR_T
+scenarios,2x2,part E,tornado,design,best of seven references,P99,9,seed,10,24.6,18.51,31.01,3.831e-06,,,,,LaBFAR_T
+scenarios,2x2,part E,randperm,LaBFAR_T,LaBFAR,THR,9,seed,10,2.89,2.39,3.39,3.219e-07,,,,,
+scenarios,2x2,part E,randperm,LaBFAR_N,LaBFAR,THR,9,seed,10,0.0,0.0,0.0,1,,,,,
+scenarios,2x2,part E,randperm,design,DeFT_P_T,THR,9,seed,10,-1.07,-1.65,-0.48,0.002743,,,,,LaBFAR_T
+scenarios,2x2,part E,randperm,design,DeFT_B_T,THR,9,seed,10,7.4,6.69,8.1,1.451e-09,,,,,LaBFAR_T
+scenarios,2x2,part E,randperm,design,best of seven references,THR,9,seed,10,-8.17,-8.7,-7.64,9.417e-11,,,,,LaBFAR_T
+scenarios,2x2,part E,randperm,LaBFAR_T,LaBFAR,LAT,9,seed,10,-6.99,-8.31,-5.64,1.184e-06,,,,,
+scenarios,2x2,part E,randperm,LaBFAR_N,LaBFAR,LAT,9,seed,10,0.0,0.0,0.0,1,,,,,
+scenarios,2x2,part E,randperm,design,DeFT_P_T,LAT,9,seed,10,-33.87,-40.2,-26.87,6.539e-06,,,,,LaBFAR_T
+scenarios,2x2,part E,randperm,design,DeFT_B_T,LAT,9,seed,10,-30.8,-34.49,-26.9,1.007e-07,,,,,LaBFAR_T
+scenarios,2x2,part E,randperm,design,best of seven references,LAT,9,seed,10,-15.21,-17.47,-12.89,2.319e-07,,,,,LaBFAR_T
+scenarios,2x2,part E,randperm,LaBFAR_T,LaBFAR,P99,9,seed,10,-13.81,-18.37,-8.99,0.0001633,,,,,
+scenarios,2x2,part E,randperm,LaBFAR_N,LaBFAR,P99,9,seed,10,0.0,0.0,0.0,1,,,,,
+scenarios,2x2,part E,randperm,design,DeFT_P_T,P99,9,seed,10,-68.99,-77.04,-58.12,1.012e-05,,,,,LaBFAR_T
+scenarios,2x2,part E,randperm,design,DeFT_B_T,P99,9,seed,10,-51.83,-57.58,-45.29,3.925e-07,,,,,LaBFAR_T
+scenarios,2x2,part E,randperm,design,best of seven references,P99,9,seed,10,-34.46,-38.94,-29.66,2.804e-07,,,,,LaBFAR_T
+scenarios,2x2,part E,hotspot+f,LaBFAR_T,LaBFAR,THR,9,seed,10,-0.62,-1.44,0.2,0.1196,,,,,
+scenarios,2x2,part E,hotspot+f,LaBFAR_N,LaBFAR,THR,9,seed,10,0.1,-0.53,0.73,0.7313,,,,,
+scenarios,2x2,part E,hotspot+f,design,DeFT_P_T,THR,9,seed,10,1.49,0.67,2.31,0.002578,,,,,LaBFAR_T
+scenarios,2x2,part E,hotspot+f,design,DeFT_B_T,THR,9,seed,10,3.73,2.81,4.66,6.313e-06,,,,,LaBFAR_T
+scenarios,2x2,part E,hotspot+f,design,best of six DeFT variants,THR,9,seed,10,1.49,0.67,2.31,0.002578,,,,,LaBFAR_T
+scenarios,2x2,part E,hotspot+f,LaBFAR_T,LaBFAR,LAT,9,seed,10,0.44,-0.42,1.32,0.2763,,,,,
+scenarios,2x2,part E,hotspot+f,LaBFAR_N,LaBFAR,LAT,9,seed,10,0.61,-0.26,1.49,0.148,,,,,
+scenarios,2x2,part E,hotspot+f,design,DeFT_P_T,LAT,9,seed,10,-3.54,-4.14,-2.93,4.093e-07,,,,,LaBFAR_T
+scenarios,2x2,part E,hotspot+f,design,DeFT_B_T,LAT,9,seed,10,-7.79,-9.39,-6.17,2.322e-06,,,,,LaBFAR_T
+scenarios,2x2,part E,hotspot+f,design,best of six DeFT variants,LAT,9,seed,10,-3.54,-4.14,-2.93,4.093e-07,,,,,LaBFAR_T
+scenarios,2x2,part E,hotspot+f,LaBFAR_T,LaBFAR,P99,9,seed,10,1.01,-3.79,6.06,0.6512,,,,,
+scenarios,2x2,part E,hotspot+f,LaBFAR_N,LaBFAR,P99,9,seed,10,3.72,-1.03,8.69,0.1122,,,,,
+scenarios,2x2,part E,hotspot+f,design,DeFT_P_T,P99,9,seed,10,-5.76,-11.75,0.64,0.07151,,,,,LaBFAR_T
+scenarios,2x2,part E,hotspot+f,design,DeFT_B_T,P99,9,seed,10,-16.67,-23.97,-8.68,0.001482,,,,,LaBFAR_T
+scenarios,2x2,part E,hotspot+f,design,best of six DeFT variants,P99,9,seed,10,-5.76,-11.75,0.64,0.07151,,,,,LaBFAR_T
+scenarios,3x3,part E,randperm,LaBFAR_T,LaBFAR,THR,9,seed,10,0.17,-0.21,0.55,0.3328,,,,,
+scenarios,3x3,part E,randperm,LaBFAR_N,LaBFAR,THR,9,seed,10,0.0,0.0,0.0,1,,,,,
+scenarios,3x3,part E,randperm,design,DeFT_P_T,THR,9,seed,10,17.03,16.52,17.55,3.395e-14,,,,,LaBFAR_T
+scenarios,3x3,part E,randperm,design,DeFT_B_T,THR,9,seed,10,18.67,18.21,19.13,4.731e-15,,,,,LaBFAR_T
+scenarios,3x3,part E,randperm,design,best of seven references,THR,9,seed,10,11.61,11.34,11.89,5.12e-15,,,,,LaBFAR_T
+scenarios,3x3,part E,randperm,LaBFAR_T,LaBFAR,LAT,9,seed,10,0.02,-0.57,0.61,0.9551,,,,,
+scenarios,3x3,part E,randperm,LaBFAR_N,LaBFAR,LAT,9,seed,10,0.0,0.0,0.0,1,,,,,
+scenarios,3x3,part E,randperm,design,DeFT_P_T,LAT,9,seed,10,-37.45,-42.16,-32.36,2.697e-07,,,,,LaBFAR_T
+scenarios,3x3,part E,randperm,design,DeFT_B_T,LAT,9,seed,10,-46.25,-49.33,-42.99,1.93e-09,,,,,LaBFAR_T
+scenarios,3x3,part E,randperm,design,best of seven references,LAT,9,seed,10,-34.95,-40.18,-29.28,1.009e-06,,,,,LaBFAR_T
+scenarios,3x3,part E,randperm,LaBFAR_T,LaBFAR,P99,9,seed,10,-0.84,-2.78,1.14,0.358,,,,,
+scenarios,3x3,part E,randperm,LaBFAR_N,LaBFAR,P99,9,seed,10,0.0,0.0,0.0,1,,,,,
+scenarios,3x3,part E,randperm,design,DeFT_P_T,P99,9,seed,10,-73.62,-78.99,-66.87,3.318e-07,,,,,LaBFAR_T
+scenarios,3x3,part E,randperm,design,DeFT_B_T,P99,9,seed,10,-81.39,-84.36,-77.84,4.181e-09,,,,,LaBFAR_T
+scenarios,3x3,part E,randperm,design,best of seven references,P99,9,seed,10,-70.51,-76.23,-63.42,4.405e-07,,,,,LaBFAR_T
+scenarios,3x3,part E,hotspot+f,LaBFAR_T,LaBFAR,THR,9,seed,10,-0.41,-0.92,0.1,0.1001,,,,,
+scenarios,3x3,part E,hotspot+f,LaBFAR_N,LaBFAR,THR,9,seed,10,-0.33,-0.9,0.25,0.2294,,,,,
+scenarios,3x3,part E,hotspot+f,design,DeFT_P_T,THR,9,seed,10,9.18,7.38,11.0,7.833e-07,,,,,LaBFAR_T
+scenarios,3x3,part E,hotspot+f,design,DeFT_B_T,THR,9,seed,10,3.3,2.19,4.41,7.657e-05,,,,,LaBFAR_T
+scenarios,3x3,part E,hotspot+f,design,best of six DeFT variants,THR,9,seed,10,2.81,1.61,4.01,0.0004593,,,,,LaBFAR_T
+scenarios,3x3,part E,hotspot+f,LaBFAR_T,LaBFAR,LAT,9,seed,10,-0.31,-0.88,0.26,0.2471,,,,,
+scenarios,3x3,part E,hotspot+f,LaBFAR_N,LaBFAR,LAT,9,seed,10,-0.14,-0.6,0.31,0.4921,,,,,
+scenarios,3x3,part E,hotspot+f,design,DeFT_P_T,LAT,9,seed,10,-6.76,-7.43,-6.08,3.934e-09,,,,,LaBFAR_T
+scenarios,3x3,part E,hotspot+f,design,DeFT_B_T,LAT,9,seed,10,-5.16,-5.63,-4.69,1.667e-09,,,,,LaBFAR_T
+scenarios,3x3,part E,hotspot+f,design,best of six DeFT variants,LAT,9,seed,10,-5.16,-5.63,-4.69,1.667e-09,,,,,LaBFAR_T
+scenarios,3x3,part E,hotspot+f,LaBFAR_T,LaBFAR,P99,9,seed,10,-0.71,-2.36,0.96,0.3588,,,,,
+scenarios,3x3,part E,hotspot+f,LaBFAR_N,LaBFAR,P99,9,seed,10,-0.59,-2.9,1.78,0.5838,,,,,
+scenarios,3x3,part E,hotspot+f,design,DeFT_P_T,P99,9,seed,10,-15.02,-20.02,-9.7,0.0001872,,,,,LaBFAR_T
+scenarios,3x3,part E,hotspot+f,design,DeFT_B_T,P99,9,seed,10,-6.23,-10.09,-2.2,0.007141,,,,,LaBFAR_T
+scenarios,3x3,part E,hotspot+f,design,best of six DeFT variants,P99,9,seed,10,-6.23,-10.09,-2.2,0.007141,,,,,LaBFAR_T
+scenarios,4x4,part E,randperm,LaBFAR_T,LaBFAR,THR,9,seed,10,0.27,-0.17,0.72,0.2005,,,,,
+scenarios,4x4,part E,randperm,LaBFAR_N,LaBFAR,THR,9,seed,10,0.0,0.0,0.0,1,,,,,
+scenarios,4x4,part E,randperm,design,DeFT_P_T,THR,9,seed,10,15.11,14.41,15.8,1.608e-12,,,,,LaBFAR_T
+scenarios,4x4,part E,randperm,design,DeFT_B_T,THR,9,seed,10,12.25,11.85,12.64,7.264e-14,,,,,LaBFAR_T
+scenarios,4x4,part E,randperm,design,best of seven references,THR,9,seed,10,12.25,11.85,12.64,7.264e-14,,,,,LaBFAR_T
+scenarios,4x4,part E,randperm,LaBFAR_T,LaBFAR,LAT,9,seed,10,-0.32,-0.52,-0.12,0.00528,,,,,
+scenarios,4x4,part E,randperm,LaBFAR_N,LaBFAR,LAT,9,seed,10,0.0,0.0,0.0,1,,,,,
+scenarios,4x4,part E,randperm,design,DeFT_P_T,LAT,9,seed,10,-44.24,-49.09,-38.92,1.507e-07,,,,,LaBFAR_T
+scenarios,4x4,part E,randperm,design,DeFT_B_T,LAT,9,seed,10,-43.73,-47.59,-39.59,1.959e-08,,,,,LaBFAR_T
+scenarios,4x4,part E,randperm,design,best of seven references,LAT,9,seed,10,-35.53,-40.55,-30.07,6.552e-07,,,,,LaBFAR_T
+scenarios,4x4,part E,randperm,LaBFAR_T,LaBFAR,P99,9,seed,10,-0.31,-2.06,1.48,0.7058,,,,,
+scenarios,4x4,part E,randperm,LaBFAR_N,LaBFAR,P99,9,seed,10,0.0,0.0,0.0,1,,,,,
+scenarios,4x4,part E,randperm,design,DeFT_P_T,P99,9,seed,10,-79.7,-83.89,-74.42,8.047e-08,,,,,LaBFAR_T
+scenarios,4x4,part E,randperm,design,DeFT_B_T,P99,9,seed,10,-82.02,-85.56,-77.63,2.605e-08,,,,,LaBFAR_T
+scenarios,4x4,part E,randperm,design,best of seven references,P99,9,seed,10,-72.01,-77.63,-64.99,4.246e-07,,,,,LaBFAR_T
+scenarios,4x4,part E,hotspot+f,LaBFAR_T,LaBFAR,THR,9,seed,10,0.35,-0.17,0.88,0.1602,,,,,
+scenarios,4x4,part E,hotspot+f,LaBFAR_N,LaBFAR,THR,9,seed,10,0.09,-0.39,0.58,0.6756,,,,,
+scenarios,4x4,part E,hotspot+f,design,DeFT_P_T,THR,9,seed,10,11.94,9.65,14.28,6.031e-07,,,,,LaBFAR_T
+scenarios,4x4,part E,hotspot+f,design,DeFT_B_T,THR,9,seed,10,3.48,1.88,5.11,0.0007719,,,,,LaBFAR_T
+scenarios,4x4,part E,hotspot+f,design,best of six DeFT variants,THR,9,seed,10,2.26,0.54,4.01,0.01531,,,,,LaBFAR_T
+scenarios,4x4,part E,hotspot+f,LaBFAR_T,LaBFAR,LAT,9,seed,10,-0.05,-0.27,0.17,0.625,,,,,
+scenarios,4x4,part E,hotspot+f,LaBFAR_N,LaBFAR,LAT,9,seed,10,-0.28,-0.54,-0.03,0.0337,,,,,
+scenarios,4x4,part E,hotspot+f,design,DeFT_P_T,LAT,9,seed,10,-9.7,-12.49,-6.82,4.336e-05,,,,,LaBFAR_T
+scenarios,4x4,part E,hotspot+f,design,DeFT_B_T,LAT,9,seed,10,-4.16,-4.51,-3.8,9.722e-10,,,,,LaBFAR_T
+scenarios,4x4,part E,hotspot+f,design,best of six DeFT variants,LAT,9,seed,10,-4.16,-4.51,-3.8,9.722e-10,,,,,LaBFAR_T
+scenarios,4x4,part E,hotspot+f,LaBFAR_T,LaBFAR,P99,9,seed,10,-0.53,-2.79,1.79,0.6173,,,,,
+scenarios,4x4,part E,hotspot+f,LaBFAR_N,LaBFAR,P99,9,seed,10,-1.28,-3.36,0.84,0.2024,,,,,
+scenarios,4x4,part E,hotspot+f,design,DeFT_P_T,P99,9,seed,10,-32.54,-42.23,-21.23,0.0002782,,,,,LaBFAR_T
+scenarios,4x4,part E,hotspot+f,design,DeFT_B_T,P99,9,seed,10,-7.1,-8.76,-5.4,7.074e-06,,,,,LaBFAR_T
+scenarios,4x4,part E,hotspot+f,design,best of six DeFT variants,P99,9,seed,10,-7.1,-8.76,-5.4,7.074e-06,,,,,LaBFAR_T
+scenarios,2x2,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR,DeFT_P_T,THR,9,seed,10,4.91,4.68,5.14,3.132e-12,,,,,
+scenarios,3x3,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR,DeFT_P_T,THR,9,seed,10,12.6,12.07,13.13,8.069e-13,,,,,
+scenarios,4x4,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR,DeFT_P_T,THR,9,seed,10,11.16,10.68,11.65,1.103e-12,,,,,
+scenarios,2x2,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR,best of seven references,THR,9,seed,10,-0.74,-0.99,-0.49,9.016e-05,,,,,
+scenarios,3x3,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR,best of seven references,THR,9,seed,10,-1.09,-1.33,-0.84,4.06e-06,,,,,
+scenarios,4x4,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR,best of seven references,THR,9,seed,10,3.93,3.64,4.23,2.094e-10,,,,,
+scenarios,2x2,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR,DeFT_P_T,LAT,9,seed,10,-22.71,-25.72,-19.57,1.377e-07,,,,,
+scenarios,3x3,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR,DeFT_P_T,LAT,9,seed,10,-28.03,-29.74,-26.27,1.902e-10,,,,,
+scenarios,4x4,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR,DeFT_P_T,LAT,9,seed,10,-29.46,-32.37,-26.44,1.582e-08,,,,,
+scenarios,2x2,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR,best of seven references,LAT,9,seed,10,-8.22,-10.09,-6.32,5.664e-06,,,,,
+scenarios,3x3,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR,best of seven references,LAT,9,seed,10,-4.15,-4.82,-3.47,2.585e-07,,,,,
+scenarios,4x4,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR,best of seven references,LAT,9,seed,10,-10.96,-12.5,-9.38,1.136e-07,,,,,
+scenarios,2x2,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_T,DeFT_P_T,THR,9,seed,10,4.88,4.61,5.15,1.251e-11,,,,,
+scenarios,3x3,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_T,DeFT_P_T,THR,9,seed,10,12.6,12.07,13.13,8.069e-13,,,,,
+scenarios,4x4,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_T,DeFT_P_T,THR,9,seed,10,11.16,10.68,11.65,1.103e-12,,,,,
+scenarios,2x2,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_T,best of seven references,THR,9,seed,10,-0.76,-1.04,-0.49,0.0001444,,,,,
+scenarios,3x3,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_T,best of seven references,THR,9,seed,10,-1.09,-1.33,-0.84,4.06e-06,,,,,
+scenarios,4x4,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_T,best of seven references,THR,9,seed,10,3.93,3.64,4.23,2.094e-10,,,,,
+scenarios,2x2,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_T,DeFT_P_T,LAT,9,seed,10,-22.86,-25.85,-19.75,1.221e-07,,,,,
+scenarios,3x3,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_T,DeFT_P_T,LAT,9,seed,10,-28.03,-29.74,-26.27,1.902e-10,,,,,
+scenarios,4x4,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_T,DeFT_P_T,LAT,9,seed,10,-29.46,-32.37,-26.44,1.582e-08,,,,,
+scenarios,2x2,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_T,best of seven references,LAT,9,seed,10,-8.41,-10.25,-6.53,4.317e-06,,,,,
+scenarios,3x3,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_T,best of seven references,LAT,9,seed,10,-4.15,-4.82,-3.47,2.585e-07,,,,,
+scenarios,4x4,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_T,best of seven references,LAT,9,seed,10,-10.96,-12.5,-9.38,1.136e-07,,,,,
+scenarios,2x2,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_N,DeFT_P_T,THR,9,seed,10,4.91,4.68,5.14,3.132e-12,,,,,
+scenarios,3x3,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_N,DeFT_P_T,THR,9,seed,10,12.6,12.07,13.13,8.069e-13,,,,,
+scenarios,4x4,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_N,DeFT_P_T,THR,9,seed,10,11.16,10.68,11.65,1.103e-12,,,,,
+scenarios,2x2,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_N,best of seven references,THR,9,seed,10,-0.74,-0.99,-0.49,9.016e-05,,,,,
+scenarios,3x3,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_N,best of seven references,THR,9,seed,10,-1.09,-1.33,-0.84,4.06e-06,,,,,
+scenarios,4x4,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_N,best of seven references,THR,9,seed,10,3.93,3.64,4.23,2.094e-10,,,,,
+scenarios,2x2,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_N,DeFT_P_T,LAT,9,seed,10,-22.71,-25.72,-19.57,1.377e-07,,,,,
+scenarios,3x3,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_N,DeFT_P_T,LAT,9,seed,10,-28.03,-29.74,-26.27,1.902e-10,,,,,
+scenarios,4x4,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_N,DeFT_P_T,LAT,9,seed,10,-29.46,-32.37,-26.44,1.582e-08,,,,,
+scenarios,2x2,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_N,best of seven references,LAT,9,seed,10,-8.22,-10.09,-6.32,5.664e-06,,,,,
+scenarios,3x3,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_N,best of seven references,LAT,9,seed,10,-4.15,-4.82,-3.47,2.585e-07,,,,,
+scenarios,4x4,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_N,best of seven references,LAT,9,seed,10,-10.96,-12.5,-9.38,1.136e-07,,,,,
+scenarios,2x2,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR,DeFT_P_T,THR,9,seed,10,-1.36,-1.58,-1.13,2.776e-07,,,,,
+scenarios,3x3,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR,DeFT_P_T,THR,9,seed,10,11.63,11.36,11.9,3.932e-15,,,,,
+scenarios,4x4,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR,DeFT_P_T,THR,9,seed,10,11.03,10.39,11.68,1.577e-11,,,,,
+scenarios,2x2,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR,best of seven references,THR,9,seed,10,-7.91,-8.24,-7.59,1.582e-12,,,,,
+scenarios,3x3,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR,best of seven references,THR,9,seed,10,0.07,-0.12,0.26,0.3982,,,,,
+scenarios,4x4,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR,best of seven references,THR,9,seed,10,3.59,3.32,3.85,1.642e-10,,,,,
+scenarios,2x2,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR,DeFT_P_T,LAT,9,seed,10,-11.85,-14.97,-8.61,2.43e-05,,,,,
+scenarios,3x3,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR,DeFT_P_T,LAT,9,seed,10,-35.73,-38.29,-33.07,1.417e-09,,,,,
+scenarios,4x4,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR,DeFT_P_T,LAT,9,seed,10,-31.54,-34.35,-28.62,7.243e-09,,,,,
+scenarios,2x2,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR,best of seven references,LAT,9,seed,10,10.4,7.99,12.86,3.146e-06,,,,,
+scenarios,3x3,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR,best of seven references,LAT,9,seed,10,-12.59,-15.16,-9.95,2.953e-06,,,,,
+scenarios,4x4,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR,best of seven references,LAT,9,seed,10,-14.27,-16.61,-11.86,5.232e-07,,,,,
+scenarios,2x2,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_T,DeFT_P_T,THR,9,seed,10,-1.17,-1.35,-0.99,1.299e-07,,,,,
+scenarios,3x3,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_T,DeFT_P_T,THR,9,seed,10,11.69,11.39,12.0,1.093e-14,,,,,
+scenarios,4x4,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_T,DeFT_P_T,THR,9,seed,10,11.13,10.55,11.72,6.348e-12,,,,,
+scenarios,2x2,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_T,best of seven references,THR,9,seed,10,-7.74,-7.95,-7.53,4.531e-14,,,,,
+scenarios,3x3,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_T,best of seven references,THR,9,seed,10,0.13,-0.08,0.34,0.187,,,,,
+scenarios,4x4,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_T,best of seven references,THR,9,seed,10,3.68,3.49,3.87,8.315e-12,,,,,
+scenarios,2x2,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_T,DeFT_P_T,LAT,9,seed,10,-21.26,-24.03,-18.4,1.045e-07,,,,,
+scenarios,3x3,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_T,DeFT_P_T,LAT,9,seed,10,-35.73,-38.29,-33.06,1.466e-09,,,,,
+scenarios,4x4,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_T,DeFT_P_T,LAT,9,seed,10,-31.62,-34.43,-28.68,7.393e-09,,,,,
+scenarios,2x2,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_T,best of seven references,LAT,9,seed,10,-1.39,-2.71,-0.06,0.04207,,,,,
+scenarios,3x3,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_T,best of seven references,LAT,9,seed,10,-12.59,-15.23,-9.87,3.777e-06,,,,,
+scenarios,4x4,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_T,best of seven references,LAT,9,seed,10,-14.36,-16.72,-11.93,5.252e-07,,,,,
+scenarios,2x2,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_N,DeFT_P_T,THR,9,seed,10,-1.36,-1.58,-1.13,2.776e-07,,,,,
+scenarios,3x3,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_N,DeFT_P_T,THR,9,seed,10,11.63,11.36,11.9,3.932e-15,,,,,
+scenarios,4x4,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_N,DeFT_P_T,THR,9,seed,10,11.03,10.39,11.68,1.577e-11,,,,,
+scenarios,2x2,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_N,best of seven references,THR,9,seed,10,-7.91,-8.24,-7.59,1.582e-12,,,,,
+scenarios,3x3,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_N,best of seven references,THR,9,seed,10,0.07,-0.12,0.26,0.3982,,,,,
+scenarios,4x4,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_N,best of seven references,THR,9,seed,10,3.59,3.32,3.85,1.642e-10,,,,,
+scenarios,2x2,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_N,DeFT_P_T,LAT,9,seed,10,-11.85,-14.97,-8.61,2.43e-05,,,,,
+scenarios,3x3,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_N,DeFT_P_T,LAT,9,seed,10,-35.73,-38.29,-33.07,1.417e-09,,,,,
+scenarios,4x4,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_N,DeFT_P_T,LAT,9,seed,10,-31.54,-34.35,-28.62,7.243e-09,,,,,
+scenarios,2x2,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_N,best of seven references,LAT,9,seed,10,10.4,7.99,12.86,3.146e-06,,,,,
+scenarios,3x3,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_N,best of seven references,LAT,9,seed,10,-12.59,-15.16,-9.95,2.953e-06,,,,,
+scenarios,4x4,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_N,best of seven references,LAT,9,seed,10,-14.27,-16.61,-11.86,5.232e-07,,,,,
+scenarios,2x2,per model,uniform,design,DeFT_P_T,THR,9,seed,10,5.96,5.44,6.5,8.326e-10,,,,,LaBFAR_T
+scenarios,3x3,per model,uniform,design,DeFT_P_T,THR,9,seed,10,15.44,14.49,16.4,2.221e-11,,,,,LaBFAR_T
+scenarios,4x4,per model,uniform,design,DeFT_P_T,THR,9,seed,10,18.38,17.9,18.86,9.421e-15,,,,,LaBFAR_T
+scenarios,2x2,per model,uniform,design,DeFT_B_T,THR,9,seed,10,10.2,9.3,11.11,6.787e-10,,,,,LaBFAR_T
+scenarios,3x3,per model,uniform,design,DeFT_B_T,THR,9,seed,10,12.91,12.37,13.45,6.994e-13,,,,,LaBFAR_T
+scenarios,4x4,per model,uniform,design,DeFT_B_T,THR,9,seed,10,20.32,19.74,20.91,1.911e-14,,,,,LaBFAR_T
+scenarios,2x2,per model,uniform,design,best of seven references,THR,9,seed,10,-1.39,-2.12,-0.67,0.001892,,,,,LaBFAR_T
+scenarios,3x3,per model,uniform,design,best of seven references,THR,9,seed,10,10.03,9.42,10.65,2.672e-11,,,,,LaBFAR_T
+scenarios,4x4,per model,uniform,design,best of seven references,THR,9,seed,10,13.21,12.28,14.15,7.912e-11,,,,,LaBFAR_T
+scenarios,2x2,per model,uniform,design,DeFT_P_T,LAT,9,seed,10,-17.97,-22.3,-13.39,1.732e-05,,,,,LaBFAR_T
+scenarios,3x3,per model,uniform,design,DeFT_P_T,LAT,9,seed,10,-40.03,-44.05,-35.73,4.441e-08,,,,,LaBFAR_T
+scenarios,4x4,per model,uniform,design,DeFT_P_T,LAT,9,seed,10,-31.06,-36.0,-25.73,1.28e-06,,,,,LaBFAR_T
+scenarios,2x2,per model,uniform,design,best of seven references,LAT,9,seed,10,0.83,-1.93,3.67,0.5185,,,,,LaBFAR_T
+scenarios,3x3,per model,uniform,design,best of seven references,LAT,9,seed,10,-16.74,-20.15,-13.18,3.896e-06,,,,,LaBFAR_T
+scenarios,4x4,per model,uniform,design,best of seven references,LAT,9,seed,10,-11.15,-12.77,-9.5,1.489e-07,,,,,LaBFAR_T
+scenarios,2x2,per model,localized,design,DeFT_P_T,THR,9,seed,10,1.49,0.84,2.14,0.000565,,,,,LaBFAR_T
+scenarios,3x3,per model,localized,design,DeFT_P_T,THR,9,seed,10,8.57,7.75,9.4,1.528e-09,,,,,LaBFAR_T
+scenarios,4x4,per model,localized,design,DeFT_P_T,THR,9,seed,10,12.17,11.58,12.76,2.863e-12,,,,,LaBFAR_T
+scenarios,2x2,per model,localized,design,DeFT_B_T,THR,9,seed,10,11.51,10.8,12.22,2.654e-11,,,,,LaBFAR_T
+scenarios,3x3,per model,localized,design,DeFT_B_T,THR,9,seed,10,14.27,13.04,15.52,4.774e-10,,,,,LaBFAR_T
+scenarios,4x4,per model,localized,design,DeFT_B_T,THR,9,seed,10,18.47,17.7,19.24,5.78e-13,,,,,LaBFAR_T
+scenarios,2x2,per model,localized,design,best of seven references,THR,9,seed,10,-7.63,-8.28,-6.98,1.026e-09,,,,,LaBFAR_T
+scenarios,3x3,per model,localized,design,best of seven references,THR,9,seed,10,0.69,-0.11,1.5,0.08463,,,,,LaBFAR_T
+scenarios,4x4,per model,localized,design,best of seven references,THR,9,seed,10,5.53,4.7,6.36,8.924e-08,,,,,LaBFAR_T
+scenarios,2x2,per model,localized,design,DeFT_P_T,LAT,9,seed,10,-13.43,-16.05,-10.73,2.179e-06,,,,,LaBFAR_T
+scenarios,3x3,per model,localized,design,DeFT_P_T,LAT,9,seed,10,-35.48,-40.73,-29.76,9.721e-07,,,,,LaBFAR_T
+scenarios,4x4,per model,localized,design,DeFT_P_T,LAT,9,seed,10,-30.15,-34.35,-25.69,3.61e-07,,,,,LaBFAR_T
+scenarios,2x2,per model,localized,design,best of seven references,LAT,9,seed,10,8.4,6.76,10.06,7.649e-07,,,,,LaBFAR_T
+scenarios,3x3,per model,localized,design,best of seven references,LAT,9,seed,10,-4.37,-6.72,-1.96,0.002859,,,,,LaBFAR_T
+scenarios,4x4,per model,localized,design,best of seven references,LAT,9,seed,10,-4.73,-6.22,-3.22,6.491e-05,,,,,LaBFAR_T
+scenarios,2x2,per model,hotspot,design,DeFT_P_T,THR,9,seed,10,5.61,4.12,7.13,1.162e-05,,,,,LaBFAR_T
+scenarios,3x3,per model,hotspot,design,DeFT_P_T,THR,9,seed,10,12.33,10.99,13.69,4.088e-09,,,,,LaBFAR_T
+scenarios,4x4,per model,hotspot,design,DeFT_P_T,THR,9,seed,10,18.9,15.41,22.5,3.562e-07,,,,,LaBFAR_T
+scenarios,2x2,per model,hotspot,design,DeFT_B_T,THR,9,seed,10,2.73,1.65,3.82,0.0002689,,,,,LaBFAR_T
+scenarios,3x3,per model,hotspot,design,DeFT_B_T,THR,9,seed,10,2.19,1.01,3.38,0.002247,,,,,LaBFAR_T
+scenarios,4x4,per model,hotspot,design,DeFT_B_T,THR,9,seed,10,2.58,0.89,4.29,0.0071,,,,,LaBFAR_T
+scenarios,2x2,per model,hotspot,design,best of seven references,THR,9,seed,10,2.73,1.65,3.82,0.0002689,,,,,LaBFAR_T
+scenarios,3x3,per model,hotspot,design,best of seven references,THR,9,seed,10,2.19,1.01,3.38,0.002247,,,,,LaBFAR_T
+scenarios,4x4,per model,hotspot,design,best of seven references,THR,9,seed,10,2.44,0.76,4.14,0.00928,,,,,LaBFAR_T
+scenarios,2x2,per model,hotspot,design,DeFT_P_T,LAT,9,seed,10,-6.59,-8.15,-5.0,7.479e-06,,,,,LaBFAR_T
+scenarios,3x3,per model,hotspot,design,DeFT_P_T,LAT,9,seed,10,-21.39,-28.17,-13.96,0.0001949,,,,,LaBFAR_T
+scenarios,4x4,per model,hotspot,design,DeFT_P_T,LAT,9,seed,10,-30.06,-40.18,-18.23,0.0005831,,,,,LaBFAR_T
+scenarios,2x2,per model,hotspot,design,best of seven references,LAT,9,seed,10,-6.59,-8.15,-5.0,7.479e-06,,,,,LaBFAR_T
+scenarios,3x3,per model,hotspot,design,best of seven references,LAT,9,seed,10,-5.23,-5.64,-4.83,4.014e-10,,,,,LaBFAR_T
+scenarios,4x4,per model,hotspot,design,best of seven references,LAT,9,seed,10,-4.74,-4.99,-4.48,1.704e-11,,,,,LaBFAR_T
+scenarios,2x2,per model,chipperm,design,DeFT_P_T,THR,9,seed,10,9.97,9.51,10.44,2.056e-12,,,,,LaBFAR_T
+scenarios,3x3,per model,chipperm,design,DeFT_P_T,THR,9,seed,10,34.77,33.39,36.18,2.36e-13,,,,,LaBFAR_T
+scenarios,4x4,per model,chipperm,design,DeFT_P_T,THR,9,seed,10,8.65,8.22,9.09,4.657e-12,,,,,LaBFAR_T
+scenarios,2x2,per model,chipperm,design,DeFT_B_T,THR,9,seed,10,4.25,3.97,4.54,7.339e-11,,,,,LaBFAR_T
+scenarios,3x3,per model,chipperm,design,DeFT_B_T,THR,9,seed,10,-17.11,-17.37,-16.86,2.751e-16,,,,,LaBFAR_T
+scenarios,4x4,per model,chipperm,design,DeFT_B_T,THR,9,seed,10,0.64,0.46,0.83,2.422e-05,,,,,LaBFAR_T
+scenarios,2x2,per model,chipperm,design,best of seven references,THR,9,seed,10,4.25,3.97,4.54,7.339e-11,,,,,LaBFAR_T
+scenarios,3x3,per model,chipperm,design,best of seven references,THR,9,seed,10,-17.11,-17.37,-16.86,2.751e-16,,,,,LaBFAR_T
+scenarios,4x4,per model,chipperm,design,best of seven references,THR,9,seed,10,0.64,0.46,0.83,2.422e-05,,,,,LaBFAR_T
+scenarios,2x2,per model,chipperm,design,DeFT_P_T,LAT,9,seed,10,-36.25,-41.33,-30.72,6.475e-07,,,,,LaBFAR_T
+scenarios,3x3,per model,chipperm,design,DeFT_P_T,LAT,9,seed,10,-33.4,-37.33,-29.21,1.075e-07,,,,,LaBFAR_T
+scenarios,4x4,per model,chipperm,design,DeFT_P_T,LAT,9,seed,10,-21.43,-24.18,-18.58,9.31e-08,,,,,LaBFAR_T
+scenarios,2x2,per model,chipperm,design,best of seven references,LAT,9,seed,10,-25.87,-28.38,-23.28,1.036e-08,,,,,LaBFAR_T
+scenarios,3x3,per model,chipperm,design,best of seven references,LAT,9,seed,10,4.1,3.7,4.51,2.28e-09,,,,,LaBFAR_T
+scenarios,4x4,per model,chipperm,design,best of seven references,LAT,9,seed,10,-14.35,-15.67,-13.02,3.065e-09,,,,,LaBFAR_T
+scenarios,2x2,per model,chiptrans,design,DeFT_P_T,THR,9,seed,10,3.34,2.92,3.76,1.869e-08,,,,,LaBFAR_T
+scenarios,3x3,per model,chiptrans,design,DeFT_P_T,THR,9,seed,10,5.97,5.75,6.2,3.558e-13,,,,,LaBFAR_T
+scenarios,4x4,per model,chiptrans,design,DeFT_P_T,THR,9,seed,10,7.15,6.89,7.4,2.128e-13,,,,,LaBFAR_T
+scenarios,2x2,per model,chiptrans,design,DeFT_B_T,THR,9,seed,10,1.48,1.32,1.64,4.784e-09,,,,,LaBFAR_T
+scenarios,3x3,per model,chiptrans,design,DeFT_B_T,THR,9,seed,10,1.59,1.3,1.89,6.396e-07,,,,,LaBFAR_T
+scenarios,4x4,per model,chiptrans,design,DeFT_B_T,THR,9,seed,10,2.08,1.92,2.24,2.443e-10,,,,,LaBFAR_T
+scenarios,2x2,per model,chiptrans,design,best of seven references,THR,9,seed,10,1.48,1.32,1.64,4.784e-09,,,,,LaBFAR_T
+scenarios,3x3,per model,chiptrans,design,best of seven references,THR,9,seed,10,1.59,1.3,1.89,6.396e-07,,,,,LaBFAR_T
+scenarios,4x4,per model,chiptrans,design,best of seven references,THR,9,seed,10,2.08,1.92,2.24,2.443e-10,,,,,LaBFAR_T
+scenarios,2x2,per model,chiptrans,design,DeFT_P_T,LAT,9,seed,10,-30.55,-36.25,-24.33,4.923e-06,,,,,LaBFAR_T
+scenarios,3x3,per model,chiptrans,design,DeFT_P_T,LAT,9,seed,10,-16.52,-20.25,-12.61,9.197e-06,,,,,LaBFAR_T
+scenarios,4x4,per model,chiptrans,design,DeFT_P_T,LAT,9,seed,10,-52.08,-54.44,-49.6,1.075e-10,,,,,LaBFAR_T
+scenarios,2x2,per model,chiptrans,design,best of seven references,LAT,9,seed,10,-22.13,-24.19,-20.02,5.52e-09,,,,,LaBFAR_T
+scenarios,3x3,per model,chiptrans,design,best of seven references,LAT,9,seed,10,-11.18,-12.38,-9.96,1.016e-08,,,,,LaBFAR_T
+scenarios,4x4,per model,chiptrans,design,best of seven references,LAT,9,seed,10,-36.74,-40.42,-32.83,3.272e-08,,,,,LaBFAR_T
+scenarios,2x2,per model,movinghot,design,DeFT_P_T,THR,9,seed,10,3.12,2.07,4.19,8.301e-05,,,,,LaBFAR_T
+scenarios,3x3,per model,movinghot,design,DeFT_P_T,THR,9,seed,10,1.33,-0.23,2.92,0.08674,,,,,LaBFAR_T
+scenarios,4x4,per model,movinghot,design,DeFT_P_T,THR,9,seed,10,2.66,1.83,3.49,4.38e-05,,,,,LaBFAR_T
+scenarios,2x2,per model,movinghot,design,DeFT_B_T,THR,9,seed,10,15.63,13.98,17.29,2.692e-09,,,,,LaBFAR_T
+scenarios,3x3,per model,movinghot,design,DeFT_B_T,THR,9,seed,10,8.4,7.01,9.82,1.971e-07,,,,,LaBFAR_T
+scenarios,4x4,per model,movinghot,design,DeFT_B_T,THR,9,seed,10,13.27,11.1,15.49,1.461e-07,,,,,LaBFAR_T
+scenarios,2x2,per model,movinghot,design,best of seven references,THR,9,seed,10,-3.52,-4.64,-2.39,6.663e-05,,,,,LaBFAR_T
+scenarios,3x3,per model,movinghot,design,best of seven references,THR,9,seed,10,-1.76,-2.77,-0.73,0.003878,,,,,LaBFAR_T
+scenarios,4x4,per model,movinghot,design,best of seven references,THR,9,seed,10,0.25,-1.22,1.74,0.7108,,,,,LaBFAR_T
+scenarios,2x2,per model,movinghot,design,DeFT_P_T,LAT,9,seed,10,-28.28,-32.63,-23.64,7.687e-07,,,,,LaBFAR_T
+scenarios,3x3,per model,movinghot,design,DeFT_P_T,LAT,9,seed,10,-17.81,-25.35,-9.5,0.001274,,,,,LaBFAR_T
+scenarios,4x4,per model,movinghot,design,DeFT_P_T,LAT,9,seed,10,-2.88,-6.87,1.29,0.1501,,,,,LaBFAR_T
+scenarios,2x2,per model,movinghot,design,best of seven references,LAT,9,seed,10,0.17,-7.93,8.98,0.9648,,,,,LaBFAR_T
+scenarios,3x3,per model,movinghot,design,best of seven references,LAT,9,seed,10,11.14,6.35,16.14,0.0004177,,,,,LaBFAR_T
+scenarios,4x4,per model,movinghot,design,best of seven references,LAT,9,seed,10,14.07,6.98,21.64,0.001222,,,,,LaBFAR_T
+scenarios,2x2,per model,tornado,design,DeFT_P_T,THR,9,seed,10,-12.32,-12.66,-11.98,5.507e-14,,,,,LaBFAR_T
+scenarios,3x3,per model,tornado,design,DeFT_P_T,THR,9,seed,10,9.86,9.62,10.1,5.737e-15,,,,,LaBFAR_T
+scenarios,4x4,per model,tornado,design,DeFT_P_T,THR,9,seed,10,3.19,3.01,3.37,1.46e-11,,,,,LaBFAR_T
+scenarios,2x2,per model,tornado,design,DeFT_B_T,THR,9,seed,10,-18.61,-18.94,-18.27,1.891e-15,,,,,LaBFAR_T
+scenarios,3x3,per model,tornado,design,DeFT_B_T,THR,9,seed,10,-11.55,-11.8,-11.3,6.404e-15,,,,,LaBFAR_T
+scenarios,4x4,per model,tornado,design,DeFT_B_T,THR,9,seed,10,-5.74,-5.85,-5.63,1.112e-15,,,,,LaBFAR_T
+scenarios,2x2,per model,tornado,design,best of seven references,THR,9,seed,10,-18.61,-18.94,-18.27,1.891e-15,,,,,LaBFAR_T
+scenarios,3x3,per model,tornado,design,best of seven references,THR,9,seed,10,-11.55,-11.8,-11.3,6.404e-15,,,,,LaBFAR_T
+scenarios,4x4,per model,tornado,design,best of seven references,THR,9,seed,10,-5.74,-5.85,-5.63,1.112e-15,,,,,LaBFAR_T
+scenarios,2x2,per model,tornado,design,DeFT_P_T,LAT,9,seed,10,2.12,0.22,4.06,0.03261,,,,,LaBFAR_T
+scenarios,3x3,per model,tornado,design,DeFT_P_T,LAT,9,seed,10,-43.53,-47.49,-39.27,2.575e-08,,,,,LaBFAR_T
+scenarios,4x4,per model,tornado,design,DeFT_P_T,LAT,9,seed,10,-12.15,-15.13,-9.07,1.366e-05,,,,,LaBFAR_T
+scenarios,2x2,per model,tornado,design,best of seven references,LAT,9,seed,10,23.13,21.8,24.47,9.048e-12,,,,,LaBFAR_T
+scenarios,3x3,per model,tornado,design,best of seven references,LAT,9,seed,10,14.43,13.53,15.34,2.662e-11,,,,,LaBFAR_T
+scenarios,4x4,per model,tornado,design,best of seven references,LAT,9,seed,10,12.54,11.52,13.57,3.028e-10,,,,,LaBFAR_T
+scenarios,2x2,per model,neighbour,design,DeFT_P_T,THR,9,seed,10,11.28,10.92,11.64,7.104e-14,,,,,LaBFAR_T
+scenarios,3x3,per model,neighbour,design,DeFT_P_T,THR,9,seed,10,8.38,7.32,9.44,1.75e-08,,,,,LaBFAR_T
+scenarios,4x4,per model,neighbour,design,DeFT_P_T,THR,9,seed,10,15.55,14.14,16.98,7.213e-10,,,,,LaBFAR_T
+scenarios,2x2,per model,neighbour,design,DeFT_B_T,THR,9,seed,10,6.5,6.01,7.0,2.084e-10,,,,,LaBFAR_T
+scenarios,3x3,per model,neighbour,design,DeFT_B_T,THR,9,seed,10,1.7,1.21,2.18,2.213e-05,,,,,LaBFAR_T
+scenarios,4x4,per model,neighbour,design,DeFT_B_T,THR,9,seed,10,5.34,5.01,5.67,3.429e-11,,,,,LaBFAR_T
+scenarios,2x2,per model,neighbour,design,best of seven references,THR,9,seed,10,5.07,4.34,5.81,6.481e-08,,,,,LaBFAR_T
+scenarios,3x3,per model,neighbour,design,best of seven references,THR,9,seed,10,1.7,1.21,2.18,2.213e-05,,,,,LaBFAR_T
+scenarios,4x4,per model,neighbour,design,best of seven references,THR,9,seed,10,5.34,5.01,5.67,3.429e-11,,,,,LaBFAR_T
+scenarios,2x2,per model,neighbour,design,DeFT_P_T,LAT,9,seed,10,-27.72,-31.13,-24.14,1.013e-07,,,,,LaBFAR_T
+scenarios,3x3,per model,neighbour,design,DeFT_P_T,LAT,9,seed,10,-24.85,-27.37,-22.24,1.475e-08,,,,,LaBFAR_T
+scenarios,4x4,per model,neighbour,design,DeFT_P_T,LAT,9,seed,10,-34.72,-39.43,-29.65,4.173e-07,,,,,LaBFAR_T
+scenarios,2x2,per model,neighbour,design,best of seven references,LAT,9,seed,10,-8.16,-10.89,-5.35,0.0001263,,,,,LaBFAR_T
+scenarios,3x3,per model,neighbour,design,best of seven references,LAT,9,seed,10,-10.28,-12.6,-7.89,6.2e-06,,,,,LaBFAR_T
+scenarios,4x4,per model,neighbour,design,best of seven references,LAT,9,seed,10,-13.44,-15.18,-11.66,6.348e-08,,,,,LaBFAR_T
+scenarios,2x2,per model,randperm,design,DeFT_P_T,THR,9,seed,10,-1.07,-1.65,-0.48,0.002743,,,,,LaBFAR_T
+scenarios,3x3,per model,randperm,design,DeFT_P_T,THR,9,seed,10,17.03,16.52,17.55,3.395e-14,,,,,LaBFAR_T
+scenarios,4x4,per model,randperm,design,DeFT_P_T,THR,9,seed,10,15.11,14.41,15.8,1.608e-12,,,,,LaBFAR_T
+scenarios,2x2,per model,randperm,design,DeFT_B_T,THR,9,seed,10,7.4,6.69,8.1,1.451e-09,,,,,LaBFAR_T
+scenarios,3x3,per model,randperm,design,DeFT_B_T,THR,9,seed,10,18.67,18.21,19.13,4.731e-15,,,,,LaBFAR_T
+scenarios,4x4,per model,randperm,design,DeFT_B_T,THR,9,seed,10,12.25,11.85,12.64,7.264e-14,,,,,LaBFAR_T
+scenarios,2x2,per model,randperm,design,best of seven references,THR,9,seed,10,-8.17,-8.7,-7.64,9.417e-11,,,,,LaBFAR_T
+scenarios,3x3,per model,randperm,design,best of seven references,THR,9,seed,10,11.61,11.34,11.89,5.12e-15,,,,,LaBFAR_T
+scenarios,4x4,per model,randperm,design,best of seven references,THR,9,seed,10,12.25,11.85,12.64,7.264e-14,,,,,LaBFAR_T
+scenarios,2x2,per model,randperm,design,DeFT_P_T,LAT,9,seed,10,-33.87,-40.2,-26.87,6.539e-06,,,,,LaBFAR_T
+scenarios,3x3,per model,randperm,design,DeFT_P_T,LAT,9,seed,10,-37.45,-42.16,-32.36,2.697e-07,,,,,LaBFAR_T
+scenarios,4x4,per model,randperm,design,DeFT_P_T,LAT,9,seed,10,-44.24,-49.09,-38.92,1.507e-07,,,,,LaBFAR_T
+scenarios,2x2,per model,randperm,design,best of seven references,LAT,9,seed,10,-15.21,-17.47,-12.89,2.319e-07,,,,,LaBFAR_T
+scenarios,3x3,per model,randperm,design,best of seven references,LAT,9,seed,10,-34.95,-40.18,-29.28,1.009e-06,,,,,LaBFAR_T
+scenarios,4x4,per model,randperm,design,best of seven references,LAT,9,seed,10,-35.53,-40.55,-30.07,6.552e-07,,,,,LaBFAR_T
+scenarios,2x2,"six, i7",uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR,best of six references with 7-flit interposer buffers,THR,9,seed,10,-3.59,-3.79,-3.39,1.955e-11,,,,,
+scenarios,3x3,"six, i7",uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR,best of six references with 7-flit interposer buffers,THR,9,seed,10,-4.24,-4.76,-3.71,2.425e-08,,,,,
+scenarios,4x4,"six, i7",uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR,best of six references with 7-flit interposer buffers,THR,9,seed,10,-0.2,-0.49,0.08,0.1389,,,,,
+scenarios,2x2,"six, i7",uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR,best of four references with 7-flit interposer buffers,THR,9,seed,10,-3.46,-3.71,-3.22,1.758e-10,,,,,
+scenarios,3x3,"six, i7",uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR,best of four references with 7-flit interposer buffers,THR,9,seed,10,3.25,2.7,3.8,2.529e-07,,,,,
+scenarios,4x4,"six, i7",uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR,best of four references with 7-flit interposer buffers,THR,9,seed,10,1.27,0.93,1.61,1.304e-05,,,,,
+scenarios,2x2,"six, i7",uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR,best of six references with 7-flit interposer buffers,LAT,9,seed,10,1.01,-1.37,3.46,0.3655,,,,,
+scenarios,3x3,"six, i7",uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR,best of six references with 7-flit interposer buffers,LAT,9,seed,10,2.46,1.63,3.3,8.282e-05,,,,,
+scenarios,4x4,"six, i7",uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR,best of six references with 7-flit interposer buffers,LAT,9,seed,10,-0.05,-0.93,0.83,0.8919,,,,,
+scenarios,2x2,"six, i7",uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR,best of four references with 7-flit interposer buffers,LAT,9,seed,10,-0.45,-2.69,1.84,0.663,,,,,
+scenarios,3x3,"six, i7",uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR,best of four references with 7-flit interposer buffers,LAT,9,seed,10,-1.6,-2.48,-0.72,0.002719,,,,,
+scenarios,4x4,"six, i7",uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR,best of four references with 7-flit interposer buffers,LAT,9,seed,10,-2.4,-3.91,-0.87,0.006417,,,,,
+scenarios,2x2,"six, i7",uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_T,best of six references with 7-flit interposer buffers,THR,9,seed,10,-3.62,-3.82,-3.42,1.628e-11,,,,,
+scenarios,3x3,"six, i7",uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_T,best of six references with 7-flit interposer buffers,THR,9,seed,10,-4.24,-4.76,-3.71,2.425e-08,,,,,
+scenarios,4x4,"six, i7",uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_T,best of six references with 7-flit interposer buffers,THR,9,seed,10,-0.2,-0.49,0.08,0.1389,,,,,
+scenarios,2x2,"six, i7",uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_T,best of four references with 7-flit interposer buffers,THR,9,seed,10,-3.49,-3.75,-3.23,2.309e-10,,,,,
+scenarios,3x3,"six, i7",uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_T,best of four references with 7-flit interposer buffers,THR,9,seed,10,3.25,2.7,3.8,2.529e-07,,,,,
+scenarios,4x4,"six, i7",uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_T,best of four references with 7-flit interposer buffers,THR,9,seed,10,1.27,0.93,1.61,1.304e-05,,,,,
+scenarios,2x2,"six, i7",uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_T,best of six references with 7-flit interposer buffers,LAT,9,seed,10,0.81,-1.51,3.18,0.4531,,,,,
+scenarios,3x3,"six, i7",uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_T,best of six references with 7-flit interposer buffers,LAT,9,seed,10,2.46,1.63,3.3,8.282e-05,,,,,
+scenarios,4x4,"six, i7",uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_T,best of six references with 7-flit interposer buffers,LAT,9,seed,10,-0.05,-0.93,0.83,0.8919,,,,,
+scenarios,2x2,"six, i7",uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_T,best of four references with 7-flit interposer buffers,LAT,9,seed,10,-0.65,-2.83,1.57,0.5195,,,,,
+scenarios,3x3,"six, i7",uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_T,best of four references with 7-flit interposer buffers,LAT,9,seed,10,-1.6,-2.48,-0.72,0.002719,,,,,
+scenarios,4x4,"six, i7",uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_T,best of four references with 7-flit interposer buffers,LAT,9,seed,10,-2.4,-3.91,-0.87,0.006417,,,,,
+scenarios,2x2,"six, i7",uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_N,best of six references with 7-flit interposer buffers,THR,9,seed,10,-3.59,-3.79,-3.39,1.955e-11,,,,,
+scenarios,3x3,"six, i7",uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_N,best of six references with 7-flit interposer buffers,THR,9,seed,10,-4.24,-4.76,-3.71,2.425e-08,,,,,
+scenarios,4x4,"six, i7",uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_N,best of six references with 7-flit interposer buffers,THR,9,seed,10,-0.2,-0.49,0.08,0.1389,,,,,
+scenarios,2x2,"six, i7",uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_N,best of four references with 7-flit interposer buffers,THR,9,seed,10,-3.46,-3.71,-3.22,1.758e-10,,,,,
+scenarios,3x3,"six, i7",uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_N,best of four references with 7-flit interposer buffers,THR,9,seed,10,3.25,2.7,3.8,2.529e-07,,,,,
+scenarios,4x4,"six, i7",uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_N,best of four references with 7-flit interposer buffers,THR,9,seed,10,1.27,0.93,1.61,1.304e-05,,,,,
+scenarios,2x2,"six, i7",uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_N,best of six references with 7-flit interposer buffers,LAT,9,seed,10,1.01,-1.37,3.46,0.3655,,,,,
+scenarios,3x3,"six, i7",uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_N,best of six references with 7-flit interposer buffers,LAT,9,seed,10,2.46,1.63,3.3,8.282e-05,,,,,
+scenarios,4x4,"six, i7",uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_N,best of six references with 7-flit interposer buffers,LAT,9,seed,10,-0.05,-0.93,0.83,0.8919,,,,,
+scenarios,2x2,"six, i7",uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_N,best of four references with 7-flit interposer buffers,LAT,9,seed,10,-0.45,-2.69,1.84,0.663,,,,,
+scenarios,3x3,"six, i7",uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_N,best of four references with 7-flit interposer buffers,LAT,9,seed,10,-1.6,-2.48,-0.72,0.002719,,,,,
+scenarios,4x4,"six, i7",uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_N,best of four references with 7-flit interposer buffers,LAT,9,seed,10,-2.4,-3.91,-0.87,0.006417,,,,,
+scenarios,2x2,"per model, i7",uniform,design,best of six references with 7-flit interposer buffers,THR,9,seed,10,-6.91,-7.46,-6.35,6.378e-10,,,,,LaBFAR_T
+scenarios,3x3,"per model, i7",uniform,design,best of six references with 7-flit interposer buffers,THR,9,seed,10,2.75,1.64,3.87,0.0003146,,,,,LaBFAR_T
+scenarios,4x4,"per model, i7",uniform,design,best of six references with 7-flit interposer buffers,THR,9,seed,10,4.51,3.84,5.18,8.494e-08,,,,,LaBFAR_T
+scenarios,2x2,"per model, i7",uniform,design,best of four references with 7-flit interposer buffers,THR,9,seed,10,-6.91,-7.46,-6.35,6.378e-10,,,,,LaBFAR_T
+scenarios,3x3,"per model, i7",uniform,design,best of four references with 7-flit interposer buffers,THR,9,seed,10,2.75,1.64,3.87,0.0003146,,,,,LaBFAR_T
+scenarios,4x4,"per model, i7",uniform,design,best of four references with 7-flit interposer buffers,THR,9,seed,10,4.51,3.84,5.18,8.494e-08,,,,,LaBFAR_T
+scenarios,2x2,"per model, i7",uniform,design,best of six references with 7-flit interposer buffers,LAT,9,seed,10,5.37,3.78,6.99,2.832e-05,,,,,LaBFAR_T
+scenarios,3x3,"per model, i7",uniform,design,best of six references with 7-flit interposer buffers,LAT,9,seed,10,-5.11,-6.83,-3.36,0.0001138,,,,,LaBFAR_T
+scenarios,4x4,"per model, i7",uniform,design,best of six references with 7-flit interposer buffers,LAT,9,seed,10,-3.91,-4.63,-3.18,7.949e-07,,,,,LaBFAR_T
+scenarios,2x2,"per model, i7",localized,design,best of six references with 7-flit interposer buffers,THR,9,seed,10,-12.71,-13.35,-12.07,1.222e-11,,,,,LaBFAR_T
+scenarios,3x3,"per model, i7",localized,design,best of six references with 7-flit interposer buffers,THR,9,seed,10,-5.54,-6.44,-4.64,2.767e-07,,,,,LaBFAR_T
+scenarios,4x4,"per model, i7",localized,design,best of six references with 7-flit interposer buffers,THR,9,seed,10,-2.09,-2.62,-1.56,9.603e-06,,,,,LaBFAR_T
+scenarios,2x2,"per model, i7",localized,design,best of four references with 7-flit interposer buffers,THR,9,seed,10,-12.71,-13.35,-12.07,1.222e-11,,,,,LaBFAR_T
+scenarios,3x3,"per model, i7",localized,design,best of four references with 7-flit interposer buffers,THR,9,seed,10,-5.54,-6.44,-4.64,2.767e-07,,,,,LaBFAR_T
+scenarios,4x4,"per model, i7",localized,design,best of four references with 7-flit interposer buffers,THR,9,seed,10,-2.09,-2.62,-1.56,9.603e-06,,,,,LaBFAR_T
+scenarios,2x2,"per model, i7",localized,design,best of six references with 7-flit interposer buffers,LAT,9,seed,10,11.47,10.63,12.31,1.148e-10,,,,,LaBFAR_T
+scenarios,3x3,"per model, i7",localized,design,best of six references with 7-flit interposer buffers,LAT,9,seed,10,6.26,4.83,7.7,3.157e-06,,,,,LaBFAR_T
+scenarios,4x4,"per model, i7",localized,design,best of six references with 7-flit interposer buffers,LAT,9,seed,10,2.02,1.18,2.87,0.0003957,,,,,LaBFAR_T
+scenarios,2x2,"per model, i7",hotspot,design,best of six references with 7-flit interposer buffers,THR,9,seed,10,1.8,0.96,2.64,0.0008649,,,,,LaBFAR_T
+scenarios,3x3,"per model, i7",hotspot,design,best of six references with 7-flit interposer buffers,THR,9,seed,10,1.42,0.17,2.68,0.03018,,,,,LaBFAR_T
+scenarios,4x4,"per model, i7",hotspot,design,best of six references with 7-flit interposer buffers,THR,9,seed,10,1.46,0.44,2.48,0.009941,,,,,LaBFAR_T
+scenarios,2x2,"per model, i7",hotspot,design,best of four references with 7-flit interposer buffers,THR,9,seed,10,1.8,0.96,2.64,0.0008649,,,,,LaBFAR_T
+scenarios,3x3,"per model, i7",hotspot,design,best of four references with 7-flit interposer buffers,THR,9,seed,10,1.42,0.17,2.68,0.03018,,,,,LaBFAR_T
+scenarios,4x4,"per model, i7",hotspot,design,best of four references with 7-flit interposer buffers,THR,9,seed,10,1.61,0.62,2.6,0.004921,,,,,LaBFAR_T
+scenarios,2x2,"per model, i7",hotspot,design,best of six references with 7-flit interposer buffers,LAT,9,seed,10,-3.4,-4.32,-2.46,1.986e-05,,,,,LaBFAR_T
+scenarios,3x3,"per model, i7",hotspot,design,best of six references with 7-flit interposer buffers,LAT,9,seed,10,-5.13,-5.53,-4.72,4.93e-10,,,,,LaBFAR_T
+scenarios,4x4,"per model, i7",hotspot,design,best of six references with 7-flit interposer buffers,LAT,9,seed,10,-4.71,-5.0,-4.42,4.696e-11,,,,,LaBFAR_T
+scenarios,2x2,"per model, i7",chipperm,design,best of six references with 7-flit interposer buffers,THR,9,seed,10,2.2,1.89,2.51,5.303e-08,,,,,LaBFAR_T
+scenarios,3x3,"per model, i7",chipperm,design,best of six references with 7-flit interposer buffers,THR,9,seed,10,-17.63,-18.05,-17.21,1.844e-14,,,,,LaBFAR_T
+scenarios,4x4,"per model, i7",chipperm,design,best of six references with 7-flit interposer buffers,THR,9,seed,10,-1.64,-1.9,-1.38,1.808e-07,,,,,LaBFAR_T
+scenarios,2x2,"per model, i7",chipperm,design,best of four references with 7-flit interposer buffers,THR,9,seed,10,2.92,2.36,3.5,8.92e-07,,,,,LaBFAR_T
+scenarios,3x3,"per model, i7",chipperm,design,best of four references with 7-flit interposer buffers,THR,9,seed,10,25.93,24.99,26.88,1.352e-13,,,,,LaBFAR_T
+scenarios,4x4,"per model, i7",chipperm,design,best of four references with 7-flit interposer buffers,THR,9,seed,10,3.17,2.77,3.57,2.23e-08,,,,,LaBFAR_T
+scenarios,2x2,"per model, i7",chipperm,design,best of six references with 7-flit interposer buffers,LAT,9,seed,10,-11.74,-14.67,-8.72,1.509e-05,,,,,LaBFAR_T
+scenarios,3x3,"per model, i7",chipperm,design,best of six references with 7-flit interposer buffers,LAT,9,seed,10,4.31,3.92,4.7,1.087e-09,,,,,LaBFAR_T
+scenarios,4x4,"per model, i7",chipperm,design,best of six references with 7-flit interposer buffers,LAT,9,seed,10,-3.32,-4.35,-2.28,5.355e-05,,,,,LaBFAR_T
+scenarios,2x2,"per model, i7",chiptrans,design,best of six references with 7-flit interposer buffers,THR,9,seed,10,0.97,0.78,1.15,7.898e-07,,,,,LaBFAR_T
+scenarios,3x3,"per model, i7",chiptrans,design,best of six references with 7-flit interposer buffers,THR,9,seed,10,0.2,-0.03,0.44,0.08416,,,,,LaBFAR_T
+scenarios,4x4,"per model, i7",chiptrans,design,best of six references with 7-flit interposer buffers,THR,9,seed,10,0.16,0.05,0.28,0.009396,,,,,LaBFAR_T
+scenarios,2x2,"per model, i7",chiptrans,design,best of four references with 7-flit interposer buffers,THR,9,seed,10,1.07,0.87,1.27,7.077e-07,,,,,LaBFAR_T
+scenarios,3x3,"per model, i7",chiptrans,design,best of four references with 7-flit interposer buffers,THR,9,seed,10,2.95,2.52,3.38,6.877e-08,,,,,LaBFAR_T
+scenarios,4x4,"per model, i7",chiptrans,design,best of four references with 7-flit interposer buffers,THR,9,seed,10,4.14,3.99,4.29,2.952e-13,,,,,LaBFAR_T
+scenarios,2x2,"per model, i7",chiptrans,design,best of six references with 7-flit interposer buffers,LAT,9,seed,10,-11.11,-15.06,-6.96,0.0002451,,,,,LaBFAR_T
+scenarios,3x3,"per model, i7",chiptrans,design,best of six references with 7-flit interposer buffers,LAT,9,seed,10,-4.32,-6.2,-2.39,0.0007266,,,,,LaBFAR_T
+scenarios,4x4,"per model, i7",chiptrans,design,best of six references with 7-flit interposer buffers,LAT,9,seed,10,-22.12,-26.09,-17.94,1.866e-06,,,,,LaBFAR_T
+scenarios,2x2,"per model, i7",movinghot,design,best of six references with 7-flit interposer buffers,THR,9,seed,10,-6.09,-7.24,-4.93,1.075e-06,,,,,LaBFAR_T
+scenarios,3x3,"per model, i7",movinghot,design,best of six references with 7-flit interposer buffers,THR,9,seed,10,-5.05,-6.99,-3.08,0.0002923,,,,,LaBFAR_T
+scenarios,4x4,"per model, i7",movinghot,design,best of six references with 7-flit interposer buffers,THR,9,seed,10,-3.42,-4.53,-2.3,7.619e-05,,,,,LaBFAR_T
+scenarios,2x2,"per model, i7",movinghot,design,best of four references with 7-flit interposer buffers,THR,9,seed,10,-6.09,-7.24,-4.93,1.075e-06,,,,,LaBFAR_T
+scenarios,3x3,"per model, i7",movinghot,design,best of four references with 7-flit interposer buffers,THR,9,seed,10,-5.05,-6.99,-3.08,0.0002923,,,,,LaBFAR_T
+scenarios,4x4,"per model, i7",movinghot,design,best of four references with 7-flit interposer buffers,THR,9,seed,10,-3.42,-4.53,-2.3,7.619e-05,,,,,LaBFAR_T
+scenarios,2x2,"per model, i7",movinghot,design,best of six references with 7-flit interposer buffers,LAT,9,seed,10,17.89,8.63,27.94,0.00138,,,,,LaBFAR_T
+scenarios,3x3,"per model, i7",movinghot,design,best of six references with 7-flit interposer buffers,LAT,9,seed,10,21.21,16.84,25.75,8.625e-07,,,,,LaBFAR_T
+scenarios,4x4,"per model, i7",movinghot,design,best of six references with 7-flit interposer buffers,LAT,9,seed,10,41.72,36.24,47.41,9.01e-09,,,,,LaBFAR_T
+scenarios,2x2,i7 cell,hotspot,DeFT_P_T_i7,DeFT_P_i7,THR,9,seed,10,14.05,12.62,15.5,2.137e-09,,,,,
+scenarios,2x2,i7 cell,hotspot,DeFT_P_T_i7,DeFT_P_i7,LAT,9,seed,10,-47.38,-56.15,-36.85,2.287e-05,,,,,
+scenarios,2x2,i7 cell,hotspot,DeFT_P_T_i7,DeFT_P_i7,P99,9,seed,10,-69.26,-75.68,-61.15,1.193e-06,,,,,
+scenarios,2x2,i7 cell,hotspot,design,DeFT_P_T_i7,THR,9,seed,10,5.26,3.87,6.67,1.082e-05,,,,,LaBFAR_T
+scenarios,2x2,i7 cell,hotspot,design,DeFT_P_T_i7,LAT,9,seed,10,-3.4,-4.32,-2.46,1.986e-05,,,,,LaBFAR_T
+scenarios,3x3,i7 cell,hotspot,DeFT_P_T_i7,DeFT_P_i7,THR,9,seed,10,8.38,7.3,9.47,2.049e-08,,,,,
+scenarios,3x3,i7 cell,hotspot,DeFT_P_T_i7,DeFT_P_i7,LAT,9,seed,10,-34.21,-43.02,-24.04,0.0001005,,,,,
+scenarios,3x3,i7 cell,hotspot,DeFT_P_T_i7,DeFT_P_i7,P99,9,seed,10,-61.96,-71.86,-48.57,4.817e-05,,,,,
+scenarios,3x3,i7 cell,hotspot,design,DeFT_P_T_i7,THR,9,seed,10,10.52,8.85,12.22,1.25e-07,,,,,LaBFAR_T
+scenarios,3x3,i7 cell,hotspot,design,DeFT_P_T_i7,LAT,9,seed,10,-16.33,-21.2,-11.15,8.65e-05,,,,,LaBFAR_T
+scenarios,4x4,i7 cell,hotspot,DeFT_P_T_i7,DeFT_P_i7,THR,9,seed,10,5.25,4.26,6.26,6.885e-07,,,,,
+scenarios,4x4,i7 cell,hotspot,DeFT_P_T_i7,DeFT_P_i7,LAT,9,seed,10,-22.67,-29.46,-15.22,0.0001365,,,,,
+scenarios,4x4,i7 cell,hotspot,DeFT_P_T_i7,DeFT_P_i7,P99,9,seed,10,-49.54,-57.63,-39.9,9.774e-06,,,,,
+scenarios,4x4,i7 cell,hotspot,design,DeFT_P_T_i7,THR,9,seed,10,15.26,12.14,18.47,9.521e-07,,,,,LaBFAR_T
+scenarios,4x4,i7 cell,hotspot,design,DeFT_P_T_i7,LAT,9,seed,10,-23.39,-29.57,-16.67,5.238e-05,,,,,LaBFAR_T
+scenarios,3x3,i7 cell,hotspot,DeFT_B_T_i7,DeFT_B_i7,THR,9,seed,10,-0.19,-1.34,0.98,0.7263,,,,,
+scenarios,3x3,i7 cell,hotspot,DeFT_B_T_i7,DeFT_B_i7,LAT,9,seed,10,0.48,0.02,0.94,0.04216,,,,,
+scenarios,3x3,i7 cell,hotspot,DeFT_B_T_i7,DeFT_B_i7,P99,9,seed,10,5.87,2.96,8.87,0.00125,,,,,
+scenarios,3x3,i7 cell,hotspot,design,DeFT_B_T_i7,THR,9,seed,10,1.6,0.65,2.57,0.00425,,,,,LaBFAR_T
+scenarios,3x3,i7 cell,hotspot,design,DeFT_B_T_i7,LAT,9,seed,10,-5.58,-6.14,-5.02,4.038e-09,,,,,LaBFAR_T
+scenarios,4x4,i7 cell,hotspot,DeFT_B_T_i7,DeFT_B_i7,THR,9,seed,10,0.15,-0.47,0.78,0.5996,,,,,
+scenarios,4x4,i7 cell,hotspot,DeFT_B_T_i7,DeFT_B_i7,LAT,9,seed,10,-0.01,-0.26,0.24,0.9486,,,,,
+scenarios,4x4,i7 cell,hotspot,DeFT_B_T_i7,DeFT_B_i7,P99,9,seed,10,0.1,-1.67,1.91,0.8982,,,,,
+scenarios,4x4,i7 cell,hotspot,design,DeFT_B_T_i7,THR,9,seed,10,1.46,0.44,2.48,0.009941,,,,,LaBFAR_T
+scenarios,4x4,i7 cell,hotspot,design,DeFT_B_T_i7,LAT,9,seed,10,-4.71,-5.0,-4.42,4.696e-11,,,,,LaBFAR_T
+scenarios,2x2,i7 cell,chipperm,DeFT_B_T_i7,DeFT_B_i7,THR,9,seed,10,68.53,67.82,69.24,4.999e-19,,,,,
+scenarios,2x2,i7 cell,chipperm,DeFT_B_T_i7,DeFT_B_i7,LAT,9,seed,10,-91.0,-91.43,-90.54,2.159e-15,,,,,
+scenarios,2x2,i7 cell,chipperm,DeFT_B_T_i7,DeFT_B_i7,P99,9,seed,10,-94.67,-95.08,-94.22,2.941e-14,,,,,
+scenarios,2x2,i7 cell,chipperm,design,DeFT_B_T_i7,THR,9,seed,10,2.2,1.89,2.51,5.303e-08,,,,,LaBFAR_T
+scenarios,2x2,i7 cell,chipperm,design,DeFT_B_T_i7,LAT,9,seed,10,-20.55,-22.1,-18.97,7.796e-10,,,,,LaBFAR_T
+scenarios,3x3,i7 cell,chipperm,DeFT_B_T_i7,DeFT_B_i7,THR,9,seed,10,52.88,51.83,53.94,2.634e-16,,,,,
+scenarios,3x3,i7 cell,chipperm,DeFT_B_T_i7,DeFT_B_i7,LAT,9,seed,10,-68.27,-72.17,-63.81,1.002e-08,,,,,
+scenarios,3x3,i7 cell,chipperm,DeFT_B_T_i7,DeFT_B_i7,P99,9,seed,10,-93.85,-94.73,-92.82,1.624e-11,,,,,
+scenarios,3x3,i7 cell,chipperm,design,DeFT_B_T_i7,THR,9,seed,10,-17.63,-18.05,-17.21,1.844e-14,,,,,LaBFAR_T
+scenarios,3x3,i7 cell,chipperm,design,DeFT_B_T_i7,LAT,9,seed,10,4.31,3.92,4.7,1.087e-09,,,,,LaBFAR_T
+scenarios,4x4,i7 cell,chipperm,DeFT_B_T_i7,DeFT_B_i7,THR,9,seed,10,109.56,107.99,111.14,3.81e-18,,,,,
+scenarios,4x4,i7 cell,chipperm,DeFT_B_T_i7,DeFT_B_i7,LAT,9,seed,10,-89.17,-89.49,-88.84,4.606e-17,,,,,
+scenarios,4x4,i7 cell,chipperm,DeFT_B_T_i7,DeFT_B_i7,P99,9,seed,10,-94.42,-94.69,-94.14,4.235e-16,,,,,
+scenarios,4x4,i7 cell,chipperm,design,DeFT_B_T_i7,THR,9,seed,10,-1.64,-1.9,-1.38,1.808e-07,,,,,LaBFAR_T
+scenarios,4x4,i7 cell,chipperm,design,DeFT_B_T_i7,LAT,9,seed,10,-10.81,-11.94,-9.66,8.37e-09,,,,,LaBFAR_T
+scenarios,2x2,i7 cell,chiptrans,DeFT_B_T_i7,DeFT_B_i7,THR,9,seed,10,14.46,14.14,14.78,2.529e-15,,,,,
+scenarios,2x2,i7 cell,chiptrans,DeFT_B_T_i7,DeFT_B_i7,LAT,9,seed,10,-86.64,-87.31,-85.93,1.619e-14,,,,,
+scenarios,2x2,i7 cell,chiptrans,DeFT_B_T_i7,DeFT_B_i7,P99,9,seed,10,-94.69,-95.12,-94.22,4.556e-14,,,,,
+scenarios,2x2,i7 cell,chiptrans,design,DeFT_B_T_i7,THR,9,seed,10,0.97,0.78,1.15,7.898e-07,,,,,LaBFAR_T
+scenarios,2x2,i7 cell,chiptrans,design,DeFT_B_T_i7,LAT,9,seed,10,-18.7,-20.53,-16.82,7.198e-09,,,,,LaBFAR_T
+scenarios,3x3,i7 cell,chiptrans,DeFT_B_T_i7,DeFT_B_i7,THR,9,seed,10,37.15,36.58,37.73,4.338e-17,,,,,
+scenarios,3x3,i7 cell,chiptrans,DeFT_B_T_i7,DeFT_B_i7,LAT,9,seed,10,-86.04,-86.73,-85.32,1.542e-14,,,,,
+scenarios,3x3,i7 cell,chiptrans,DeFT_B_T_i7,DeFT_B_i7,P99,9,seed,10,-94.29,-94.61,-93.95,1.866e-15,,,,,
+scenarios,3x3,i7 cell,chiptrans,design,DeFT_B_T_i7,THR,9,seed,10,0.2,-0.03,0.44,0.08416,,,,,LaBFAR_T
+scenarios,3x3,i7 cell,chiptrans,design,DeFT_B_T_i7,LAT,9,seed,10,-7.78,-8.63,-6.93,9.38e-09,,,,,LaBFAR_T
+scenarios,4x4,i7 cell,chiptrans,DeFT_B_T_i7,DeFT_B_i7,THR,9,seed,10,54.57,53.79,55.36,1.357e-17,,,,,
+scenarios,4x4,i7 cell,chiptrans,DeFT_B_T_i7,DeFT_B_i7,LAT,9,seed,10,-83.41,-84.52,-82.23,5.967e-13,,,,,
+scenarios,4x4,i7 cell,chiptrans,DeFT_B_T_i7,DeFT_B_i7,P99,9,seed,10,-89.58,-91.08,-87.82,1.116e-10,,,,,
+scenarios,4x4,i7 cell,chiptrans,design,DeFT_B_T_i7,THR,9,seed,10,0.16,0.05,0.28,0.009396,,,,,LaBFAR_T
+scenarios,4x4,i7 cell,chiptrans,design,DeFT_B_T_i7,LAT,9,seed,10,-22.12,-26.09,-17.94,1.866e-06,,,,,LaBFAR_T
+scenarios,2x2,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR,DeFT_P_T,THR,10,seed,10,4.65,4.38,4.92,1.958e-11,,,,,
+scenarios,3x3,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR,DeFT_P_T,THR,10,seed,10,12.53,12.18,12.88,1.992e-14,,,,,
+scenarios,4x4,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR,DeFT_P_T,THR,10,seed,10,10.81,10.36,11.26,7.581e-13,,,,,
+scenarios,2x2,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR,DeFT_P_T,THR,11,seed,10,4.57,4.33,4.81,9.309e-12,,,,,
+scenarios,3x3,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR,DeFT_P_T,THR,11,seed,10,12.01,11.42,12.6,3.268e-12,,,,,
+scenarios,4x4,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR,DeFT_P_T,THR,11,seed,10,10.4,9.86,10.94,5.727e-12,,,,,
+scenarios,2x2,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR,best of seven references,THR,10,seed,10,-1.11,-1.4,-0.83,1.084e-05,,,,,
+scenarios,3x3,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR,best of seven references,THR,10,seed,10,-1.01,-1.37,-0.64,0.000156,,,,,
+scenarios,4x4,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR,best of seven references,THR,10,seed,10,3.93,3.41,4.45,3.11e-08,,,,,
+scenarios,2x2,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR,best of seven references,THR,11,seed,10,-1.42,-1.76,-1.09,5.487e-06,,,,,
+scenarios,3x3,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR,best of seven references,THR,11,seed,10,-0.85,-1.35,-0.35,0.003909,,,,,
+scenarios,4x4,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR,best of seven references,THR,11,seed,10,3.88,3.41,4.35,1.455e-08,,,,,
+scenarios,2x2,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_T,DeFT_P_T,THR,10,seed,10,4.6,4.29,4.92,7.506e-11,,,,,
+scenarios,3x3,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_T,DeFT_P_T,THR,10,seed,10,12.53,12.18,12.88,1.992e-14,,,,,
+scenarios,4x4,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_T,DeFT_P_T,THR,10,seed,10,10.81,10.36,11.26,7.581e-13,,,,,
+scenarios,2x2,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_T,DeFT_P_T,THR,11,seed,10,4.6,4.3,4.91,6.785e-11,,,,,
+scenarios,3x3,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_T,DeFT_P_T,THR,11,seed,10,12.01,11.42,12.6,3.268e-12,,,,,
+scenarios,4x4,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_T,DeFT_P_T,THR,11,seed,10,10.4,9.86,10.94,5.727e-12,,,,,
+scenarios,2x2,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_T,best of seven references,THR,10,seed,10,-1.15,-1.43,-0.87,6.425e-06,,,,,
+scenarios,3x3,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_T,best of seven references,THR,10,seed,10,-1.01,-1.37,-0.64,0.000156,,,,,
+scenarios,4x4,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_T,best of seven references,THR,10,seed,10,3.93,3.41,4.45,3.11e-08,,,,,
+scenarios,2x2,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_T,best of seven references,THR,11,seed,10,-1.39,-1.67,-1.12,1.223e-06,,,,,
+scenarios,3x3,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_T,best of seven references,THR,11,seed,10,-0.85,-1.35,-0.35,0.003909,,,,,
+scenarios,4x4,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_T,best of seven references,THR,11,seed,10,3.88,3.41,4.35,1.455e-08,,,,,
+scenarios,2x2,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_N,DeFT_P_T,THR,10,seed,10,4.65,4.38,4.92,1.958e-11,,,,,
+scenarios,3x3,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_N,DeFT_P_T,THR,10,seed,10,12.53,12.18,12.88,1.992e-14,,,,,
+scenarios,4x4,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_N,DeFT_P_T,THR,10,seed,10,10.81,10.36,11.26,7.581e-13,,,,,
+scenarios,2x2,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_N,DeFT_P_T,THR,11,seed,10,4.57,4.33,4.81,9.309e-12,,,,,
+scenarios,3x3,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_N,DeFT_P_T,THR,11,seed,10,12.01,11.42,12.6,3.268e-12,,,,,
+scenarios,4x4,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_N,DeFT_P_T,THR,11,seed,10,10.4,9.86,10.94,5.727e-12,,,,,
+scenarios,2x2,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_N,best of seven references,THR,10,seed,10,-1.11,-1.4,-0.83,1.084e-05,,,,,
+scenarios,3x3,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_N,best of seven references,THR,10,seed,10,-1.01,-1.37,-0.64,0.000156,,,,,
+scenarios,4x4,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_N,best of seven references,THR,10,seed,10,3.93,3.41,4.45,3.11e-08,,,,,
+scenarios,2x2,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_N,best of seven references,THR,11,seed,10,-1.42,-1.76,-1.09,5.487e-06,,,,,
+scenarios,3x3,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_N,best of seven references,THR,11,seed,10,-0.85,-1.35,-0.35,0.003909,,,,,
+scenarios,4x4,the six of round 25,uniform+localized+hotspot+chipperm+chiptrans+movinghot,LaBFAR_N,best of seven references,THR,11,seed,10,3.88,3.41,4.35,1.455e-08,,,,,
+scenarios,2x2,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR,DeFT_P_T,THR,10,seed,10,-2.26,-2.56,-1.96,4.214e-08,,,,,
+scenarios,3x3,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR,DeFT_P_T,THR,10,seed,10,11.39,11.04,11.75,5.811e-14,,,,,
+scenarios,4x4,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR,DeFT_P_T,THR,10,seed,10,10.7,10.32,11.09,2.156e-13,,,,,
+scenarios,2x2,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR,DeFT_P_T,THR,11,seed,10,-2.51,-2.77,-2.25,4.51e-09,,,,,
+scenarios,3x3,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR,DeFT_P_T,THR,11,seed,10,11.0,10.63,11.36,1.058e-13,,,,,
+scenarios,4x4,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR,DeFT_P_T,THR,11,seed,10,10.35,9.9,10.8,1.08e-12,,,,,
+scenarios,2x2,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR,best of seven references,THR,10,seed,10,-10.07,-10.35,-9.79,6.06e-14,,,,,
+scenarios,3x3,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR,best of seven references,THR,10,seed,10,-1.03,-1.31,-0.75,1.805e-05,,,,,
+scenarios,4x4,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR,best of seven references,THR,10,seed,10,3.16,2.94,3.37,8.6e-11,,,,,
+scenarios,2x2,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR,best of seven references,THR,11,seed,10,-11.86,-12.06,-11.66,6.835e-16,,,,,
+scenarios,3x3,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR,best of seven references,THR,11,seed,10,-2.12,-2.38,-1.86,2.175e-08,,,,,
+scenarios,4x4,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR,best of seven references,THR,11,seed,10,2.24,2.02,2.46,2.192e-09,,,,,
+scenarios,2x2,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_T,DeFT_P_T,THR,10,seed,10,-1.08,-1.37,-0.79,1.465e-05,,,,,
+scenarios,3x3,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_T,DeFT_P_T,THR,10,seed,10,11.55,11.25,11.86,1.27e-14,,,,,
+scenarios,4x4,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_T,DeFT_P_T,THR,10,seed,10,10.79,10.48,11.1,2.989e-14,,,,,
+scenarios,2x2,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_T,DeFT_P_T,THR,11,seed,10,-0.37,-0.55,-0.2,0.001053,,,,,
+scenarios,3x3,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_T,DeFT_P_T,THR,11,seed,10,11.24,10.88,11.6,6.556e-14,,,,,
+scenarios,4x4,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_T,DeFT_P_T,THR,11,seed,10,10.43,10.06,10.8,1.814e-13,,,,,
+scenarios,2x2,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_T,best of seven references,THR,10,seed,10,-8.98,-9.26,-8.71,1.177e-13,,,,,
+scenarios,3x3,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_T,best of seven references,THR,10,seed,10,-0.89,-1.09,-0.68,4.954e-06,,,,,
+scenarios,4x4,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_T,best of seven references,THR,10,seed,10,3.24,3.03,3.45,5.237e-11,,,,,
+scenarios,2x2,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_T,best of seven references,THR,11,seed,10,-9.93,-10.16,-9.69,1.098e-14,,,,,
+scenarios,3x3,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_T,best of seven references,THR,11,seed,10,-1.9,-2.16,-1.65,4.206e-08,,,,,
+scenarios,4x4,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_T,best of seven references,THR,11,seed,10,2.31,2.07,2.56,4.646e-09,,,,,
+scenarios,2x2,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_N,DeFT_P_T,THR,10,seed,10,-2.26,-2.56,-1.96,4.214e-08,,,,,
+scenarios,3x3,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_N,DeFT_P_T,THR,10,seed,10,11.39,11.04,11.75,5.811e-14,,,,,
+scenarios,4x4,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_N,DeFT_P_T,THR,10,seed,10,10.7,10.32,11.09,2.156e-13,,,,,
+scenarios,2x2,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_N,DeFT_P_T,THR,11,seed,10,-2.51,-2.77,-2.25,4.51e-09,,,,,
+scenarios,3x3,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_N,DeFT_P_T,THR,11,seed,10,11.0,10.63,11.36,1.058e-13,,,,,
+scenarios,4x4,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_N,DeFT_P_T,THR,11,seed,10,10.35,9.9,10.8,1.08e-12,,,,,
+scenarios,2x2,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_N,best of seven references,THR,10,seed,10,-10.07,-10.35,-9.79,6.06e-14,,,,,
+scenarios,3x3,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_N,best of seven references,THR,10,seed,10,-1.03,-1.31,-0.75,1.805e-05,,,,,
+scenarios,4x4,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_N,best of seven references,THR,10,seed,10,3.16,2.94,3.37,8.6e-11,,,,,
+scenarios,2x2,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_N,best of seven references,THR,11,seed,10,-11.86,-12.06,-11.66,6.835e-16,,,,,
+scenarios,3x3,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_N,best of seven references,THR,11,seed,10,-2.12,-2.38,-1.86,2.175e-08,,,,,
+scenarios,4x4,"tornado, neighbour, randperm",tornado+neighbour+randperm,LaBFAR_N,best of seven references,THR,11,seed,10,2.24,2.02,2.46,2.192e-09,,,,,
+scenarios,2x2,per model,uniform,design,best of seven references,THR,10,seed,10,-1.61,-2.31,-0.9,0.000615,,,,,LaBFAR_T
+scenarios,3x3,per model,uniform,design,best of seven references,THR,10,seed,10,9.79,9.09,10.48,9.626e-11,,,,,LaBFAR_T
+scenarios,4x4,per model,uniform,design,best of seven references,THR,10,seed,10,12.81,11.91,13.71,7.764e-11,,,,,LaBFAR_T
+scenarios,2x2,per model,uniform,design,best of seven references,THR,11,seed,10,-1.8,-2.38,-1.22,6.87e-05,,,,,LaBFAR_T
+scenarios,3x3,per model,uniform,design,best of seven references,THR,11,seed,10,9.68,8.83,10.55,7.1e-10,,,,,LaBFAR_T
+scenarios,4x4,per model,uniform,design,best of seven references,THR,11,seed,10,12.31,11.69,12.93,4.184e-12,,,,,LaBFAR_T
+scenarios,2x2,per model,localized,design,best of seven references,THR,10,seed,10,-7.81,-8.55,-7.05,3.095e-09,,,,,LaBFAR_T
+scenarios,3x3,per model,localized,design,best of seven references,THR,10,seed,10,0.62,-0.22,1.46,0.1294,,,,,LaBFAR_T
+scenarios,4x4,per model,localized,design,best of seven references,THR,10,seed,10,5.54,4.7,6.4,1.016e-07,,,,,LaBFAR_T
+scenarios,2x2,per model,localized,design,best of seven references,THR,11,seed,10,-7.85,-8.62,-7.08,3.621e-09,,,,,LaBFAR_T
+scenarios,3x3,per model,localized,design,best of seven references,THR,11,seed,10,0.59,-0.27,1.46,0.1551,,,,,LaBFAR_T
+scenarios,4x4,per model,localized,design,best of seven references,THR,11,seed,10,5.33,4.68,5.98,1.416e-08,,,,,LaBFAR_T
+scenarios,2x2,per model,hotspot,design,best of seven references,THR,10,seed,10,2.82,1.84,3.81,0.0001045,,,,,LaBFAR_T
+scenarios,3x3,per model,hotspot,design,best of seven references,THR,10,seed,10,2.48,1.14,3.83,0.00227,,,,,LaBFAR_T
+scenarios,4x4,per model,hotspot,design,best of seven references,THR,10,seed,10,2.58,0.77,4.42,0.01011,,,,,LaBFAR_T
+scenarios,2x2,per model,hotspot,design,best of seven references,THR,11,seed,10,2.99,1.86,4.13,0.0001907,,,,,LaBFAR_T
+scenarios,3x3,per model,hotspot,design,best of seven references,THR,11,seed,10,2.27,0.82,3.74,0.00613,,,,,LaBFAR_T
+scenarios,4x4,per model,hotspot,design,best of seven references,THR,11,seed,10,2.59,0.7,4.52,0.01252,,,,,LaBFAR_T
+scenarios,2x2,per model,chipperm,design,best of seven references,THR,10,seed,10,4.27,4.01,4.52,2.485e-11,,,,,LaBFAR_T
+scenarios,3x3,per model,chipperm,design,best of seven references,THR,10,seed,10,-16.58,-16.79,-16.38,4.884e-17,,,,,LaBFAR_T
+scenarios,4x4,per model,chipperm,design,best of seven references,THR,10,seed,10,0.66,0.47,0.86,2.777e-05,,,,,LaBFAR_T
+scenarios,2x2,per model,chipperm,design,best of seven references,THR,11,seed,10,4.27,4.02,4.52,1.839e-11,,,,,LaBFAR_T
+scenarios,3x3,per model,chipperm,design,best of seven references,THR,11,seed,10,-15.87,-16.06,-15.68,3.482e-17,,,,,LaBFAR_T
+scenarios,4x4,per model,chipperm,design,best of seven references,THR,11,seed,10,0.65,0.47,0.83,1.815e-05,,,,,LaBFAR_T
+scenarios,2x2,per model,chiptrans,design,best of seven references,THR,10,seed,10,-0.28,-0.74,0.19,0.2142,,,,,LaBFAR_T
+scenarios,3x3,per model,chiptrans,design,best of seven references,THR,10,seed,10,1.87,1.62,2.13,4.222e-08,,,,,LaBFAR_T
+scenarios,4x4,per model,chiptrans,design,best of seven references,THR,10,seed,10,2.24,2.1,2.37,3.33e-11,,,,,LaBFAR_T
+scenarios,2x2,per model,chiptrans,design,best of seven references,THR,11,seed,10,-1.65,-2.08,-1.22,1.301e-05,,,,,LaBFAR_T
+scenarios,3x3,per model,chiptrans,design,best of seven references,THR,11,seed,10,1.63,1.44,1.81,8.834e-09,,,,,LaBFAR_T
+scenarios,4x4,per model,chiptrans,design,best of seven references,THR,11,seed,10,1.97,1.87,2.08,1.295e-11,,,,,LaBFAR_T
+scenarios,2x2,per model,movinghot,design,best of seven references,THR,10,seed,10,-3.8,-5.04,-2.55,8.019e-05,,,,,LaBFAR_T
+scenarios,3x3,per model,movinghot,design,best of seven references,THR,10,seed,10,-2.17,-3.13,-1.2,0.0007004,,,,,LaBFAR_T
+scenarios,4x4,per model,movinghot,design,best of seven references,THR,10,seed,10,0.24,-1.68,2.21,0.782,,,,,LaBFAR_T
+scenarios,2x2,per model,movinghot,design,best of seven references,THR,11,seed,10,-3.8,-5.04,-2.55,8.019e-05,,,,,LaBFAR_T
+scenarios,3x3,per model,movinghot,design,best of seven references,THR,11,seed,10,-1.55,-3.1,0.03,0.0541,,,,,LaBFAR_T
+scenarios,4x4,per model,movinghot,design,best of seven references,THR,11,seed,10,0.88,-1.06,2.87,0.334,,,,,LaBFAR_T
+scenarios,2x2,per model,tornado,design,best of seven references,THR,10,seed,10,-19.26,-19.52,-19.01,9.959e-17,,,,,LaBFAR_T
+scenarios,3x3,per model,tornado,design,best of seven references,THR,10,seed,10,-11.88,-12.06,-11.7,2.312e-16,,,,,LaBFAR_T
+scenarios,4x4,per model,tornado,design,best of seven references,THR,10,seed,10,-5.8,-5.92,-5.67,5.487e-15,,,,,LaBFAR_T
+scenarios,2x2,per model,tornado,design,best of seven references,THR,11,seed,10,-20.21,-20.62,-19.79,6.01e-15,,,,,LaBFAR_T
+scenarios,3x3,per model,tornado,design,best of seven references,THR,11,seed,10,-11.95,-12.1,-11.8,4.697e-17,,,,,LaBFAR_T
+scenarios,4x4,per model,tornado,design,best of seven references,THR,11,seed,10,-5.77,-5.88,-5.67,1.178e-15,,,,,LaBFAR_T
+scenarios,2x2,per model,neighbour,design,best of seven references,THR,10,seed,10,5.07,4.34,5.81,6.481e-08,,,,,LaBFAR_T
+scenarios,3x3,per model,neighbour,design,best of seven references,THR,10,seed,10,1.79,1.38,2.21,3.866e-06,,,,,LaBFAR_T
+scenarios,4x4,per model,neighbour,design,best of seven references,THR,10,seed,10,5.44,5.15,5.72,7.493e-12,,,,,LaBFAR_T
+scenarios,2x2,per model,neighbour,design,best of seven references,THR,11,seed,10,5.14,4.53,5.75,1.11e-08,,,,,LaBFAR_T
+scenarios,3x3,per model,neighbour,design,best of seven references,THR,11,seed,10,2.01,1.34,2.68,7.415e-05,,,,,LaBFAR_T
+scenarios,4x4,per model,neighbour,design,best of seven references,THR,11,seed,10,5.46,5.15,5.77,1.535e-11,,,,,LaBFAR_T
+scenarios,2x2,per model,randperm,design,best of seven references,THR,10,seed,10,-11.11,-11.57,-10.66,1.879e-12,,,,,LaBFAR_T
+scenarios,3x3,per model,randperm,design,best of seven references,THR,10,seed,10,8.54,8.19,8.89,7.308e-13,,,,,LaBFAR_T
+scenarios,4x4,per model,randperm,design,best of seven references,THR,10,seed,10,10.79,10.37,11.2,3.761e-13,,,,,LaBFAR_T
+scenarios,2x2,per model,randperm,design,best of seven references,THR,11,seed,10,-12.89,-13.37,-12.41,8.736e-13,,,,,LaBFAR_T
+scenarios,3x3,per model,randperm,design,best of seven references,THR,11,seed,10,5.09,4.59,5.6,2.421e-09,,,,,LaBFAR_T
+scenarios,4x4,per model,randperm,design,best of seven references,THR,11,seed,10,7.78,7.07,8.48,9.027e-10,,,,,LaBFAR_T
+fault patterns,2x2,1/16,hotspot,DeFT_P_T,DeFT_P,THR,9,pattern,16,19.77,17.23,22.36,1.509e-11,0,,,,
+fault patterns,2x2,1/16,hotspot,DeFT_P_T,DeFT_P,LAT,9,pattern,16,-56.82,-61.95,-51.0,4.378e-10,0,,,,
+fault patterns,2x2,1/16,hotspot,DeFT_B_T,DeFT_B,THR,9,pattern,16,0.67,-0.18,1.54,0.1147,2,,,,
+fault patterns,2x2,1/16,hotspot,DeFT_B_T,DeFT_B,LAT,9,pattern,16,-0.04,-0.91,0.84,0.9294,5,,,,
+fault patterns,2x2,1/16,hotspot,LaBFAR_T,LaBFAR,THR,9,pattern,16,0.55,-0.42,1.52,0.2458,9,,,,
+fault patterns,2x2,1/16,hotspot,LaBFAR_T,LaBFAR,LAT,9,pattern,16,-0.74,-1.33,-0.14,0.01928,5,,,,
+fault patterns,2x2,2/16,hotspot,DeFT_P_T,DeFT_P,THR,9,pattern,16,21.45,19.04,23.91,1.991e-12,0,,,,
+fault patterns,2x2,2/16,hotspot,DeFT_P_T,DeFT_P,LAT,9,pattern,16,-59.5,-64.73,-53.5,5.44e-10,0,,,,
+fault patterns,2x2,2/16,hotspot,DeFT_B_T,DeFT_B,THR,9,pattern,16,0.83,-0.2,1.86,0.1066,3,,,,
+fault patterns,2x2,2/16,hotspot,DeFT_B_T,DeFT_B,LAT,9,pattern,16,-0.2,-0.85,0.47,0.5367,6,,,,
+fault patterns,2x2,2/16,hotspot,LaBFAR_T,LaBFAR,THR,9,pattern,16,1.0,-0.19,2.21,0.09497,5,,,,
+fault patterns,2x2,2/16,hotspot,LaBFAR_T,LaBFAR,LAT,9,pattern,16,-0.34,-1.06,0.39,0.3336,8,,,,
+fault patterns,2x2,4/16,hotspot,DeFT_P_T,DeFT_P,THR,9,pattern,16,21.64,19.81,23.5,3.006e-14,0,,,,
+fault patterns,2x2,4/16,hotspot,DeFT_P_T,DeFT_P,LAT,9,pattern,16,-55.55,-61.1,-49.2,1.516e-09,0,,,,
+fault patterns,2x2,4/16,hotspot,DeFT_B_T,DeFT_B,THR,9,pattern,16,0.79,-0.15,1.73,0.09393,6,,,,
+fault patterns,2x2,4/16,hotspot,DeFT_B_T,DeFT_B,LAT,9,pattern,16,-1.05,-2.1,0.03,0.05493,5,,,,
+fault patterns,2x2,4/16,hotspot,LaBFAR_T,LaBFAR,THR,9,pattern,16,1.1,0.24,1.96,0.01523,3,,,,
+fault patterns,2x2,4/16,hotspot,LaBFAR_T,LaBFAR,LAT,9,pattern,16,-0.41,-0.94,0.13,0.1239,5,,,,
+fault patterns,2x2,8/16,hotspot,DeFT_P_T,DeFT_P,THR,9,pattern,16,5.66,1.61,9.88,0.008964,4,,,,
+fault patterns,2x2,8/16,hotspot,DeFT_P_T,DeFT_P,LAT,9,pattern,16,-24.12,-40.17,-3.78,0.02563,0,,,,
+fault patterns,2x2,8/16,hotspot,DeFT_B_T,DeFT_B,THR,9,pattern,16,-0.05,-0.31,0.22,0.7187,7,,,,
+fault patterns,2x2,8/16,hotspot,DeFT_B_T,DeFT_B,LAT,9,pattern,16,-2.52,-4.52,-0.48,0.01886,3,,,,
+fault patterns,2x2,8/16,hotspot,LaBFAR_T,LaBFAR,THR,9,pattern,16,-0.13,-0.45,0.19,0.3981,9,,,,
+fault patterns,2x2,8/16,hotspot,LaBFAR_T,LaBFAR,LAT,9,pattern,16,0.71,-1.16,2.62,0.4343,10,,,,
+fault patterns,2x2,all shares,hotspot,DeFT_P_T,DeFT_P,THR,9,pattern,64,16.93,14.75,19.16,1.264e-24,4,,,,
+fault patterns,2x2,all shares,hotspot,DeFT_P_T,DeFT_P,LAT,9,pattern,64,-50.72,-55.35,-45.61,1.66e-21,0,,,,
+fault patterns,2x2,all shares,hotspot,DeFT_B_T,DeFT_B,THR,9,pattern,64,0.56,0.17,0.95,0.005413,18,,,,
+fault patterns,2x2,all shares,hotspot,DeFT_B_T,DeFT_B,LAT,9,pattern,64,-0.95,-1.59,-0.32,0.003949,19,,,,
+fault patterns,2x2,all shares,hotspot,LaBFAR_T,LaBFAR,THR,9,pattern,64,0.63,0.2,1.05,0.004552,26,,,,
+fault patterns,2x2,all shares,hotspot,LaBFAR_T,LaBFAR,LAT,9,pattern,64,-0.2,-0.71,0.32,0.45,28,,,,
+fault patterns,3x3,1/16,hotspot,DeFT_P_T,DeFT_P,THR,9,pattern,16,9.88,7.94,11.87,1.055e-08,0,,,,
+fault patterns,3x3,1/16,hotspot,DeFT_P_T,DeFT_P,LAT,9,pattern,16,-52.95,-57.71,-47.65,1.847e-10,0,,,,
+fault patterns,3x3,1/16,hotspot,DeFT_B_T,DeFT_B,THR,9,pattern,16,0.15,-0.35,0.65,0.5318,7,,,,
+fault patterns,3x3,1/16,hotspot,DeFT_B_T,DeFT_B,LAT,9,pattern,16,-0.15,-0.53,0.24,0.4237,6,,,,
+fault patterns,3x3,1/16,hotspot,LaBFAR_T,LaBFAR,THR,9,pattern,16,0.1,-0.29,0.49,0.5967,4,,,,
+fault patterns,3x3,1/16,hotspot,LaBFAR_T,LaBFAR,LAT,9,pattern,16,-0.1,-0.34,0.14,0.3825,2,,,,
+fault patterns,3x3,2/16,hotspot,DeFT_P_T,DeFT_P,THR,9,pattern,16,10.66,8.49,12.87,1.601e-08,0,,,,
+fault patterns,3x3,2/16,hotspot,DeFT_P_T,DeFT_P,LAT,9,pattern,16,-50.17,-55.26,-44.5,6.404e-10,0,,,,
+fault patterns,3x3,2/16,hotspot,DeFT_B_T,DeFT_B,THR,9,pattern,16,0.15,-0.37,0.68,0.5408,6,,,,
+fault patterns,3x3,2/16,hotspot,DeFT_B_T,DeFT_B,LAT,9,pattern,16,-0.18,-0.71,0.35,0.4835,7,,,,
+fault patterns,3x3,2/16,hotspot,LaBFAR_T,LaBFAR,THR,9,pattern,16,-0.02,-0.31,0.27,0.873,2,,,,
+fault patterns,3x3,2/16,hotspot,LaBFAR_T,LaBFAR,LAT,9,pattern,16,-0.07,-0.37,0.23,0.636,3,,,,
+fault patterns,3x3,4/16,hotspot,DeFT_P_T,DeFT_P,THR,9,pattern,16,13.75,9.75,17.89,1.419e-06,1,,,,
+fault patterns,3x3,4/16,hotspot,DeFT_P_T,DeFT_P,LAT,9,pattern,16,-52.06,-60.9,-41.23,1.399e-06,1,,,,
+fault patterns,3x3,4/16,hotspot,DeFT_B_T,DeFT_B,THR,9,pattern,16,0.41,-0.15,0.97,0.1403,5,,,,
+fault patterns,3x3,4/16,hotspot,DeFT_B_T,DeFT_B,LAT,9,pattern,16,-0.07,-1.12,0.99,0.8878,8,,,,
+fault patterns,3x3,4/16,hotspot,LaBFAR_T,LaBFAR,THR,9,pattern,16,0.2,-0.16,0.56,0.2603,6,,,,
+fault patterns,3x3,4/16,hotspot,LaBFAR_T,LaBFAR,LAT,9,pattern,16,-0.1,-1.55,1.37,0.8835,8,,,,
+fault patterns,3x3,8/16,hotspot,DeFT_P_T,DeFT_P,THR,9,pattern,16,9.45,4.09,15.09,0.001639,4,,,,
+fault patterns,3x3,8/16,hotspot,DeFT_P_T,DeFT_P,LAT,9,pattern,16,-38.26,-51.97,-20.64,0.0009587,2,,,,
+fault patterns,3x3,8/16,hotspot,DeFT_B_T,DeFT_B,THR,9,pattern,16,0.17,-0.34,0.68,0.4843,8,,,,
+fault patterns,3x3,8/16,hotspot,DeFT_B_T,DeFT_B,LAT,9,pattern,16,-0.03,-1.85,1.83,0.9724,10,,,,
+fault patterns,3x3,8/16,hotspot,LaBFAR_T,LaBFAR,THR,9,pattern,16,0.16,-0.19,0.5,0.348,3,,,,
+fault patterns,3x3,8/16,hotspot,LaBFAR_T,LaBFAR,LAT,9,pattern,16,-0.37,-1.57,0.85,0.5257,3,,,,
+fault patterns,3x3,all shares,hotspot,DeFT_P_T,DeFT_P,THR,9,pattern,64,10.92,9.18,12.69,1.263e-19,5,,,,
+fault patterns,3x3,all shares,hotspot,DeFT_P_T,DeFT_P,LAT,9,pattern,64,-48.68,-52.91,-44.06,3.944e-23,3,,,,
+fault patterns,3x3,all shares,hotspot,DeFT_B_T,DeFT_B,THR,9,pattern,64,0.22,-0.02,0.46,0.0721,26,,,,
+fault patterns,3x3,all shares,hotspot,DeFT_B_T,DeFT_B,LAT,9,pattern,64,-0.11,-0.61,0.4,0.6739,31,,,,
+fault patterns,3x3,all shares,hotspot,LaBFAR_T,LaBFAR,THR,9,pattern,64,0.11,-0.05,0.27,0.184,15,,,,
+fault patterns,3x3,all shares,hotspot,LaBFAR_T,LaBFAR,LAT,9,pattern,64,-0.16,-0.6,0.28,0.4746,16,,,,
+fault patterns,4x4,1/16,hotspot,DeFT_P_T,DeFT_P,THR,9,pattern,16,5.46,3.76,7.19,4.529e-06,0,,,,
+fault patterns,4x4,1/16,hotspot,DeFT_P_T,DeFT_P,LAT,9,pattern,16,-43.79,-47.28,-40.06,6.024e-12,0,,,,
+fault patterns,4x4,1/16,hotspot,DeFT_B_T,DeFT_B,THR,9,pattern,16,-0.06,-0.65,0.53,0.8268,9,,,,
+fault patterns,4x4,1/16,hotspot,DeFT_B_T,DeFT_B,LAT,9,pattern,16,-0.2,-0.77,0.37,0.4621,9,,,,
+fault patterns,4x4,1/16,hotspot,LaBFAR_T,LaBFAR,THR,9,pattern,16,-0.02,-0.06,0.02,0.2736,2,,,,
+fault patterns,4x4,1/16,hotspot,LaBFAR_T,LaBFAR,LAT,9,pattern,16,-0.08,-0.19,0.04,0.1601,0,,,,
+fault patterns,4x4,2/16,hotspot,DeFT_P_T,DeFT_P,THR,9,pattern,16,7.55,6.01,9.11,1.895e-08,0,,,,
+fault patterns,4x4,2/16,hotspot,DeFT_P_T,DeFT_P,LAT,9,pattern,16,-46.57,-51.04,-41.7,1.466e-10,0,,,,
+fault patterns,4x4,2/16,hotspot,DeFT_B_T,DeFT_B,THR,9,pattern,16,0.1,-0.31,0.51,0.6164,8,,,,
+fault patterns,4x4,2/16,hotspot,DeFT_B_T,DeFT_B,LAT,9,pattern,16,0.4,-0.69,1.5,0.4527,10,,,,
+fault patterns,4x4,2/16,hotspot,LaBFAR_T,LaBFAR,THR,9,pattern,16,0.25,0.01,0.5,0.04467,2,,,,
+fault patterns,4x4,2/16,hotspot,LaBFAR_T,LaBFAR,LAT,9,pattern,16,-0.07,-0.27,0.13,0.4789,5,,,,
+fault patterns,4x4,4/16,hotspot,DeFT_P_T,DeFT_P,THR,9,pattern,16,8.66,5.76,11.65,9.5e-06,2,,,,
+fault patterns,4x4,4/16,hotspot,DeFT_P_T,DeFT_P,LAT,9,pattern,16,-46.72,-53.6,-38.81,7.487e-08,0,,,,
+fault patterns,4x4,4/16,hotspot,DeFT_B_T,DeFT_B,THR,9,pattern,16,0.31,-0.12,0.73,0.1486,5,,,,
+fault patterns,4x4,4/16,hotspot,DeFT_B_T,DeFT_B,LAT,9,pattern,16,-0.86,-2.49,0.8,0.2843,9,,,,
+fault patterns,4x4,4/16,hotspot,LaBFAR_T,LaBFAR,THR,9,pattern,16,0.3,0.04,0.56,0.02679,2,,,,
+fault patterns,4x4,4/16,hotspot,LaBFAR_T,LaBFAR,LAT,9,pattern,16,-0.15,-0.4,0.1,0.226,3,,,,
+fault patterns,4x4,8/16,hotspot,DeFT_P_T,DeFT_P,THR,9,pattern,16,3.44,0.96,5.99,0.009539,5,,,,
+fault patterns,4x4,8/16,hotspot,DeFT_P_T,DeFT_P,LAT,9,pattern,16,-26.96,-39.15,-12.32,0.002292,2,,,,
+fault patterns,4x4,8/16,hotspot,DeFT_B_T,DeFT_B,THR,9,pattern,16,0.0,-0.28,0.28,0.9778,10,,,,
+fault patterns,4x4,8/16,hotspot,DeFT_B_T,DeFT_B,LAT,9,pattern,16,1.68,-0.9,4.33,0.1869,9,,,,
+fault patterns,4x4,8/16,hotspot,LaBFAR_T,LaBFAR,THR,9,pattern,16,0.08,-0.14,0.31,0.4394,5,,,,
+fault patterns,4x4,8/16,hotspot,LaBFAR_T,LaBFAR,LAT,9,pattern,16,0.15,-0.63,0.94,0.6919,6,,,,
+fault patterns,4x4,all shares,hotspot,DeFT_P_T,DeFT_P,THR,9,pattern,64,6.26,5.12,7.41,1.098e-16,7,,,,
+fault patterns,4x4,all shares,hotspot,DeFT_P_T,DeFT_P,LAT,9,pattern,64,-41.53,-45.3,-37.5,5.229e-24,2,,,,
+fault patterns,4x4,all shares,hotspot,DeFT_B_T,DeFT_B,THR,9,pattern,64,0.09,-0.12,0.29,0.4032,32,,,,
+fault patterns,4x4,all shares,hotspot,DeFT_B_T,DeFT_B,LAT,9,pattern,64,0.25,-0.54,1.04,0.5313,37,,,,
+fault patterns,4x4,all shares,hotspot,LaBFAR_T,LaBFAR,THR,9,pattern,64,0.15,0.05,0.26,0.003939,11,,,,
+fault patterns,4x4,all shares,hotspot,LaBFAR_T,LaBFAR,LAT,9,pattern,64,-0.04,-0.23,0.16,0.7128,14,,,,
+fault patterns,2x2,1/16,hotspot,design,DeFT_P_T,THR,9,pattern,16,3.99,3.04,4.96,1.829e-07,0,,,,LaBFAR_T
+fault patterns,2x2,1/16,hotspot,design,best of six DeFT variants,THR,9,pattern,16,1.52,0.95,2.1,4.332e-05,1,,,,LaBFAR_T
+fault patterns,2x2,1/16,hotspot,design,best of four DeFT variants,THR,9,pattern,16,2.73,1.49,3.98,0.0002677,1,,,,LaBFAR_T
+fault patterns,2x2,1/16,hotspot,design,DeFT_P_T,LAT,9,pattern,16,-4.77,-5.89,-3.64,2.583e-07,0,,,,LaBFAR_T
+fault patterns,2x2,1/16,hotspot,design,best of six DeFT variants,LAT,9,pattern,16,-4.77,-5.89,-3.64,2.583e-07,0,,,,LaBFAR_T
+fault patterns,2x2,1/16,hotspot,design,best of four DeFT variants,LAT,9,pattern,16,-12.09,-13.53,-10.64,4.192e-11,0,,,,LaBFAR_T
+fault patterns,2x2,2/16,hotspot,design,DeFT_P_T,THR,9,pattern,16,2.41,1.61,3.22,1.092e-05,1,,,,LaBFAR_T
+fault patterns,2x2,2/16,hotspot,design,best of six DeFT variants,THR,9,pattern,16,1.68,1.13,2.23,9.542e-06,1,,,,LaBFAR_T
+fault patterns,2x2,2/16,hotspot,design,best of four DeFT variants,THR,9,pattern,16,3.65,2.44,4.87,9.631e-06,1,,,,LaBFAR_T
+fault patterns,2x2,2/16,hotspot,design,DeFT_P_T,LAT,9,pattern,16,-3.89,-5.11,-2.66,7.877e-06,0,,,,LaBFAR_T
+fault patterns,2x2,2/16,hotspot,design,best of six DeFT variants,LAT,9,pattern,16,-3.89,-5.11,-2.66,7.877e-06,0,,,,LaBFAR_T
+fault patterns,2x2,2/16,hotspot,design,best of four DeFT variants,LAT,9,pattern,16,-10.09,-11.66,-8.48,1.718e-09,0,,,,LaBFAR_T
+fault patterns,2x2,4/16,hotspot,design,DeFT_P_T,THR,9,pattern,16,1.57,0.67,2.48,0.001985,4,,,,LaBFAR_T
+fault patterns,2x2,4/16,hotspot,design,best of six DeFT variants,THR,9,pattern,16,1.22,0.41,2.04,0.005941,5,,,,LaBFAR_T
+fault patterns,2x2,4/16,hotspot,design,best of four DeFT variants,THR,9,pattern,16,4.0,2.62,5.39,1.464e-05,1,,,,LaBFAR_T
+fault patterns,2x2,4/16,hotspot,design,DeFT_P_T,LAT,9,pattern,16,-3.27,-4.22,-2.3,3.358e-06,1,,,,LaBFAR_T
+fault patterns,2x2,4/16,hotspot,design,best of six DeFT variants,LAT,9,pattern,16,-3.21,-4.1,-2.31,1.881e-06,1,,,,LaBFAR_T
+fault patterns,2x2,4/16,hotspot,design,best of four DeFT variants,LAT,9,pattern,16,-10.05,-12.12,-7.93,7.325e-08,0,,,,LaBFAR_T
+fault patterns,2x2,8/16,hotspot,design,DeFT_P_T,THR,9,pattern,16,0.14,-0.15,0.43,0.3063,7,,,,LaBFAR_T
+fault patterns,2x2,8/16,hotspot,design,best of six DeFT variants,THR,9,pattern,16,-0.34,-0.82,0.15,0.1581,10,,,,LaBFAR_T
+fault patterns,2x2,8/16,hotspot,design,best of four DeFT variants,THR,9,pattern,16,0.39,-0.43,1.21,0.3302,8,,,,LaBFAR_T
+fault patterns,2x2,8/16,hotspot,design,DeFT_P_T,LAT,9,pattern,16,-4.91,-7.28,-2.47,0.0007088,3,,,,LaBFAR_T
+fault patterns,2x2,8/16,hotspot,design,best of six DeFT variants,LAT,9,pattern,16,-0.84,-2.93,1.29,0.4101,7,,,,LaBFAR_T
+fault patterns,2x2,8/16,hotspot,design,best of four DeFT variants,LAT,9,pattern,16,-4.81,-8.43,-1.05,0.01611,3,,,,LaBFAR_T
+fault patterns,2x2,all shares,hotspot,design,DeFT_P_T,THR,9,pattern,64,2.02,1.52,2.52,1.982e-11,12,,,,LaBFAR_T
+fault patterns,2x2,all shares,hotspot,design,best of six DeFT variants,THR,9,pattern,64,1.02,0.67,1.37,1.833e-07,17,,,,LaBFAR_T
+fault patterns,2x2,all shares,hotspot,design,best of four DeFT variants,THR,9,pattern,64,2.68,2.04,3.33,7.352e-12,11,,,,LaBFAR_T
+fault patterns,2x2,all shares,hotspot,design,DeFT_P_T,LAT,9,pattern,64,-4.21,-4.93,-3.48,7.312e-17,4,,,,LaBFAR_T
+fault patterns,2x2,all shares,hotspot,design,best of six DeFT variants,LAT,9,pattern,64,-3.19,-3.92,-2.45,4.972e-12,8,,,,LaBFAR_T
+fault patterns,2x2,all shares,hotspot,design,best of four DeFT variants,LAT,9,pattern,64,-9.3,-10.55,-8.03,4.109e-21,3,,,,LaBFAR_T
+fault patterns,3x3,1/16,hotspot,design,DeFT_P_T,THR,9,pattern,16,10.09,8.53,11.67,3.553e-10,0,,,,LaBFAR_T
+fault patterns,3x3,1/16,hotspot,design,best of six DeFT variants,THR,9,pattern,16,2.12,1.57,2.67,5.839e-07,0,,,,LaBFAR_T
+fault patterns,3x3,1/16,hotspot,design,best of four DeFT variants,THR,9,pattern,16,2.57,1.9,3.25,6.199e-07,0,,,,LaBFAR_T
+fault patterns,3x3,1/16,hotspot,design,DeFT_P_T,LAT,9,pattern,16,-23.99,-29.67,-17.86,1.788e-06,0,,,,LaBFAR_T
+fault patterns,3x3,1/16,hotspot,design,best of six DeFT variants,LAT,9,pattern,16,-6.33,-7.26,-5.39,5.383e-10,0,,,,LaBFAR_T
+fault patterns,3x3,1/16,hotspot,design,best of four DeFT variants,LAT,9,pattern,16,-7.75,-9.96,-5.49,3.617e-06,0,,,,LaBFAR_T
+fault patterns,3x3,2/16,hotspot,design,DeFT_P_T,THR,9,pattern,16,9.88,8.55,11.22,5.083e-11,0,,,,LaBFAR_T
+fault patterns,3x3,2/16,hotspot,design,best of six DeFT variants,THR,9,pattern,16,2.25,1.65,2.86,8.299e-07,0,,,,LaBFAR_T
+fault patterns,3x3,2/16,hotspot,design,best of four DeFT variants,THR,9,pattern,16,2.75,1.91,3.59,3.79e-06,0,,,,LaBFAR_T
+fault patterns,3x3,2/16,hotspot,design,DeFT_P_T,LAT,9,pattern,16,-24.54,-30.39,-18.2,2.08e-06,0,,,,LaBFAR_T
+fault patterns,3x3,2/16,hotspot,design,best of six DeFT variants,LAT,9,pattern,16,-6.03,-6.62,-5.45,1.247e-12,0,,,,LaBFAR_T
+fault patterns,3x3,2/16,hotspot,design,best of four DeFT variants,LAT,9,pattern,16,-6.55,-7.33,-5.77,2.519e-11,0,,,,LaBFAR_T
+fault patterns,3x3,4/16,hotspot,design,DeFT_P_T,THR,9,pattern,16,4.85,3.58,6.14,5.931e-07,0,,,,LaBFAR_T
+fault patterns,3x3,4/16,hotspot,design,best of six DeFT variants,THR,9,pattern,16,2.16,1.47,2.85,6.646e-06,0,,,,LaBFAR_T
+fault patterns,3x3,4/16,hotspot,design,best of four DeFT variants,THR,9,pattern,16,2.78,1.93,3.64,3.947e-06,0,,,,LaBFAR_T
+fault patterns,3x3,4/16,hotspot,design,DeFT_P_T,LAT,9,pattern,16,-10.82,-14.26,-7.23,1.708e-05,0,,,,LaBFAR_T
+fault patterns,3x3,4/16,hotspot,design,best of six DeFT variants,LAT,9,pattern,16,-6.2,-7.71,-4.66,4.734e-07,0,,,,LaBFAR_T
+fault patterns,3x3,4/16,hotspot,design,best of four DeFT variants,LAT,9,pattern,16,-8.37,-10.72,-5.97,3.163e-06,0,,,,LaBFAR_T
+fault patterns,3x3,8/16,hotspot,design,DeFT_P_T,THR,9,pattern,16,2.3,0.62,4.0,0.01034,4,,,,LaBFAR_T
+fault patterns,3x3,8/16,hotspot,design,best of six DeFT variants,THR,9,pattern,16,1.43,0.18,2.7,0.02742,5,,,,LaBFAR_T
+fault patterns,3x3,8/16,hotspot,design,best of four DeFT variants,THR,9,pattern,16,2.41,1.03,3.8,0.001905,3,,,,LaBFAR_T
+fault patterns,3x3,8/16,hotspot,design,DeFT_P_T,LAT,9,pattern,16,-9.19,-12.87,-5.35,0.00017,1,,,,LaBFAR_T
+fault patterns,3x3,8/16,hotspot,design,best of six DeFT variants,LAT,9,pattern,16,-3.89,-6.97,-0.72,0.02001,3,,,,LaBFAR_T
+fault patterns,3x3,8/16,hotspot,design,best of four DeFT variants,LAT,9,pattern,16,-6.25,-10.25,-2.07,0.006599,2,,,,LaBFAR_T
+fault patterns,3x3,all shares,hotspot,design,DeFT_P_T,THR,9,pattern,64,6.73,5.65,7.81,3.002e-19,4,,,,LaBFAR_T
+fault patterns,3x3,all shares,hotspot,design,best of six DeFT variants,THR,9,pattern,64,1.99,1.6,2.38,3.175e-15,5,,,,LaBFAR_T
+fault patterns,3x3,all shares,hotspot,design,best of four DeFT variants,THR,9,pattern,64,2.63,2.18,3.07,1e-17,3,,,,LaBFAR_T
+fault patterns,3x3,all shares,hotspot,design,DeFT_P_T,LAT,9,pattern,64,-17.44,-20.37,-14.41,1.14e-15,1,,,,LaBFAR_T
+fault patterns,3x3,all shares,hotspot,design,best of six DeFT variants,LAT,9,pattern,64,-5.62,-6.48,-4.75,5.962e-19,3,,,,LaBFAR_T
+fault patterns,3x3,all shares,hotspot,design,best of four DeFT variants,LAT,9,pattern,64,-7.24,-8.45,-6.0,7.033e-17,2,,,,LaBFAR_T
+fault patterns,4x4,1/16,hotspot,design,DeFT_P_T,THR,9,pattern,16,16.76,14.68,18.88,1.085e-11,0,,,,LaBFAR_T
+fault patterns,4x4,1/16,hotspot,design,best of six DeFT variants,THR,9,pattern,16,3.09,2.71,3.48,2.232e-11,0,,,,LaBFAR_T
+fault patterns,4x4,1/16,hotspot,design,best of four DeFT variants,THR,9,pattern,16,3.5,3.05,3.95,3.449e-11,0,,,,LaBFAR_T
+fault patterns,4x4,1/16,hotspot,design,DeFT_P_T,LAT,9,pattern,16,-25.2,-33.19,-16.26,6.31e-05,0,,,,LaBFAR_T
+fault patterns,4x4,1/16,hotspot,design,best of six DeFT variants,LAT,9,pattern,16,-4.54,-5.31,-3.77,3.115e-09,0,,,,LaBFAR_T
+fault patterns,4x4,1/16,hotspot,design,best of four DeFT variants,LAT,9,pattern,16,-4.86,-6.12,-3.58,9.608e-07,0,,,,LaBFAR_T
+fault patterns,4x4,2/16,hotspot,design,DeFT_P_T,THR,9,pattern,16,12.91,10.32,15.55,1.133e-08,0,,,,LaBFAR_T
+fault patterns,4x4,2/16,hotspot,design,best of six DeFT variants,THR,9,pattern,16,2.52,2.1,2.95,1.669e-09,0,,,,LaBFAR_T
+fault patterns,4x4,2/16,hotspot,design,best of four DeFT variants,THR,9,pattern,16,2.9,2.48,3.32,2.24e-10,0,,,,LaBFAR_T
+fault patterns,4x4,2/16,hotspot,design,DeFT_P_T,LAT,9,pattern,16,-28.69,-39.51,-15.93,0.0005384,0,,,,LaBFAR_T
+fault patterns,4x4,2/16,hotspot,design,best of six DeFT variants,LAT,9,pattern,16,-6.48,-8.16,-4.77,1.043e-06,0,,,,LaBFAR_T
+fault patterns,4x4,2/16,hotspot,design,best of four DeFT variants,LAT,9,pattern,16,-6.83,-8.82,-4.79,4.481e-06,0,,,,LaBFAR_T
+fault patterns,4x4,4/16,hotspot,design,DeFT_P_T,THR,9,pattern,16,10.1,7.81,12.43,6.69e-08,0,,,,LaBFAR_T
+fault patterns,4x4,4/16,hotspot,design,best of six DeFT variants,THR,9,pattern,16,3.34,2.69,4.0,1.316e-08,0,,,,LaBFAR_T
+fault patterns,4x4,4/16,hotspot,design,best of four DeFT variants,THR,9,pattern,16,3.86,3.09,4.63,1.62e-08,0,,,,LaBFAR_T
+fault patterns,4x4,4/16,hotspot,design,DeFT_P_T,LAT,9,pattern,16,-18.64,-24.73,-12.05,4.631e-05,0,,,,LaBFAR_T
+fault patterns,4x4,4/16,hotspot,design,best of six DeFT variants,LAT,9,pattern,16,-9.07,-12.16,-5.87,3.129e-05,0,,,,LaBFAR_T
+fault patterns,4x4,4/16,hotspot,design,best of four DeFT variants,LAT,9,pattern,16,-9.86,-13.45,-6.13,6.722e-05,0,,,,LaBFAR_T
+fault patterns,4x4,8/16,hotspot,design,DeFT_P_T,THR,9,pattern,16,3.78,1.43,6.18,0.003537,1,,,,LaBFAR_T
+fault patterns,4x4,8/16,hotspot,design,best of six DeFT variants,THR,9,pattern,16,1.42,0.32,2.53,0.01455,4,,,,LaBFAR_T
+fault patterns,4x4,8/16,hotspot,design,best of four DeFT variants,THR,9,pattern,16,1.61,0.53,2.7,0.006084,3,,,,LaBFAR_T
+fault patterns,4x4,8/16,hotspot,design,DeFT_P_T,LAT,9,pattern,16,-18.77,-28.86,-7.26,0.004456,1,,,,LaBFAR_T
+fault patterns,4x4,8/16,hotspot,design,best of six DeFT variants,LAT,9,pattern,16,-5.95,-9.65,-2.1,0.005315,3,,,,LaBFAR_T
+fault patterns,4x4,8/16,hotspot,design,best of four DeFT variants,LAT,9,pattern,16,-7.06,-10.92,-3.03,0.002251,1,,,,LaBFAR_T
+fault patterns,4x4,all shares,hotspot,design,DeFT_P_T,THR,9,pattern,64,10.78,9.18,12.41,4.888e-21,1,,,,LaBFAR_T
+fault patterns,4x4,all shares,hotspot,design,best of six DeFT variants,THR,9,pattern,64,2.59,2.22,2.97,4.286e-21,4,,,,LaBFAR_T
+fault patterns,4x4,all shares,hotspot,design,best of four DeFT variants,THR,9,pattern,64,2.96,2.56,3.37,1.718e-22,3,,,,LaBFAR_T
+fault patterns,4x4,all shares,hotspot,design,DeFT_P_T,LAT,9,pattern,64,-22.95,-27.39,-18.24,1.56e-12,1,,,,LaBFAR_T
+fault patterns,4x4,all shares,hotspot,design,best of six DeFT variants,LAT,9,pattern,64,-6.53,-7.8,-5.24,2.207e-14,3,,,,LaBFAR_T
+fault patterns,4x4,all shares,hotspot,design,best of four DeFT variants,LAT,9,pattern,64,-7.17,-8.59,-5.73,5.228e-14,1,,,,LaBFAR_T
+fault patterns,2x2,1/16,uniform+hotspot,LaBFAR,best of four DeFT variants,THR,9,pattern,16,3.04,2.38,3.7,5.488e-08,0,,,,
+fault patterns,2x2,1/16,uniform+hotspot,LaBFAR_N,best of four DeFT variants,THR,9,pattern,16,2.77,1.96,3.6,2.591e-06,0,,,,
+fault patterns,2x2,1/16,uniform+hotspot,LaBFAR,best of four DeFT variants,LAT,9,pattern,16,-18.87,-21.69,-15.95,2.201e-09,0,,,,
+fault patterns,2x2,1/16,uniform+hotspot,LaBFAR_N,best of four DeFT variants,LAT,9,pattern,16,-5.31,-8.46,-2.06,0.003602,3,,,,
+fault patterns,2x2,2/16,uniform+hotspot,LaBFAR,best of four DeFT variants,THR,9,pattern,16,2.96,2.1,3.84,2.319e-06,1,,,,
+fault patterns,2x2,2/16,uniform+hotspot,LaBFAR_N,best of four DeFT variants,THR,9,pattern,16,2.07,0.87,3.28,0.002139,3,,,,
+fault patterns,2x2,2/16,uniform+hotspot,LaBFAR,best of four DeFT variants,LAT,9,pattern,16,-17.31,-19.85,-14.68,1.523e-09,0,,,,
+fault patterns,2x2,2/16,uniform+hotspot,LaBFAR_N,best of four DeFT variants,LAT,9,pattern,16,-3.36,-8.54,2.1,0.205,4,,,,
+fault patterns,2x2,4/16,uniform+hotspot,LaBFAR,best of four DeFT variants,THR,9,pattern,16,2.47,1.58,3.37,2.652e-05,0,,,,
+fault patterns,2x2,4/16,uniform+hotspot,LaBFAR_N,best of four DeFT variants,THR,9,pattern,16,2.24,1.27,3.22,0.0001782,3,,,,
+fault patterns,2x2,4/16,uniform+hotspot,LaBFAR,best of four DeFT variants,LAT,9,pattern,16,-16.87,-20.09,-13.53,5.123e-08,0,,,,
+fault patterns,2x2,4/16,uniform+hotspot,LaBFAR_N,best of four DeFT variants,LAT,9,pattern,16,-6.78,-11.78,-1.5,0.01588,2,,,,
+fault patterns,2x2,8/16,uniform+hotspot,LaBFAR,best of four DeFT variants,THR,9,pattern,16,0.55,-0.4,1.51,0.2378,7,,,,
+fault patterns,2x2,8/16,uniform+hotspot,LaBFAR_N,best of four DeFT variants,THR,9,pattern,16,0.3,-0.52,1.12,0.4544,8,,,,
+fault patterns,2x2,8/16,uniform+hotspot,LaBFAR,best of four DeFT variants,LAT,9,pattern,16,-5.99,-10.94,-0.76,0.02803,4,,,,
+fault patterns,2x2,8/16,uniform+hotspot,LaBFAR_N,best of four DeFT variants,LAT,9,pattern,16,-1.36,-4.48,1.86,0.3769,10,,,,
+fault patterns,3x3,1/16,uniform+hotspot,LaBFAR,best of four DeFT variants,THR,9,pattern,16,5.59,5.1,6.08,1.147e-13,0,,,,
+fault patterns,3x3,1/16,uniform+hotspot,LaBFAR_N,best of four DeFT variants,THR,9,pattern,16,5.33,4.92,5.73,1.538e-14,0,,,,
+fault patterns,3x3,1/16,uniform+hotspot,LaBFAR,best of four DeFT variants,LAT,9,pattern,16,-18.42,-20.48,-16.29,3.607e-11,0,,,,
+fault patterns,3x3,1/16,uniform+hotspot,LaBFAR_N,best of four DeFT variants,LAT,9,pattern,16,-12.53,-14.45,-10.56,1.771e-09,0,,,,
+fault patterns,3x3,2/16,uniform+hotspot,LaBFAR,best of four DeFT variants,THR,9,pattern,16,4.66,3.4,5.93,7.946e-07,0,,,,
+fault patterns,3x3,2/16,uniform+hotspot,LaBFAR_N,best of four DeFT variants,THR,9,pattern,16,4.38,3.14,5.63,1.44e-06,0,,,,
+fault patterns,3x3,2/16,uniform+hotspot,LaBFAR,best of four DeFT variants,LAT,9,pattern,16,-16.61,-20.38,-12.66,5.008e-07,0,,,,
+fault patterns,3x3,2/16,uniform+hotspot,LaBFAR_N,best of four DeFT variants,LAT,9,pattern,16,-11.94,-14.96,-8.83,1.193e-06,0,,,,
+fault patterns,3x3,4/16,uniform+hotspot,LaBFAR,best of four DeFT variants,THR,9,pattern,16,3.3,2.23,4.37,7.357e-06,0,,,,
+fault patterns,3x3,4/16,uniform+hotspot,LaBFAR_N,best of four DeFT variants,THR,9,pattern,16,2.88,1.77,4.0,5.215e-05,1,,,,
+fault patterns,3x3,4/16,uniform+hotspot,LaBFAR,best of four DeFT variants,LAT,9,pattern,16,-16.04,-20.0,-11.88,1.365e-06,0,,,,
+fault patterns,3x3,4/16,uniform+hotspot,LaBFAR_N,best of four DeFT variants,LAT,9,pattern,16,-13.34,-16.73,-9.81,1.485e-06,0,,,,
+fault patterns,3x3,8/16,uniform+hotspot,LaBFAR,best of four DeFT variants,THR,9,pattern,16,1.38,0.69,2.08,0.0006437,1,,,,
+fault patterns,3x3,8/16,uniform+hotspot,LaBFAR_N,best of four DeFT variants,THR,9,pattern,16,1.25,0.67,1.84,0.0003691,3,,,,
+fault patterns,3x3,8/16,uniform+hotspot,LaBFAR,best of four DeFT variants,LAT,9,pattern,16,-7.08,-10.42,-3.62,0.0006565,2,,,,
+fault patterns,3x3,8/16,uniform+hotspot,LaBFAR_N,best of four DeFT variants,LAT,9,pattern,16,-5.23,-7.77,-2.62,0.0007523,3,,,,
+fault patterns,4x4,1/16,uniform+hotspot,LaBFAR,best of four DeFT variants,THR,9,pattern,16,8.69,7.32,10.07,4.79e-10,0,,,,
+fault patterns,4x4,1/16,uniform+hotspot,LaBFAR_N,best of four DeFT variants,THR,9,pattern,16,8.65,7.31,10.01,4.014e-10,0,,,,
+fault patterns,4x4,1/16,uniform+hotspot,LaBFAR,best of four DeFT variants,LAT,9,pattern,16,-19.57,-22.94,-16.06,1.653e-08,0,,,,
+fault patterns,4x4,1/16,uniform+hotspot,LaBFAR_N,best of four DeFT variants,LAT,9,pattern,16,-17.48,-20.54,-14.31,1.689e-08,0,,,,
+fault patterns,4x4,2/16,uniform+hotspot,LaBFAR,best of four DeFT variants,THR,9,pattern,16,6.71,4.84,8.61,1.141e-06,0,,,,
+fault patterns,4x4,2/16,uniform+hotspot,LaBFAR_N,best of four DeFT variants,THR,9,pattern,16,6.7,4.86,8.56,8.957e-07,0,,,,
+fault patterns,4x4,2/16,uniform+hotspot,LaBFAR,best of four DeFT variants,LAT,9,pattern,16,-19.65,-23.79,-15.29,2.535e-07,0,,,,
+fault patterns,4x4,2/16,uniform+hotspot,LaBFAR_N,best of four DeFT variants,LAT,9,pattern,16,-17.47,-20.89,-13.91,7.715e-08,0,,,,
+fault patterns,4x4,4/16,uniform+hotspot,LaBFAR,best of four DeFT variants,THR,9,pattern,16,5.22,3.87,6.59,4.912e-07,0,,,,
+fault patterns,4x4,4/16,uniform+hotspot,LaBFAR_N,best of four DeFT variants,THR,9,pattern,16,5.18,3.82,6.56,5.66e-07,0,,,,
+fault patterns,4x4,4/16,uniform+hotspot,LaBFAR,best of four DeFT variants,LAT,9,pattern,16,-18.02,-22.22,-13.6,7.944e-07,0,,,,
+fault patterns,4x4,4/16,uniform+hotspot,LaBFAR_N,best of four DeFT variants,LAT,9,pattern,16,-15.65,-19.48,-11.63,1.182e-06,0,,,,
+fault patterns,4x4,8/16,uniform+hotspot,LaBFAR,best of four DeFT variants,THR,9,pattern,16,2.21,1.4,3.03,3.362e-05,1,,,,
+fault patterns,4x4,8/16,uniform+hotspot,LaBFAR_N,best of four DeFT variants,THR,9,pattern,16,2.0,1.11,2.89,0.0002155,3,,,,
+fault patterns,4x4,8/16,uniform+hotspot,LaBFAR,best of four DeFT variants,LAT,9,pattern,16,-13.2,-16.88,-9.35,4.563e-06,0,,,,
+fault patterns,4x4,8/16,uniform+hotspot,LaBFAR_N,best of four DeFT variants,LAT,9,pattern,16,-11.13,-15.9,-6.08,0.0003819,1,,,,

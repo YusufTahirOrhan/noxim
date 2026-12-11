@@ -1,0 +1,7 @@
+size,row,reference,metric,unit,n,effect_pct,ci_low,ci_high,p,behind,limit,within
+2x2,LaBFAR_N,LaBFAR,THR,pattern,64,-0.4,-0.63,-0.17,0.0008028,43,not lower by more than 1.0 %,True
+2x2,LaBFAR_N,LaBFAR,LAT,pattern,64,12.55,10.16,14.99,2.572e-16,61,not higher by more than 2.0 %,False
+3x3,LaBFAR_N,LaBFAR,THR,pattern,64,-0.26,-0.41,-0.11,0.0009815,43,not lower by more than 1.0 %,True
+3x3,LaBFAR_N,LaBFAR,LAT,pattern,64,4.48,3.1,5.89,1.174e-08,56,not higher by more than 2.0 %,False
+4x4,LaBFAR_N,LaBFAR,THR,pattern,64,-0.07,-0.21,0.07,0.3174,31,not lower by more than 1.0 %,True
+4x4,LaBFAR_N,LaBFAR,LAT,pattern,64,2.65,1.87,3.43,3.87e-09,55,not higher by more than 2.0 %,False

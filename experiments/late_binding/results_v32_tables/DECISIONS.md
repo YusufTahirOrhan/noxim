@@ -317,3 +317,61 @@ difference of two effects is taken between two-decimal values). What it changed:
 printed value (+12.5 to +12.6) and no verdict (7 of the 13 statements that could be evaluated are met, before and after); on the
 stand-in folders the counts are the same before and after (53 of 94, and 25 of 63 without the last part). The test of the design
 rule is not touched: it compares the unrounded values with the limits.
+
+**Parts e, c and d (21:44 to 00:19).** Part e: 720 of 720 runs (21:44 to 22:19; commit `09212e7`). Part c: 990 of 990 (22:19 to
+23:41; `a592dcc`). Part d: 580 of 580 (23:41 to 00:19 on 11 December; `7212f1d`). No dead-end event in any of them, and every stage
+ended with exit code 0 at its first attempt. The report scripts were run in the scratch folder at 23:19, while part c ran, and at
+00:20, after part d, and the sections on Parts E, C and D were read while Part B1 ran. Parts C and D and the cells of Part E without
+faults read no run of Part B, so what these sections give is final from 00:20 on; the two columns of Part E that set the design with
+the north VLs faulty under hotspot traffic against `DeFT_B_T` and against the best reference wait for part b2a, and the three tests
+of the comparison with equal router area have their effect and interval but no Holm verdict until the 24 fault tests exist. Nothing
+was decided from what was read: no part, row, load, threshold or script was changed after 21:50.
+
+**Part b1 (00:19 to 05:57 on 11 December).** 5,850 of 5,850 runs (`DeFT_P_T` 3,456, `LaBFAR_T` 2,394), no dead-end event; the
+estimate was 5.70 h, the part took 5.62 h; commit `a6238f0`. The report scripts were run in the scratch folder at 05:57 and section 8
+was read for `DeFT_P_T` and `LaBFAR_T`. The 24 fault tests of that moment are not the tests of the family: `DeFT_B_T` had no runs on
+the patterns yet (part b2b), so the best variant was the best of five in 180 patterns under hotspot traffic. Nothing was decided from
+them.
+
+**Part b2a (05:57 to 06:12).** 270 of 270 runs of `DeFT_B_T` with the north VLs faulty under hotspot traffic, no dead-end event;
+commit `cd75a4a`. With it the table of Part E is complete (its columns against `DeFT_B_T` and against the best reference in the
+three cells with faults).
+
+**Part b2b (06:12 to 09:45).** 3,240 of 3,240 runs of `DeFT_B_T` on the 180 patterns in which the part of the table that it reads
+differs under hotspot traffic, no dead-end event; the estimate was 3.66 h, the part took 3.54 h; commit `44502cd`, pushed at 09:48.
+With it the 24 fault tests of Family 32 have all six references on every pattern.
+
+## After the chain (11 December)
+
+**The chain ended at 09:45:21 with exit code 0,** 20 h 34 min after its start (13:11:06 on 10 December, the timing runs included);
+the timing runs had estimated 20.6 h. Each of the 25 commands of the chain ended with exit code 0 at its first attempt; no run failed
+and none was made again. All 19,102 runs exist and no part was dropped; what `PROMPT.md` says for a run that has to be cut (leave out
+the last part) was not needed.
+
+**The final report (09:45 to 09:46).** The five scripts were run on the complete per-run files in the folder of the round, in the
+order of the README: `report_v32.py`, `check_v32_family.py`, `report_v32_more.py`, `report_v32_expect.py`, `report_v32_extra.py`. Each
+ended with exit code 0. `summary.md` (its head): no cell in which a row should have been run and was not, no dead-end event in the new
+runs, no run that is in two files or twice in one. `summary.md`, section 9: the three values of earlier rounds that `PROMPT.md` quotes
+come out, and the 24 tests of round 30 computed again from the stored runs are identical. `family_check.md`: the 6 values of the
+design rule and the 27 tests agree with the report (largest difference of an effect or of an interval end 0.0050 percentage points,
+where the report rounds to 0.01), and the 27 verdicts are the same: 22 supported, 2 against the design, 3 not significant. No
+report script was changed after 21:50 on 10 December (`report_v32.py` and `check_v32_family.py` not since the commit of the
+pre-registration).
+
+**What the complete data changed in the drafts.** The answers and the README section were drafted while the chain ran. Every number
+that depended on a part that had not ended was marked in the draft, and after the final report each mark was replaced with the
+value of the report. Answers 8 and 9, the answer in short and the section on what was stated in advance were written again on the
+complete data, because `DeFT_B_T` on the patterns came last and is one of the six references of the 24 fault tests. Nothing was
+decided at the end: no row, reference set, test, threshold or reading of a statement was changed after the results.
+
+**The numbers of `FINDINGS.md` and of the README section.** The tables of `FINDINGS.md` are copied from the report files by a script
+(21 tables). Every decimal outside the copied tables (620 with a sign, 189 without) and every decimal of the README section, its
+tables included (547 and 65), was looked up by a script in `report/*.md`, the other files of the round and the reports and findings
+of rounds 25 to 31: each has a source. Nine triples that the script could not find as a triple are differences in points, values
+without their sign or values read from three rows of a table; they were checked by hand. After that the whole of `FINDINGS.md` was
+read once more against the final report. The two scripts are tools of the session and are not in the repository;
+`check_v32_family.py` is the check of the tested numbers that anyone can run.
+
+**`README.md` and `ARTIFACT.md`.** Both describe the whole experiment. The round adds a section "Round 32" at the end of the README
+and, in `ARTIFACT.md`, its seeds (section 1), its rows (section 5), its tables and the table files of `LaBFAR_N` (section 7) and its
+files of `paper_data/` (section 10). No statement about an earlier round is changed.
